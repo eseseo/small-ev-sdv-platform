@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "sev.readonly.v0.2",
+  "vssVersion": "5.0",
+  "vssCommit": "f23ba53be78a8bf2b8df2496bbfccb2860913892",
+  "driverPosition": "LEFT",
+  "signals": [
+    {
+      "key": "battery.soc",
+      "path": "Vehicle.Powertrain.TractionBattery.StateOfCharge.Displayed",
+      "type": "float / percent",
+      "classification": "표준",
+      "note": "BMS 고객 표시 SOC"
+    },
+    {
+      "key": "charge.isCharging",
+      "path": "Vehicle.Powertrain.TractionBattery.Charging.IsCharging",
+      "type": "boolean",
+      "classification": "표준",
+      "note": "충전 에너지 유입 여부"
+    },
+    {
+      "key": "charge.connectorConnected",
+      "path": "Vehicle.Powertrain.TractionBattery.Charging.ChargingPort.AnyPosition.IsChargingCableConnected",
+      "type": "boolean",
+      "classification": "표준",
+      "note": "단일 충전구 가정"
+    },
+    {
+      "key": "charge.state",
+      "path": "Project.Charging.State",
+      "type": "enum",
+      "classification": "프로젝트 확장 제안",
+      "note": "CHARGING / WAITING / PAUSED / COMPLETE / ERROR / DISCONNECTED / UNKNOWN"
+    },
+    {
+      "key": "doors.frontLeft.isOpen",
+      "path": "Vehicle.Cabin.Door.Row1.DriverSide.IsOpen",
+      "type": "boolean",
+      "classification": "표준",
+      "note": "현재 피드백만 읽기; target 쓰기 미사용"
+    },
+    {
+      "key": "doors.frontLeft.isLocked",
+      "path": "Vehicle.Cabin.Door.Row1.DriverSide.IsLocked",
+      "type": "boolean",
+      "classification": "표준",
+      "note": "현재 피드백만 읽기; target 쓰기 미사용"
+    },
+    {
+      "key": "doors.frontRight.isOpen",
+      "path": "Vehicle.Cabin.Door.Row1.PassengerSide.IsOpen",
+      "type": "boolean",
+      "classification": "표준",
+      "note": "현재 피드백만 읽기; target 쓰기 미사용"
+    },
+    {
+      "key": "doors.frontRight.isLocked",
+      "path": "Vehicle.Cabin.Door.Row1.PassengerSide.IsLocked",
+      "type": "boolean",
+      "classification": "표준",
+      "note": "현재 피드백만 읽기; target 쓰기 미사용"
+    },
+    {
+      "key": "doors.rearLeft.isOpen",
+      "path": "Vehicle.Cabin.Door.Row2.DriverSide.IsOpen",
+      "type": "boolean",
+      "classification": "표준",
+      "note": "현재 피드백만 읽기; target 쓰기 미사용"
+    },
+    {
+      "key": "doors.rearLeft.isLocked",
+      "path": "Vehicle.Cabin.Door.Row2.DriverSide.IsLocked",
+      "type": "boolean",
+      "classification": "표준",
+      "note": "현재 피드백만 읽기; target 쓰기 미사용"
+    },
+    {
+      "key": "doors.rearRight.isOpen",
+      "path": "Vehicle.Cabin.Door.Row2.PassengerSide.IsOpen",
+      "type": "boolean",
+      "classification": "표준",
+      "note": "현재 피드백만 읽기; target 쓰기 미사용"
+    },
+    {
+      "key": "doors.rearRight.isLocked",
+      "path": "Vehicle.Cabin.Door.Row2.PassengerSide.IsLocked",
+      "type": "boolean",
+      "classification": "표준",
+      "note": "현재 피드백만 읽기; target 쓰기 미사용"
+    }
+  ]
+}

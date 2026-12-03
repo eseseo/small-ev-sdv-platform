@@ -1,0 +1,133 @@
+{
+  "revision": "2026-12-01",
+  "status": "draft_assumptions_not_supplier_data",
+  "loads": [
+    {
+      "group": "중앙 컴퓨터·화면·오디오",
+      "mild_W": 45,
+      "winter_W": 70,
+      "peak_W": 100
+    },
+    {
+      "group": "스마트카메라 ADAS",
+      "mild_W": 15,
+      "winter_W": 20,
+      "peak_W": 25
+    },
+    {
+      "group": "전방 레이더",
+      "mild_W": 8,
+      "winter_W": 10,
+      "peak_W": 12
+    },
+    {
+      "group": "후방 카메라",
+      "mild_W": 0,
+      "winter_W": 4,
+      "peak_W": 6
+    },
+    {
+      "group": "TCU·키·전원관리",
+      "mild_W": 8,
+      "winter_W": 12,
+      "peak_W": 20
+    },
+    {
+      "group": "Ethernet 스위치·게이트웨이",
+      "mild_W": 8,
+      "winter_W": 12,
+      "peak_W": 15
+    },
+    {
+      "group": "앞·뒤 존 제어부",
+      "mild_W": 12,
+      "winter_W": 18,
+      "peak_W": 25
+    },
+    {
+      "group": "VCU·BMS·ACU·충전 제어부",
+      "mild_W": 20,
+      "winter_W": 30,
+      "peak_W": 40
+    },
+    {
+      "group": "접촉기 유지·기타 전원 제어",
+      "mild_W": 12,
+      "winter_W": 20,
+      "peak_W": 30
+    },
+    {
+      "group": "외부·실내 조명",
+      "mild_W": 30,
+      "winter_W": 100,
+      "peak_W": 130
+    },
+    {
+      "group": "송풍기",
+      "mild_W": 80,
+      "winter_W": 250,
+      "peak_W": 300
+    },
+    {
+      "group": "냉각 팬·냉각 펌프",
+      "mild_W": 100,
+      "winter_W": 300,
+      "peak_W": 450
+    },
+    {
+      "group": "와이퍼·워셔",
+      "mild_W": 0,
+      "winter_W": 80,
+      "peak_W": 160
+    },
+    {
+      "group": "뒤 유리·미러 열선",
+      "mild_W": 0,
+      "winter_W": 220,
+      "peak_W": 250
+    },
+    {
+      "group": "EPS 조향",
+      "mild_W": 40,
+      "winter_W": 80,
+      "peak_W": 800
+    },
+    {
+      "group": "ESC·브레이크 펌프",
+      "mild_W": 15,
+      "winter_W": 30,
+      "peak_W": 500
+    },
+    {
+      "group": "창문·도어 모터",
+      "mild_W": 0,
+      "winter_W": 0,
+      "peak_W": 300
+    },
+    {
+      "group": "USB·소켓·경적·AVAS",
+      "mild_W": 25,
+      "winter_W": 80,
+      "peak_W": 180
+    }
+  ],
+  "results": {
+    "mild_W": 418,
+    "winter_W": 1336,
+    "sum_individual_peak_W": 3343,
+    "dcdc_output_target_W": 1903.1999999999998,
+    "parking_Ah": 12.553333333333333,
+    "battery_capacity_Ah": 35.86666666666667
+  },
+  "assumptions": {
+    "lv_charge_allowance_W": 250,
+    "design_margin": 0.2,
+    "parking_days": 14,
+    "sleep_A": 0.02,
+    "wake_W": 30,
+    "wake_minutes_per_day": 10,
+    "nominal_V": 12,
+    "usable_SOC_fraction": 0.5,
+    "cold_aging_factor": 0.7
+  }
+}

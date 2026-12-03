@@ -1,0 +1,115 @@
+{
+  "checkedAt": "2026-11-26T09:24:20.734279+00:00",
+  "status": "passed",
+  "scope": "Real loopback HTTP handler with injected source; no live KUKSA/TLS or vehicle validation",
+  "checks": [
+    {
+      "id": "HTTP-C01-cold-disconnect",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-C02-eleven-signals-and-false",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-value-zero",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-value-max",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-value-range",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-value-bool-as-soc",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-value-number-as-bool",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-value-nan",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-value-malformed-time",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-value-future-time",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-value-no-zone",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-value-missing-time",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-value-missing-value",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-value-boundary",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-value-over-boundary",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-C03-partial-missing",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-C04-disconnect-cache-time-preserved",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-C05-reconnect",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-C06-permission-purges-cache",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-C07-unknown-fails-closed",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-boundary-GET-404",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-boundary-GET-403",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-boundary-GET-403",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-boundary-POST-405",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-boundary-PUT-405",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-boundary-PATCH-405",
+      "status": "passed"
+    },
+    {
+      "id": "HTTP-boundary-DELETE-405",
+      "status": "passed"
+    }
+  ]
+}

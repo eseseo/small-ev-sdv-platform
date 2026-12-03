@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict');const {sample,view,quality}=require('../dist/readonly-model.js');
+const run=s=>{const x=sample(s,1800000000000);return view(x.data,x.now)};
+assert.equal(run('normal').soc,'70%');assert.equal(run('normal').charge,'충전 중');
+assert.equal(run('waiting').charge,'충전 대기');assert.equal(run('waiting').cable,'케이블 연결됨');
+assert.equal(run('unlocked').doorSummary,'모두 닫힘');assert.equal(run('unlocked').lockSummary,'잠금 해제된 문 있음');
+assert.equal(run('open').doorSummary,'열린 문 있음');
+assert.equal(run('offline').socQuality,'stale');assert.equal(run('offline').lockSummary,'잠금 상태 미확인');
+assert.equal(run('invalid').soc,'확인 불가');assert.equal(run('unknown').doorSummary,'열림 상태 미확인');
+const x=sample('normal',1800000000000);x.data.connected.value=false;assert.equal(view(x.data,x.now).charge,'상태 확인 불가');
+assert.equal(quality(x.data.battery,x.now+15000,'number'),'valid');assert.equal(quality(x.data.battery,x.now+15001,'number'),'stale');
+console.log('14 assertions passed: normal, waiting, doors, stale, invalid, unknown, contradiction, boundary');

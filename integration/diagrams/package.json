@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@plantuml/mcp-js": "0.2.0"
+  }
+}

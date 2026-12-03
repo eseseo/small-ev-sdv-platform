@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-11-24T02:30:27.943687+00:00",
+  "checks": [
+    {
+      "id": "W-R01",
+      "result": "passed",
+      "detail": "11 current signals from actual broker"
+    },
+    {
+      "method": "POST",
+      "path": "/api/status",
+      "result": "passed",
+      "expectedStatus": 405
+    },
+    {
+      "method": "GET",
+      "path": "/missing",
+      "result": "passed",
+      "expectedStatus": 404
+    },
+    {
+      "method": "GET",
+      "path": "/api/status",
+      "result": "passed",
+      "expectedStatus": 403
+    },
+    {
+      "method": "GET",
+      "path": "/api/status",
+      "result": "passed",
+      "expectedStatus": 403
+    }
+  ],
+  "scope": "local HTTP only; not JWT/TLS or user authorization validation"
+}

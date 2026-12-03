@@ -1,0 +1,389 @@
+{
+  "review_date": "2026-12-03",
+  "scope": "Current public snapshot; original 50-commit history stays in Sites source repository",
+  "history_scan": {
+    "blob_count": 249,
+    "credential_patterns": 0,
+    "nontext": "Only macOS DS_Store; excluded from current snapshot"
+  },
+  "content_review": {
+    "source": "Project-authored HTML, SVG, models, integration and tests created in this project; public references are hyperlinks, not attached source PDFs/images",
+    "third_party": "Dependency manifests and lockfile only; no vendored packages, node_modules, vendor manuals or screenshots",
+    "privacy": "No personal emails, local /Users paths, confidentiality markers or credential patterns in current file text",
+    "excluded": "Sites hosting metadata and original commit author email history"
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "06fe9fff35928cc2e65ee7554900b4f7dd74cd33549581d5ad54f84c9a93b634"
+    },
+    {
+      "path": "README.md",
+      "sha256": "55ac093a5523834d8f5ad05414467f7ea5df4d295e6c56e7ee6caee7e6f34923"
+    },
+    {
+      "path": "contracts/check_readonly.py",
+      "sha256": "9bc6a00f41493f6d1b6c94f1d7381ae6cd563a4d448302e001d5d2f7c683bbb0"
+    },
+    {
+      "path": "dist/acc-interface.html",
+      "sha256": "ef9f18f9ad2d6c6ad62eff027ad554528e57f20ddcaa5a951b9a73794a885009"
+    },
+    {
+      "path": "dist/acc-requirements.html",
+      "sha256": "ab0177c3bf5c04e3c6538b7c57d982f49447daa1419c0fdc727293fc56b68096"
+    },
+    {
+      "path": "dist/adas-inhouse.html",
+      "sha256": "414824f7b3e0b3e17e4d685dea2f15f1f5e8432a686c3c5d42ab511a063f39b0"
+    },
+    {
+      "path": "dist/adas-options.html",
+      "sha256": "5cc2328360d29cf21b0852a61b75d32f1a886b3118db9adae5808ea145963018"
+    },
+    {
+      "path": "dist/adas-platforms.html",
+      "sha256": "3a180f2571fd80ca7c84662da39ab06a2145e24ee154395dc0523dbb14534e88"
+    },
+    {
+      "path": "dist/adas-suppliers.html",
+      "sha256": "03081352a0bb0099bdc7d461136f164d3e91d2b7078828d7835c902ab8f5aa28"
+    },
+    {
+      "path": "dist/aeb-lcc-draft.html",
+      "sha256": "d6bafec23885599b0bc8d6ea761c01eb5850168a18e38633e9c1bda5d354a0b6"
+    },
+    {
+      "path": "dist/architecture-physical-v02.svg",
+      "sha256": "6017cc3d4dafd93b19d1b9e62c879b29f1f3850ce2c48d138e258af01816ec28"
+    },
+    {
+      "path": "dist/architecture-v02.html",
+      "sha256": "f61d0d57157772069af82b6cdab5da3d71d970c8e7aae6ec8b0e0801609cf30c"
+    },
+    {
+      "path": "dist/baseline.html",
+      "sha256": "7e025bc364b712d95c33444b85a6166daaedd98417b21b6383299b8c242275be"
+    },
+    {
+      "path": "dist/diagnostic-security-draft.html",
+      "sha256": "69bf93dd22a340d93bae54d317500df97100fc051d5faab58738defaca22c677"
+    },
+    {
+      "path": "dist/index.html",
+      "sha256": "88b4941b0646b1fd2b52e9a668e379c91c7b7139633f90c2a5c81e7c8a0f2544"
+    },
+    {
+      "path": "dist/kuksa-integration.html",
+      "sha256": "b4f5bbe2a1b85db313e7a9e1c105b26540351e5d78e055cbe03e2660de5867a9"
+    },
+    {
+      "path": "dist/kuksa-security.html",
+      "sha256": "5e0915d839a0f6f4bfdcf132872ec36cedf6cbf5398fab0d362b33f6391369b1"
+    },
+    {
+      "path": "dist/lite-ac-charging-review.html",
+      "sha256": "918520e7eaba59603d046c9f517563e5848526e3399c9e6736ca5da6ad86984c"
+    },
+    {
+      "path": "dist/lite-adas.html",
+      "sha256": "4b9913728ea930f2792b78d17e9ccc5914ad4879c14da72b6b3c9c95d2831d1e"
+    },
+    {
+      "path": "dist/lite-architecture-plantuml.svg",
+      "sha256": "f6207caf4cf10a248e62879ea3001b1c0e8a6f932fe41b57684766dd4ecb2073"
+    },
+    {
+      "path": "dist/lite-architecture-view.js",
+      "sha256": "41e2587a4fca38ce1846eb5a9675385fc8fe5404adb86e71bf9ba69a78e138ed"
+    },
+    {
+      "path": "dist/lite-architecture.html",
+      "sha256": "915157293d4d1faa63be93b400740b8c89d4a68d5751b4e50bea39a6d0c5daa7"
+    },
+    {
+      "path": "dist/lite-architecture.puml",
+      "sha256": "812d013ff9ed47d93987fc56447f3d79658f69ebfa181102eb108f03e9763eb4"
+    },
+    {
+      "path": "dist/lite-dcdc-requirements.html",
+      "sha256": "04ad0b7f975eef27e0e17c1ae0a0af82eff7da9c76f562a705baf78bf7605de9"
+    },
+    {
+      "path": "dist/lite-dcdc-review.html",
+      "sha256": "d64bc448d9ce0be0f6bc1ea0cace34bab064e1e5d68c63842e7123242faeafa7"
+    },
+    {
+      "path": "dist/lite-development-scope.html",
+      "sha256": "d74e2db93aebd002c593f5f37bfc8b915732a614a0245d5d6a074469987b0f02"
+    },
+    {
+      "path": "dist/lite-ecu-power-map.json",
+      "sha256": "92b6be8a6b7f346dfe69dcfc8b0c548e8b2a43dc7dcd6497eda0434016eea577"
+    },
+    {
+      "path": "dist/lite-integrated-power-data.svg",
+      "sha256": "8d2c320135d1c60d88d807a0d21d713a07e2e9c8b86d60867c3e85e902fc6eb5"
+    },
+    {
+      "path": "dist/lite-power-architecture.html",
+      "sha256": "194c1eb59db1d0096a306ce540383bf4fd143d2703e8620e8e12a4dc1f3d06dc"
+    },
+    {
+      "path": "dist/lite-power-budget-estimates.csv",
+      "sha256": "6fc853c49a15d64a9703eab7c96b3cbf663afdaaf98911853f8b5a6a1467010f"
+    },
+    {
+      "path": "dist/lite-power-budget.html",
+      "sha256": "13b634ac3fe48006ce1fcb4c8e9d774c9e6a0b4fcd1cca47e2365267478da993"
+    },
+    {
+      "path": "dist/lite-power-budget.json",
+      "sha256": "d7d1209df562348b42339d52530c94617a0c7aba663bf663347665dcb595a405"
+    },
+    {
+      "path": "dist/lite-power-hv.svg",
+      "sha256": "3b7f2a4efb6d376599f552d2dd7c5bd47d06acc5d39424e54e4a69a03a863f70"
+    },
+    {
+      "path": "dist/lite-power-load-budget.csv",
+      "sha256": "a5f2ecab3e9795592e445b39fa83f2bd8c68367b299068da61f934b09bc67042"
+    },
+    {
+      "path": "dist/lite-power-lv.svg",
+      "sha256": "025f2d0c04826c81f9bda643ba8594e9047ec1528bfe7f5cd217bbbd76724ecf"
+    },
+    {
+      "path": "dist/lite-power-states.json",
+      "sha256": "591ebd1ec5457b2ebaa2e917f4ff4133eef56cd4f8b5aa8a779e3e7786d50ff1"
+    },
+    {
+      "path": "dist/lite-quote-lines.csv",
+      "sha256": "de2f6f30cdedb652d997707fb28b928c9f1a45620d03fa6925840a44bf8b8088"
+    },
+    {
+      "path": "dist/lite-requirements-rfq.html",
+      "sha256": "485ac81e69e2bc5414cd738c1c7f369147c43549494cf20d67b342e1b4b7141f"
+    },
+    {
+      "path": "dist/lite-supplier-response.csv",
+      "sha256": "b76546d6cd3825d093758886f7cb31264b34d1ef45f88c819a86db5539de3fca"
+    },
+    {
+      "path": "dist/lite-system-architecture.html",
+      "sha256": "be08d9e4fc6b13540a22c6d5dddfb5b478d95a8d81354917bbb7fbd957574efa"
+    },
+    {
+      "path": "dist/lite-system-interfaces.json",
+      "sha256": "ba3b24372518d9e2a1d5a3826aef6295a3bf04f5149e085b97b9a50a6a3db07d"
+    },
+    {
+      "path": "dist/lite-system-physical.svg",
+      "sha256": "c4c04af0a2c3ff11401b6406f3181900d888ebced15c41ad1df06362d5e3e9ce"
+    },
+    {
+      "path": "dist/navigation.css",
+      "sha256": "2f99de1f6214210f0844fce8ff00c503eb45ec85475396e7f7841a8402ba6a8d"
+    },
+    {
+      "path": "dist/navigation.js",
+      "sha256": "b4a02d85e7c36f66edc3c75484a5e763d1700a9a7ecdfb281bd1c597fec36cbe"
+    },
+    {
+      "path": "dist/physical.html",
+      "sha256": "9a5fcef85f1dde95081401de6dc0540780afd112263f675d93467b788774aa80"
+    },
+    {
+      "path": "dist/platform-baseline.json",
+      "sha256": "db2455de87951d428be1ef87c6dfd1731953f7e3c872db7769659a79155b0a78"
+    },
+    {
+      "path": "dist/platform-design.html",
+      "sha256": "a5078d8116383a584bb7b652e132a51cab4565db0e0de58a1bab2b246c5e3bef"
+    },
+    {
+      "path": "dist/project-status-2026-11-23.html",
+      "sha256": "3a2e208521ffdfbd6185e83208590b2d1da16dac6c2e92e96b48084b282bfdd9"
+    },
+    {
+      "path": "dist/project-status-plan-2026-11-24.html",
+      "sha256": "84044bdea53570ac7744eecede16d2f9ddafc99c63f96e88840fd7316ed29b96"
+    },
+    {
+      "path": "dist/project-status.html",
+      "sha256": "7c3324b6d28f5bc502295feb78c18cfa7b5b7fbef8c89d765b478b75aab8088d"
+    },
+    {
+      "path": "dist/read-access-policy.json",
+      "sha256": "5b702bfc2a5352add33cd4b1eb2a4bfe207db8e45c29c9ce762e12618fc99252"
+    },
+    {
+      "path": "dist/read-access.html",
+      "sha256": "252f69b74571ee90302047e86c968f2c5d7b6b7ff1fe1a27d174c7337c9344db"
+    },
+    {
+      "path": "dist/readonly-contract-checks.json",
+      "sha256": "ea6f8e2c5d4cfc1439ad7e419c7a6af3acceab0e8637f18edb008bb8d2724f8a"
+    },
+    {
+      "path": "dist/readonly-contract.html",
+      "sha256": "b3bfd9ec2f0642722925a24761ca6985fbf0305eb7c0b3e756cb4db69181d8d7"
+    },
+    {
+      "path": "dist/readonly-contract.json",
+      "sha256": "e7552e1e98438e96daae62ea3f00830f5ea496144565ea1613ee26c63c96febe"
+    },
+    {
+      "path": "dist/readonly-demo.html",
+      "sha256": "ae1d9c3d7eb50deec244f1f4bac9e47440ec1ed299176d4d9c278f3e27928007"
+    },
+    {
+      "path": "dist/readonly-demo.js",
+      "sha256": "579515a2d187ca3e0b8e2f4e75e24c11023abfa72a18df5d94291f8489ab3b78"
+    },
+    {
+      "path": "dist/readonly-live-checks.json",
+      "sha256": "00cf58d0414cea23bcb5783f8e60b5f29dea64247e6de3567605abd6431d9b5a"
+    },
+    {
+      "path": "dist/readonly-model.js",
+      "sha256": "21df3e8ffaa463783d850caa88615020baeec6989fce9e427ad9903ca50a96be"
+    },
+    {
+      "path": "dist/readonly-runtime-checks.json",
+      "sha256": "21ae52144f57ea24f65295ac0711a4332d4519024eecf28e126213afd8df0c19"
+    },
+    {
+      "path": "dist/readonly-runtime.html",
+      "sha256": "3b2ecf1a4b47ac75ebf4808857c67fdaa7cd1788b3058de530d76e8ef543e609"
+    },
+    {
+      "path": "dist/scenarios.html",
+      "sha256": "428c9da44dad2fceaacfd5b32764fd56dd6753615e76d6ed1113417693bb07ed"
+    },
+    {
+      "path": "dist/sev-architecture-v02.sysml",
+      "sha256": "4a0d7367de7d4f30a203eb53e8b0cc53a6786cd4ae2f466dce9f0847801c39b8"
+    },
+    {
+      "path": "dist/signal-mapping.json",
+      "sha256": "6ddcdafca9a7e0ba2f52a7ed8a522405473c2c41c1f511d765dd71b36a2be9c0"
+    },
+    {
+      "path": "dist/vehicle-readonly.html",
+      "sha256": "4c3141a5b73baab2e891e748c068ec96f7d41e9275a640e754b8000e880a826a"
+    },
+    {
+      "path": "integration/diagrams/package-lock.json",
+      "sha256": "c72b5a4aad4d4aa6a93331f4ae44b313715844f4b38c928245d13a8f059a5f89"
+    },
+    {
+      "path": "integration/diagrams/package.json",
+      "sha256": "4f2596788ba1cacb20ba4890daf13a19e99d8d6b5641fa3778bad7200962a191"
+    },
+    {
+      "path": "integration/diagrams/render.mjs",
+      "sha256": "3d0523c3db5598813fc2d51399095795374f6e776a13a279589a54ad75fa818b"
+    },
+    {
+      "path": "integration/diagrams/result.json",
+      "sha256": "769e80c8065323d29b0b87a92919a8ad49947e16b6c95b24fd72d047d7e86e92"
+    },
+    {
+      "path": "integration/kuksa/.gitignore",
+      "sha256": "6c36b28ca5e1c7e5d6009b543f599b2cd0d91283c159eaae8876b5106e10bad8"
+    },
+    {
+      "path": "integration/kuksa/check_contract_http.py",
+      "sha256": "9d3a8abb8073acb19777d74977ba1219739c1772aeecfdc7febe5443207e0b1e"
+    },
+    {
+      "path": "integration/kuksa/check_http.py",
+      "sha256": "5c3c38d1e697161d6ffc82c2512298a08a6cfcfaaaa85dc51495d90e96296c62"
+    },
+    {
+      "path": "integration/kuksa/check_live_contract.py",
+      "sha256": "60fd4bf725d61384e9a434a91c04b841ddb5f66dae4849929f7037f7e618e8e3"
+    },
+    {
+      "path": "integration/kuksa/compose.secure.yaml",
+      "sha256": "b9766aa7d5a0d21df4d594d75fab2041cebd1636ee2d304d093f769c2bbc3c90"
+    },
+    {
+      "path": "integration/kuksa/compose.yaml",
+      "sha256": "dd37aa886104317a7a96822519bc51b58e597bf1a231007da7a4b7a7e93f30e5"
+    },
+    {
+      "path": "integration/kuksa/guide.html",
+      "sha256": "52795f44df59ba237a9bd6c09105136db37bf31f5543a5a55c79b0e0b2b79d5e"
+    },
+    {
+      "path": "integration/kuksa/http-result.json",
+      "sha256": "d5406e4ef03146f47c68689b27cc67c37bc914fbbdf529d39872a01e5d6a88f8"
+    },
+    {
+      "path": "integration/kuksa/live.html",
+      "sha256": "0b52d3bc03a63c23afc13ddc0b243bf6af0b4c56b83d627d3170a94806fc0358"
+    },
+    {
+      "path": "integration/kuksa/live.py",
+      "sha256": "934c6adaad08b3d49c1a3ab82356bc550ddaf6a59f49963794c767428ddc4850"
+    },
+    {
+      "path": "integration/kuksa/requirements-macos-py314.lock.txt",
+      "sha256": "44874e2cf4d3eff6f85988c3b0073d79af6989c12b2862fd97eb83ecb54a9683"
+    },
+    {
+      "path": "integration/kuksa/requirements-security.txt",
+      "sha256": "1c8fb958f71f2e73f0c82460ab85c483e446b80f4e5254e96eb684b00606bad2"
+    },
+    {
+      "path": "integration/kuksa/requirements.txt",
+      "sha256": "ba7c305b8e175a60b4b3867b8dfff830cf085f5d2d11b000dd1928b8e2a97a68"
+    },
+    {
+      "path": "integration/kuksa/result.json",
+      "sha256": "a275a9ed492185bc64534f3df25c3e9dc8e0e8a0a0f27dda6743ddd81ad3e552"
+    },
+    {
+      "path": "integration/kuksa/run.py",
+      "sha256": "5cc48b3e4943669ac977bf5ad9a11814dacaad6d63ac6c43a67ade72b8d9cb76"
+    },
+    {
+      "path": "integration/kuksa/security-result.json",
+      "sha256": "be6adbd7c7233dc401ae08ab5d8e0393453614addb81cb310c4504996e181fa7"
+    },
+    {
+      "path": "integration/kuksa/security.py",
+      "sha256": "8495afd7612805f5a1b73a2a21ab3d8c01eadb37e9580e308d6f1df793796dba"
+    },
+    {
+      "path": "integration/kuksa/status_contract.py",
+      "sha256": "d12e959c06a0928e29c81fbea98b4d9cbe08113d717c79e576f015ea7a3dbb7e"
+    },
+    {
+      "path": "integration/kuksa/verify.py",
+      "sha256": "6c78aecd6a9ee4726fd9dd5d8beb3e74e26a16010afdca72f4177bec5e7792d8"
+    },
+    {
+      "path": "integration/kuksa/vss.json",
+      "sha256": "6c29a6528c42064303f03f2ee13ada7f56a9ec46cc5867daa882711b79f24d48"
+    },
+    {
+      "path": "models/lite-architecture.puml",
+      "sha256": "812d013ff9ed47d93987fc56447f3d79658f69ebfa181102eb108f03e9763eb4"
+    },
+    {
+      "path": "models/sev-architecture-v02.sysml",
+      "sha256": "4a0d7367de7d4f30a203eb53e8b0cc53a6786cd4ae2f466dce9f0847801c39b8"
+    },
+    {
+      "path": "tests/live-contract.test.cjs",
+      "sha256": "5e19b71272c06397ccc523375c83eb533d52ce216d841073ea0d95ed0c877179"
+    },
+    {
+      "path": "tests/readonly-model.test.cjs",
+      "sha256": "65d3ebb8e346db52ebdf02a6e665bd48314fcbd212e45a48ac5e3190f9bf0d30"
+    }
+  ]
+}

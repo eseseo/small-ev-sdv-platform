@@ -1,0 +1,9 @@
+name: sev-kuksa-secure
+services:
+  broker:
+    image: ghcr.io/eclipse-kuksa/kuksa-databroker:0.7.2@sha256:27a134f15e3caf79156c72434123babb26e9b80bd5423434c85061d074f74658
+    command: ['--address','0.0.0.0','--vss','/config/vss.json','--tls-cert','/config/server.pem','--tls-private-key','/config/server.key','--jwt-public-key','/config/jwt.pub']
+    ports: ['127.0.0.1:55557:55555']
+    volumes: ['${SEV_SECURE_RUNTIME:?Set isolated runtime directory}:/config:ro']
+    cap_drop: ['ALL']
+    security_opt: ['no-new-privileges:true']

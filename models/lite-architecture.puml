@@ -1,0 +1,80 @@
+@startuml
+top to bottom direction
+skinparam backgroundColor #FFFFFF
+skinparam defaultFontName sans-serif
+skinparam defaultFontSize 20
+skinparam shadowing false
+skinparam roundcorner 12
+skinparam nodesep 45
+skinparam ranksep 45
+skinparam ArrowColor #245BB2
+skinparam ArrowThickness 2
+skinparam rectangleBorderColor #627891
+skinparam rectangleBackgroundColor #FFFFFF
+skinparam packageStyle rectangle
+skinparam packageFontSize 24
+skinparam packageFontStyle bold
+skinparam packageBorderThickness 2
+skinparam packageBorderColor #7188A5
+title 소형 EV SDV 플랫폼 Lite · 계층별 아키텍처
+package "01  외부 서비스 · 정비" as L1 #EAF0F8 {
+  together {
+    rectangle "클라우드 · 고객 앱\n조회 / OTA / 원격 진단" as cloud
+    rectangle "정비기\n서비스 포트 접근" as tester
+  }
+  cloud -[hidden]right- tester
+}
+package "02  차량 연결 · 접근 보안" as L2 #FFF1D9 {
+  together {
+    rectangle "TCU · eCall\n인증된 외부 연결" as tcu
+    rectangle "보안 진단 게이트웨이\n접근 권한 검사 · 라우팅" as gw
+  }
+  tcu -right- gw
+}
+package "03  차량 서비스 · 연산" as L3 #E7EEFF {
+  together {
+    rectangle "중앙 컴퓨터\nIVI · 차량 API · KUKSA 후보\n진단 집계 · OTA 조정" as central
+    rectangle "Lite ADAS 연산부\nA안 스마트카메라 / 자체 SW 목표\nAEB · ACC · 차선 중앙 유지" as adas
+  }
+  central -[hidden]right- adas
+}
+package "04  차량 통신 백본" as L4 #DBEAFE {
+  rectangle "공통 Automotive Ethernet\nLite / Standard 공통 · 속도와 스위치 배치 미정" as eth
+}
+package "05  존 · 전용 제어기" as L5 #E1F3ED {
+  together {
+    rectangle "Front Zone\n앞문 · 램프 · 와이퍼\n근접 I/O · 전력 분배" as front
+    rectangle "Rear Zone\n뒷문 · 후미등 · 트렁크\n충전구 I/O · 전력 분배" as rear
+    rectangle "독립 제어기 묶음\nESC · EPS · VCU · BMS · ACU\n각 ECU의 판단·보호 유지" as ecu #FCE9EE
+  }
+  front -[hidden]right- rear
+  rear -[hidden]right- ecu
+}
+package "06  센서 · 주변 모듈 · 구동부" as L6 #F1EDF9 {
+  together {
+    rectangle "전방 주변 모듈\n도어 · 램프 · 와이퍼" as fi
+    rectangle "후방 주변 모듈\n도어 · 후미등 · 트렁크" as ri
+    rectangle "카메라 · 레이더\n수량 / 후방 처리 위치 미정" as sensor
+  }
+  fi -[hidden]right- ri
+  ri -[hidden]right- sensor
+}
+cloud -down- tcu
+tester -down- gw
+gw -down- central
+central -down- eth
+adas -down- eth
+eth -down- front
+eth -down- rear
+front -down- fi : CAN FD / LIN / I/O
+rear -down- ri : CAN FD / LIN / I/O
+adas -[#8154A4]down- sensor : 전용 영상·센서 링크
+adas -[#AC3455,dashed]down- ecu : 제어 요청·피드백
+central -[#AC3455,dashed]down- ecu : 진단·요청·상태
+legend bottom
+파랑: 네트워크 연결 방향 제안   보라: 전용 센서 링크
+빨강 점선: 논리 관계 / 버스·라우팅 미정
+계층은 역할 구분이며 실제 배선 순서나 독립 ECU 수를 의미하지 않습니다.
+센서 링크는 Ethernet·존을 경유한다는 뜻이 아닙니다.
+endlegend
+@enduml

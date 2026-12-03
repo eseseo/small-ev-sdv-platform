@@ -1,0 +1,407 @@
+{
+  "title": "소형 EV SDV 플랫폼 · 조회 계약",
+  "contractVersion": "vehicle-status.readonly.v0.1",
+  "status": "draft",
+  "interfaces": [
+    "PF-IF-01",
+    "PF-IF-02"
+  ],
+  "scope": "11 standard VSS signals; no commands; synthetic local evidence only",
+  "vssVersion": "5.0",
+  "vssCommit": "f23ba53be78a8bf2b8df2496bbfccb2860913892",
+  "driverPosition": "LEFT",
+  "signals": [
+    {
+      "id": "RO-01",
+      "key": "battery.soc",
+      "vssPath": "Vehicle.Powertrain.TractionBattery.StateOfCharge.Displayed",
+      "valueType": "number",
+      "unit": "percent",
+      "minimum": 0,
+      "maximum": 100,
+      "sourceOwnerProposal": "BMS",
+      "adapterPlacement": "중앙 컴퓨터 / 차량 신호 어댑터",
+      "sourcePlacementStatus": "proposal-not-vehicle-verified",
+      "variants": [
+        "Lite",
+        "Standard"
+      ],
+      "permission": "vehicle.status.read",
+      "staleAfterMs": 15000,
+      "thresholdStatus": "prototype-only-review-required",
+      "evidence": [
+        "K-R01",
+        "SEC-T01",
+        "W-R01"
+      ],
+      "plannedTests": [
+        "RO-C01",
+        "RO-C02",
+        "RO-C03",
+        "RO-C04"
+      ]
+    },
+    {
+      "id": "RO-02",
+      "key": "charge.isCharging",
+      "vssPath": "Vehicle.Powertrain.TractionBattery.Charging.IsCharging",
+      "valueType": "boolean",
+      "unit": null,
+      "minimum": null,
+      "maximum": null,
+      "sourceOwnerProposal": "충전 관리 ECU (VCU/OBC 역할 배분 미정)",
+      "adapterPlacement": "중앙 컴퓨터 / 차량 신호 어댑터",
+      "sourcePlacementStatus": "proposal-not-vehicle-verified",
+      "variants": [
+        "Lite",
+        "Standard"
+      ],
+      "permission": "vehicle.status.read",
+      "staleAfterMs": 15000,
+      "thresholdStatus": "prototype-only-review-required",
+      "evidence": [
+        "K-R01",
+        "SEC-T01",
+        "W-R01"
+      ],
+      "plannedTests": [
+        "RO-C01",
+        "RO-C02",
+        "RO-C03",
+        "RO-C04"
+      ]
+    },
+    {
+      "id": "RO-03",
+      "key": "charge.connectorConnected",
+      "vssPath": "Vehicle.Powertrain.TractionBattery.Charging.ChargingPort.AnyPosition.IsChargingCableConnected",
+      "valueType": "boolean",
+      "unit": null,
+      "minimum": null,
+      "maximum": null,
+      "sourceOwnerProposal": "충전 관리 ECU (VCU/OBC 역할 배분 미정)",
+      "adapterPlacement": "중앙 컴퓨터 / 차량 신호 어댑터",
+      "sourcePlacementStatus": "proposal-not-vehicle-verified",
+      "variants": [
+        "Lite",
+        "Standard"
+      ],
+      "permission": "vehicle.status.read",
+      "staleAfterMs": 15000,
+      "thresholdStatus": "prototype-only-review-required",
+      "evidence": [
+        "K-R01",
+        "SEC-T01",
+        "W-R01"
+      ],
+      "plannedTests": [
+        "RO-C01",
+        "RO-C02",
+        "RO-C03",
+        "RO-C04"
+      ]
+    },
+    {
+      "id": "RO-04",
+      "key": "doors.frontLeft.isOpen",
+      "vssPath": "Vehicle.Cabin.Door.Row1.DriverSide.IsOpen",
+      "valueType": "boolean",
+      "unit": null,
+      "minimum": null,
+      "maximum": null,
+      "sourceOwnerProposal": "Front Zone",
+      "adapterPlacement": "중앙 컴퓨터 / 차량 신호 어댑터",
+      "sourcePlacementStatus": "proposal-not-vehicle-verified",
+      "variants": [
+        "Lite",
+        "Standard"
+      ],
+      "permission": "vehicle.status.read",
+      "staleAfterMs": 15000,
+      "thresholdStatus": "prototype-only-review-required",
+      "evidence": [
+        "K-R01",
+        "SEC-T01",
+        "W-R01"
+      ],
+      "plannedTests": [
+        "RO-C01",
+        "RO-C02",
+        "RO-C03",
+        "RO-C04"
+      ]
+    },
+    {
+      "id": "RO-05",
+      "key": "doors.frontLeft.isLocked",
+      "vssPath": "Vehicle.Cabin.Door.Row1.DriverSide.IsLocked",
+      "valueType": "boolean",
+      "unit": null,
+      "minimum": null,
+      "maximum": null,
+      "sourceOwnerProposal": "Front Zone",
+      "adapterPlacement": "중앙 컴퓨터 / 차량 신호 어댑터",
+      "sourcePlacementStatus": "proposal-not-vehicle-verified",
+      "variants": [
+        "Lite",
+        "Standard"
+      ],
+      "permission": "vehicle.status.read",
+      "staleAfterMs": 15000,
+      "thresholdStatus": "prototype-only-review-required",
+      "evidence": [
+        "K-R01",
+        "SEC-T01",
+        "W-R01"
+      ],
+      "plannedTests": [
+        "RO-C01",
+        "RO-C02",
+        "RO-C03",
+        "RO-C04"
+      ]
+    },
+    {
+      "id": "RO-06",
+      "key": "doors.frontRight.isOpen",
+      "vssPath": "Vehicle.Cabin.Door.Row1.PassengerSide.IsOpen",
+      "valueType": "boolean",
+      "unit": null,
+      "minimum": null,
+      "maximum": null,
+      "sourceOwnerProposal": "Front Zone",
+      "adapterPlacement": "중앙 컴퓨터 / 차량 신호 어댑터",
+      "sourcePlacementStatus": "proposal-not-vehicle-verified",
+      "variants": [
+        "Lite",
+        "Standard"
+      ],
+      "permission": "vehicle.status.read",
+      "staleAfterMs": 15000,
+      "thresholdStatus": "prototype-only-review-required",
+      "evidence": [
+        "K-R01",
+        "SEC-T01",
+        "W-R01"
+      ],
+      "plannedTests": [
+        "RO-C01",
+        "RO-C02",
+        "RO-C03",
+        "RO-C04"
+      ]
+    },
+    {
+      "id": "RO-07",
+      "key": "doors.frontRight.isLocked",
+      "vssPath": "Vehicle.Cabin.Door.Row1.PassengerSide.IsLocked",
+      "valueType": "boolean",
+      "unit": null,
+      "minimum": null,
+      "maximum": null,
+      "sourceOwnerProposal": "Front Zone",
+      "adapterPlacement": "중앙 컴퓨터 / 차량 신호 어댑터",
+      "sourcePlacementStatus": "proposal-not-vehicle-verified",
+      "variants": [
+        "Lite",
+        "Standard"
+      ],
+      "permission": "vehicle.status.read",
+      "staleAfterMs": 15000,
+      "thresholdStatus": "prototype-only-review-required",
+      "evidence": [
+        "K-R01",
+        "SEC-T01",
+        "W-R01"
+      ],
+      "plannedTests": [
+        "RO-C01",
+        "RO-C02",
+        "RO-C03",
+        "RO-C04"
+      ]
+    },
+    {
+      "id": "RO-08",
+      "key": "doors.rearLeft.isOpen",
+      "vssPath": "Vehicle.Cabin.Door.Row2.DriverSide.IsOpen",
+      "valueType": "boolean",
+      "unit": null,
+      "minimum": null,
+      "maximum": null,
+      "sourceOwnerProposal": "Rear Zone",
+      "adapterPlacement": "중앙 컴퓨터 / 차량 신호 어댑터",
+      "sourcePlacementStatus": "proposal-not-vehicle-verified",
+      "variants": [
+        "Lite",
+        "Standard"
+      ],
+      "permission": "vehicle.status.read",
+      "staleAfterMs": 15000,
+      "thresholdStatus": "prototype-only-review-required",
+      "evidence": [
+        "K-R01",
+        "SEC-T01",
+        "W-R01"
+      ],
+      "plannedTests": [
+        "RO-C01",
+        "RO-C02",
+        "RO-C03",
+        "RO-C04"
+      ]
+    },
+    {
+      "id": "RO-09",
+      "key": "doors.rearLeft.isLocked",
+      "vssPath": "Vehicle.Cabin.Door.Row2.DriverSide.IsLocked",
+      "valueType": "boolean",
+      "unit": null,
+      "minimum": null,
+      "maximum": null,
+      "sourceOwnerProposal": "Rear Zone",
+      "adapterPlacement": "중앙 컴퓨터 / 차량 신호 어댑터",
+      "sourcePlacementStatus": "proposal-not-vehicle-verified",
+      "variants": [
+        "Lite",
+        "Standard"
+      ],
+      "permission": "vehicle.status.read",
+      "staleAfterMs": 15000,
+      "thresholdStatus": "prototype-only-review-required",
+      "evidence": [
+        "K-R01",
+        "SEC-T01",
+        "W-R01"
+      ],
+      "plannedTests": [
+        "RO-C01",
+        "RO-C02",
+        "RO-C03",
+        "RO-C04"
+      ]
+    },
+    {
+      "id": "RO-10",
+      "key": "doors.rearRight.isOpen",
+      "vssPath": "Vehicle.Cabin.Door.Row2.PassengerSide.IsOpen",
+      "valueType": "boolean",
+      "unit": null,
+      "minimum": null,
+      "maximum": null,
+      "sourceOwnerProposal": "Rear Zone",
+      "adapterPlacement": "중앙 컴퓨터 / 차량 신호 어댑터",
+      "sourcePlacementStatus": "proposal-not-vehicle-verified",
+      "variants": [
+        "Lite",
+        "Standard"
+      ],
+      "permission": "vehicle.status.read",
+      "staleAfterMs": 15000,
+      "thresholdStatus": "prototype-only-review-required",
+      "evidence": [
+        "K-R01",
+        "SEC-T01",
+        "W-R01"
+      ],
+      "plannedTests": [
+        "RO-C01",
+        "RO-C02",
+        "RO-C03",
+        "RO-C04"
+      ]
+    },
+    {
+      "id": "RO-11",
+      "key": "doors.rearRight.isLocked",
+      "vssPath": "Vehicle.Cabin.Door.Row2.PassengerSide.IsLocked",
+      "valueType": "boolean",
+      "unit": null,
+      "minimum": null,
+      "maximum": null,
+      "sourceOwnerProposal": "Rear Zone",
+      "adapterPlacement": "중앙 컴퓨터 / 차량 신호 어댑터",
+      "sourcePlacementStatus": "proposal-not-vehicle-verified",
+      "variants": [
+        "Lite",
+        "Standard"
+      ],
+      "permission": "vehicle.status.read",
+      "staleAfterMs": 15000,
+      "thresholdStatus": "prototype-only-review-required",
+      "evidence": [
+        "K-R01",
+        "SEC-T01",
+        "W-R01"
+      ],
+      "plannedTests": [
+        "RO-C01",
+        "RO-C02",
+        "RO-C03",
+        "RO-C04"
+      ]
+    }
+  ],
+  "excludedExtensions": [
+    {
+      "key": "charge.state",
+      "path": "Project.Charging.State",
+      "reason": "확장 제안이며 11신호 브로커 검증 제외. 두 boolean으로 WAITING/PAUSED/COMPLETE를 추정하지 않음"
+    }
+  ],
+  "qualityRules": {
+    "invalid": "잘못된 타입·범위·시간 형식 또는 미래 시각",
+    "unavailable": "값/시간 없음·미지원·권한 없음. 권한 없음은 API 계층에서 별도 403 처리",
+    "stale": "유효한 과거 표본이지만 연결 단절 또는 15초 초과",
+    "valid": "타입/범위/시간 유효하고 연결 정상이며 15초 이하"
+  },
+  "proposedApi": {
+    "method": "GET",
+    "path": "/api/v1/vehicles/{vehicleId}/status",
+    "transport": "HTTPS",
+    "auth": "고객/서비스 인증 + vehicleId별 읽기 권한; VIN은 인증 수단 아님",
+    "implemented": false,
+    "existingLocalEndpoint": "GET /api/status on loopback only",
+    "errors": {
+      "401": "인증 실패",
+      "403": "차량/신호 권한 없음",
+      "404": "허용된 컨텍스트의 대상 없음",
+      "405": "쓰기 메서드 미지원",
+      "503": "공급원 및 사용 가능한 캐시 없음"
+    },
+    "envelope": [
+      "contractVersion",
+      "vehicleId",
+      "variant",
+      "generatedAt",
+      "connectionState",
+      "signals"
+    ],
+    "sample": [
+      "value",
+      "observedAt",
+      "receivedAt",
+      "quality",
+      "source",
+      "sequence"
+    ],
+    "notes": [
+      "observedAt은 제공기 표본 시각; API 재조회 때 덮어쓰지 않음",
+      "receivedAt은 어댑터 수신 시각; generatedAt은 응답 생성 시각",
+      "sequence는 제공기 재시작 시 epoch/sessionId와 함께 비교하도록 후속 설계",
+      "스냅샷은 ECU 전체의 원자적 동시 측정을 보장하지 않음",
+      "권한 상실 시 캐시도 제공하지 않음",
+      "구독 전송 방식 미선정; 재연결 후 스냅샷 재동기화 및 품질 판정 필요"
+    ]
+  },
+  "qualityPrecedence": "missing value/time -> unavailable; malformed type/range/time -> invalid; disconnected/aged -> stale; otherwise valid",
+  "localImplementation": {
+    "date": "2026-11-26",
+    "endpoint": "GET /api/status",
+    "qualityAndMissingSignals": "implemented",
+    "httpInjectedChecks": 27,
+    "uiAssertions": 8,
+    "liveBrokerRetest": "7 checks passed; synthetic signals; 2026-11-26",
+    "customerApi": "not-implemented"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "engine": "PlantUML version 1.2026.7beta3 / 819db0b [2026-06-23 21:35:26 UTC]",
+  "package": "@plantuml/mcp-js@0.2.0",
+  "syntax": {
+    "valid": true,
+    "diagramType": "DescriptionDiagram",
+    "lineCount": 80,
+    "warnings": []
+  },
+  "rendered": true
+}

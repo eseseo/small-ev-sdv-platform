@@ -1,0 +1,19 @@
+load_group,mild_drive_W,winter_sustained_W,individual_peak_W,evidence
+중앙 컴퓨터·화면·오디오,45,70,100,engineering_assumption_unverified
+스마트카메라 ADAS,15,20,25,engineering_assumption_unverified
+전방 레이더,8,10,12,engineering_assumption_unverified
+후방 카메라,0,4,6,engineering_assumption_unverified
+TCU·키·전원관리,8,12,20,engineering_assumption_unverified
+Ethernet 스위치·게이트웨이,8,12,15,engineering_assumption_unverified
+앞·뒤 존 제어부,12,18,25,engineering_assumption_unverified
+VCU·BMS·ACU·충전 제어부,20,30,40,engineering_assumption_unverified
+접촉기 유지·기타 전원 제어,12,20,30,engineering_assumption_unverified
+외부·실내 조명,30,100,130,engineering_assumption_unverified
+송풍기,80,250,300,engineering_assumption_unverified
+냉각 팬·냉각 펌프,100,300,450,engineering_assumption_unverified
+와이퍼·워셔,0,80,160,engineering_assumption_unverified
+뒤 유리·미러 열선,0,220,250,engineering_assumption_unverified
+EPS 조향,40,80,800,engineering_assumption_unverified
+ESC·브레이크 펌프,15,30,500,engineering_assumption_unverified
+창문·도어 모터,0,0,300,engineering_assumption_unverified
+USB·소켓·경적·AVAS,25,80,180,engineering_assumption_unverified

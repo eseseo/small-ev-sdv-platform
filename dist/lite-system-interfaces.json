@@ -1,0 +1,103 @@
+{
+  "version": "0.1",
+  "date": "2026-11-29",
+  "status": "proposal-not-approved-not-vehicle-validated",
+  "interfaces": [
+    {
+      "id": "SYS-IF-01",
+      "endpoints": "이미지 센서 → 스마트카메라 SoC",
+      "data": "영상 / 프레임 시각",
+      "transportProposal": "모듈 내부 CSI-2 등 후보",
+      "openContract": "노출·프레임 드롭·시간 동기·자체 코드 실행권",
+      "requirements": "L-05,06"
+    },
+    {
+      "id": "SYS-IF-02",
+      "endpoints": "전방 레이더 → ADAS",
+      "data": "객체·속도·신뢰도·표본 시각",
+      "transportProposal": "CAN FD 후보; 원시 레이더 출력은 별도 검토",
+      "openContract": "객체/원시 출력 구분·주기·만료·동기·진단",
+      "requirements": "L-05,06"
+    },
+    {
+      "id": "SYS-IF-03",
+      "endpoints": "ADAS ↔ ESC/EPS/VCU",
+      "data": "제동·조향·구동 요청 / 실제 실행 피드백",
+      "transportProposal": "독립 CAN FD 제어 채널 제안",
+      "openContract": "IF-01~10 ACC 초안 연결; 중재·E2E·timeout·안전 분석 필요",
+      "requirements": "L-05,11"
+    },
+    {
+      "id": "SYS-IF-04",
+      "endpoints": "ADAS → 중앙/계기판",
+      "data": "활성 상태·경고·진단; 객체 목록은 필요 시",
+      "transportProposal": "CAN FD 기본 후보; Ethernet은 부품 지원 시",
+      "openContract": "계기판 경고 경로·중앙 고장 시 표시 방안 미결",
+      "requirements": "L-05,07"
+    },
+    {
+      "id": "SYS-IF-05",
+      "endpoints": "후방 영상 카메라 → 중앙",
+      "data": "표시용 영상·동기·카메라 제어",
+      "transportProposal": "GMSL 또는 FPD-Link SerDes 후보",
+      "openContract": "해상도·fps·CSI-2 입력·ISP·PoC·케이블·커넥터 선정",
+      "requirements": "L-06,07"
+    },
+    {
+      "id": "SYS-IF-06",
+      "endpoints": "중앙 ↔ Front/Rear Zone",
+      "data": "바디 상태·진단·허용된 요청",
+      "transportProposal": "Automotive Ethernet 스위치 개별 링크",
+      "openContract": "PHY 속도·서비스 정의·VLAN/QoS·wake·부팅 시간 미정",
+      "requirements": "L-07,10"
+    },
+    {
+      "id": "SYS-IF-07",
+      "endpoints": "존 ↔ 바디 모듈",
+      "data": "센서/스위치·램프·모터 제어",
+      "transportProposal": "LIN / CAN FD / 직접 I/O",
+      "openContract": "부하별 전류·퓨즈·보호·끼임 방지·로컬 스위치 경로",
+      "requirements": "L-07,08"
+    },
+    {
+      "id": "SYS-IF-08",
+      "endpoints": "BMS/VCU/OBC ↔ 게이트웨이",
+      "data": "SOC·충전·고장·에너지 상태",
+      "transportProposal": "별도 CAN FD 에너지/진단 채널 제안",
+      "openContract": "DBC·DID/DTC·신호 소유권·고전압 보호 책임",
+      "requirements": "L-03,09,10"
+    },
+    {
+      "id": "SYS-IF-09",
+      "endpoints": "차량 어댑터 ↔ KUKSA ↔ API",
+      "data": "11신호 조회 계약·품질·시각",
+      "transportProposal": "중앙 내 프로세스 통신 / SDK",
+      "openContract": "기존 readonly-contract 연결. 제어 루프 사용 금지",
+      "requirements": "L-10"
+    },
+    {
+      "id": "SYS-IF-10",
+      "endpoints": "TCU ↔ 클라우드",
+      "data": "차량 조회·인증된 진단·OTA 데이터",
+      "transportProposal": "차량발 TLS 세션 후보; 전송 프로토콜 미선정",
+      "openContract": "VIN은 식별자. 차량 인증서+사용자 차량별 권한·철회·감사",
+      "requirements": "L-08,10,11"
+    },
+    {
+      "id": "SYS-IF-11",
+      "endpoints": "정비기 ↔ 게이트웨이 ↔ ECU",
+      "data": "진단 읽기/허용된 정비 명령",
+      "transportProposal": "Ethernet/DoIP 및 CAN 진단 변환 후보",
+      "openContract": "대상 ECU·서비스별 허가·운행 조건·세션·기록",
+      "requirements": "L-10,11"
+    },
+    {
+      "id": "SYS-IF-12",
+      "endpoints": "스마트폰/NFC ↔ 키 인증 ↔ 존/VCU",
+      "data": "인증·해제·주행 허가",
+      "transportProposal": "BLE/UWB/NFC 등 부품 선정 후 확정",
+      "openContract": "로컬 인증·분실 철회·릴레이 방어·전원 고장 대안",
+      "requirements": "L-08,11"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "checkedAt": "2026-11-24T02:29:12.740531+00:00",
+  "status": "passed",
+  "checks": [
+    {
+      "id": "SEC-T01",
+      "status": "passed",
+      "detail": "Trusted TLS + scoped provider + reader: all 11 values match"
+    },
+    {
+      "id": "SEC-T02",
+      "status": "passed",
+      "detail": "Rejected with SDK/broker codes [16]"
+    },
+    {
+      "id": "SEC-T03",
+      "status": "passed",
+      "detail": "Rejected with SDK/broker codes [16]"
+    },
+    {
+      "id": "SEC-T04",
+      "status": "passed",
+      "detail": "Rejected with SDK/broker codes [16]"
+    },
+    {
+      "id": "SEC-T05",
+      "status": "passed",
+      "detail": "Rejected with SDK/broker codes [16]"
+    },
+    {
+      "id": "SEC-T06",
+      "status": "passed",
+      "detail": "Rejected with SDK/broker codes [403, 403]"
+    },
+    {
+      "id": "SEC-T07",
+      "status": "passed",
+      "detail": "Rejected with SDK/broker codes [7]"
+    },
+    {
+      "id": "SEC-T08",
+      "status": "passed",
+      "detail": "Rejected with SDK/broker codes [403]"
+    },
+    {
+      "id": "SEC-T09",
+      "status": "passed",
+      "detail": "Rejected with SDK/broker codes [403]"
+    },
+    {
+      "id": "SEC-T10",
+      "status": "passed",
+      "detail": "Rejected with SDK/broker codes [14]"
+    },
+    {
+      "id": "SEC-T11",
+      "status": "passed",
+      "detail": "Rejected with SDK/broker codes [14]"
+    },
+    {
+      "id": "SEC-T12",
+      "status": "passed",
+      "detail": "Rejected with SDK/broker codes [403, 403]"
+    },
+    {
+      "id": "SEC-T13",
+      "status": "passed",
+      "detail": "Denied write did not change SOC; valid reader still works"
+    }
+  ],
+  "scope": "local broker TLS/JWT; synthetic data; not customer login or production PKI"
+}

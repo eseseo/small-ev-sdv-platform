@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-11-24T02:15:50.335926+00:00",
+  "broker": "0.7.2",
+  "sdk": "0.6.0",
+  "vss": "5.0 subset",
+  "status": "passed",
+  "checks": [
+    {
+      "id": "K-R01",
+      "status": "passed",
+      "detail": "11 signals read back exactly"
+    },
+    {
+      "id": "K-R02",
+      "status": "passed",
+      "detail": "Subscription observed 70 -> 71"
+    },
+    {
+      "id": "K-R03",
+      "status": "passed",
+      "detail": "Closed/unlocked and connected/not charging remain distinct"
+    }
+  ],
+  "scope": "loopback synthetic data; no TLS/JWT or vehicle validation"
+}

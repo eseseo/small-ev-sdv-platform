@@ -1,0 +1,215 @@
+{
+  "date": "2026-11-30",
+  "status": "proposal-not-validated",
+  "modes": [
+    "P0",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8"
+  ],
+  "legend": {
+    "ON": "active",
+    "S": "low-power/wake/required-monitoring",
+    "OFF": "functional-power-off-target",
+    "C": "conditional"
+  },
+  "rows": [
+    {
+      "group": "전원관리 MCU / 키 인증",
+      "powerBranchProposal": "LV-A 상시 보호 분기",
+      "communicationProposal": "wake 입력 / CAN 후보",
+      "states": {
+        "P0": "S",
+        "P1": "ON",
+        "P2": "ON",
+        "P3": "ON",
+        "P4": "ON",
+        "P5": "S",
+        "P6": "S",
+        "P7": "ON",
+        "P8": "ON"
+      }
+    },
+    {
+      "group": "TCU / eCall",
+      "powerBranchProposal": "LV-A 개별 보호·게이팅",
+      "communicationProposal": "Ethernet → 중앙 / 외부 무선",
+      "states": {
+        "P0": "S",
+        "P1": "C",
+        "P2": "C",
+        "P3": "C",
+        "P4": "C",
+        "P5": "C",
+        "P6": "C",
+        "P7": "C",
+        "P8": "C"
+      }
+    },
+    {
+      "group": "VCU / BMS 제어부",
+      "powerBranchProposal": "LV-S 보호 우선 분기",
+      "communicationProposal": "CAN FD 제어 / 에너지 채널",
+      "states": {
+        "P0": "S",
+        "P1": "ON",
+        "P2": "C",
+        "P3": "ON",
+        "P4": "ON",
+        "P5": "ON",
+        "P6": "ON",
+        "P7": "ON",
+        "P8": "ON"
+      }
+    },
+    {
+      "group": "ESC / EPS / ACU",
+      "powerBranchProposal": "LV-S 개별 보호 분기",
+      "communicationProposal": "CAN FD 제어 / 안전 입력",
+      "states": {
+        "P0": "S",
+        "P1": "C",
+        "P2": "C",
+        "P3": "ON",
+        "P4": "ON",
+        "P5": "C",
+        "P6": "C",
+        "P7": "C",
+        "P8": "ON"
+      }
+    },
+    {
+      "group": "중앙 컴퓨터 / 화면",
+      "powerBranchProposal": "LV-C 서비스 분기",
+      "communicationProposal": "Ethernet → 스위치 / 영상 수신",
+      "states": {
+        "P0": "OFF",
+        "P1": "C",
+        "P2": "ON",
+        "P3": "ON",
+        "P4": "ON",
+        "P5": "C",
+        "P6": "C",
+        "P7": "ON",
+        "P8": "ON"
+      }
+    },
+    {
+      "group": "게이트웨이 MCU / 스위치",
+      "powerBranchProposal": "LV-A wake + LV-C 작동",
+      "communicationProposal": "Ethernet ↔ CAN FD 라우팅",
+      "states": {
+        "P0": "S",
+        "P1": "ON",
+        "P2": "ON",
+        "P3": "ON",
+        "P4": "ON",
+        "P5": "C",
+        "P6": "C",
+        "P7": "ON",
+        "P8": "ON"
+      }
+    },
+    {
+      "group": "스마트카메라 / ADAS",
+      "powerBranchProposal": "LV-D ADAS 보호 분기",
+      "communicationProposal": "CAN FD → ESC/EPS/VCU",
+      "states": {
+        "P0": "OFF",
+        "P1": "C",
+        "P2": "OFF",
+        "P3": "ON",
+        "P4": "ON",
+        "P5": "OFF",
+        "P6": "OFF",
+        "P7": "C",
+        "P8": "C"
+      }
+    },
+    {
+      "group": "전방 레이더",
+      "powerBranchProposal": "LV-D 별도 보호 출력",
+      "communicationProposal": "CAN FD → ADAS",
+      "states": {
+        "P0": "OFF",
+        "P1": "C",
+        "P2": "OFF",
+        "P3": "ON",
+        "P4": "ON",
+        "P5": "OFF",
+        "P6": "OFF",
+        "P7": "C",
+        "P8": "C"
+      }
+    },
+    {
+      "group": "후방 영상 카메라",
+      "powerBranchProposal": "LV-C 또는 존 전용 출력",
+      "communicationProposal": "GMSL / FPD-Link → 중앙",
+      "states": {
+        "P0": "OFF",
+        "P1": "OFF",
+        "P2": "C",
+        "P3": "C",
+        "P4": "C",
+        "P5": "OFF",
+        "P6": "OFF",
+        "P7": "C",
+        "P8": "C"
+      }
+    },
+    {
+      "group": "Front / Rear Zone",
+      "powerBranchProposal": "LV-Z 전후 독립 보호",
+      "communicationProposal": "Ethernet → 스위치 / 로컬 I/O",
+      "states": {
+        "P0": "S",
+        "P1": "ON",
+        "P2": "C",
+        "P3": "ON",
+        "P4": "ON",
+        "P5": "C",
+        "P6": "C",
+        "P7": "C",
+        "P8": "ON"
+      }
+    },
+    {
+      "group": "OBC 제어 / 충전 통신",
+      "powerBranchProposal": "LV-S 충전 제어 분기",
+      "communicationProposal": "CAN FD → BMS/VCU",
+      "states": {
+        "P0": "S",
+        "P1": "C",
+        "P2": "OFF",
+        "P3": "OFF",
+        "P4": "OFF",
+        "P5": "ON",
+        "P6": "ON",
+        "P7": "C",
+        "P8": "ON"
+      }
+    },
+    {
+      "group": "팬 / 펌프 / 바디 모터",
+      "powerBranchProposal": "LV-Z 부하별 보호 출력",
+      "communicationProposal": "LIN / PWM / 직접 I/O",
+      "states": {
+        "P0": "OFF",
+        "P1": "C",
+        "P2": "C",
+        "P3": "C",
+        "P4": "C",
+        "P5": "C",
+        "P6": "C",
+        "P7": "C",
+        "P8": "C"
+      }
+    }
+  ]
+}

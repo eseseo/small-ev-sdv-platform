@@ -1,0 +1,150 @@
+{
+  "Vehicle": {
+    "type": "branch",
+    "description": "Vehicle",
+    "children": {
+      "Powertrain": {
+        "type": "branch",
+        "description": "Powertrain",
+        "children": {
+          "TractionBattery": {
+            "type": "branch",
+            "description": "TractionBattery",
+            "children": {
+              "StateOfCharge": {
+                "type": "branch",
+                "description": "StateOfCharge",
+                "children": {
+                  "Displayed": {
+                    "type": "sensor",
+                    "datatype": "float",
+                    "description": "battery.soc (소형 EV SDV 플랫폼 test subset)",
+                    "unit": "percent",
+                    "min": 0,
+                    "max": 100
+                  }
+                }
+              },
+              "Charging": {
+                "type": "branch",
+                "description": "Charging",
+                "children": {
+                  "IsCharging": {
+                    "type": "sensor",
+                    "datatype": "boolean",
+                    "description": "charge.isCharging (소형 EV SDV 플랫폼 test subset)"
+                  },
+                  "ChargingPort": {
+                    "type": "branch",
+                    "description": "ChargingPort",
+                    "children": {
+                      "AnyPosition": {
+                        "type": "branch",
+                        "description": "AnyPosition",
+                        "children": {
+                          "IsChargingCableConnected": {
+                            "type": "sensor",
+                            "datatype": "boolean",
+                            "description": "charge.connectorConnected (소형 EV SDV 플랫폼 test subset)"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "Cabin": {
+        "type": "branch",
+        "description": "Cabin",
+        "children": {
+          "Door": {
+            "type": "branch",
+            "description": "Door",
+            "children": {
+              "Row1": {
+                "type": "branch",
+                "description": "Row1",
+                "children": {
+                  "DriverSide": {
+                    "type": "branch",
+                    "description": "DriverSide",
+                    "children": {
+                      "IsOpen": {
+                        "type": "actuator",
+                        "datatype": "boolean",
+                        "description": "doors.frontLeft.isOpen (소형 EV SDV 플랫폼 test subset)"
+                      },
+                      "IsLocked": {
+                        "type": "actuator",
+                        "datatype": "boolean",
+                        "description": "doors.frontLeft.isLocked (소형 EV SDV 플랫폼 test subset)"
+                      }
+                    }
+                  },
+                  "PassengerSide": {
+                    "type": "branch",
+                    "description": "PassengerSide",
+                    "children": {
+                      "IsOpen": {
+                        "type": "actuator",
+                        "datatype": "boolean",
+                        "description": "doors.frontRight.isOpen (소형 EV SDV 플랫폼 test subset)"
+                      },
+                      "IsLocked": {
+                        "type": "actuator",
+                        "datatype": "boolean",
+                        "description": "doors.frontRight.isLocked (소형 EV SDV 플랫폼 test subset)"
+                      }
+                    }
+                  }
+                }
+              },
+              "Row2": {
+                "type": "branch",
+                "description": "Row2",
+                "children": {
+                  "DriverSide": {
+                    "type": "branch",
+                    "description": "DriverSide",
+                    "children": {
+                      "IsOpen": {
+                        "type": "actuator",
+                        "datatype": "boolean",
+                        "description": "doors.rearLeft.isOpen (소형 EV SDV 플랫폼 test subset)"
+                      },
+                      "IsLocked": {
+                        "type": "actuator",
+                        "datatype": "boolean",
+                        "description": "doors.rearLeft.isLocked (소형 EV SDV 플랫폼 test subset)"
+                      }
+                    }
+                  },
+                  "PassengerSide": {
+                    "type": "branch",
+                    "description": "PassengerSide",
+                    "children": {
+                      "IsOpen": {
+                        "type": "actuator",
+                        "datatype": "boolean",
+                        "description": "doors.rearRight.isOpen (소형 EV SDV 플랫폼 test subset)"
+                      },
+                      "IsLocked": {
+                        "type": "actuator",
+                        "datatype": "boolean",
+                        "description": "doors.rearRight.isLocked (소형 EV SDV 플랫폼 test subset)"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+import { readFile, writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import * as viz from '@viz-js/viz';
+globalThis.Viz = { instance: () => (globalThis.sevViz ??= viz.instance()) };
+const engine = await import('./node_modules/@plantuml/mcp-js/engine.js');
+const root = new URL('../../', import.meta.url);
+const source = await readFile(new URL('models/lite-architecture.puml',root),'utf8');
+const syntax = JSON.parse(engine.checkSyntax(source));
+if (!syntax.valid) throw new Error(JSON.stringify(syntax));
+const result = JSON.parse(await new Promise(resolve => engine.renderSvg(source,resolve)));
+if (!result.valid || !result.svg?.includes('<svg')) throw new Error(JSON.stringify(result));
+await writeFile(new URL('dist/lite-architecture-plantuml.svg',root),result.svg);
+await writeFile(new URL('dist/lite-architecture.puml',root),source);
+const evidence = {engine:engine.version(),package:'@plantuml/mcp-js@0.2.0',syntax,rendered:true};
+await writeFile(new URL('integration/diagrams/result.json',root),JSON.stringify(evidence,null,2)+'\n');
+console.log(JSON.stringify(evidence));

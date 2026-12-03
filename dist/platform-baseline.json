@@ -1,0 +1,16 @@
+{
+  "revision": "2026-12-03",
+  "name": "소형 EV SDV 플랫폼",
+  "approved": {
+    "lite_ac": "7.4kW 단상",
+    "alternative": "6.6kW 재사용 비용 비교 대안",
+    "evidence": "2026-12-02 사용자 승인"
+  },
+  "sources": {
+    "power_budget": "lite-power-budget.json",
+    "power_states": "lite-power-states.json",
+    "ecu_map": "lite-ecu-power-map.json",
+    "interfaces": "lite-system-interfaces.json"
+  },
+  "migration": "기존 HTML/SVG 중복 표현은 단계적 이관 대상. 전체 자동 생성 전환 미완료."
+}

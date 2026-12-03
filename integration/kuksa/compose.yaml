@@ -1,0 +1,9 @@
+name: sev-kuksa-readonly
+services:
+  broker:
+    image: ghcr.io/eclipse-kuksa/kuksa-databroker:0.7.2@sha256:27a134f15e3caf79156c72434123babb26e9b80bd5423434c85061d074f74658
+    command: ['--insecure', '--disable-authorization', '--address', '0.0.0.0', '--vss', '/config/vss.json']
+    ports: ['127.0.0.1:55556:55555']
+    volumes: ['${SEV_KUKSA_SCHEMA:-./vss.json}:/config/vss.json:ro']
+    security_opt: ['no-new-privileges:true']
+    cap_drop: ['ALL']

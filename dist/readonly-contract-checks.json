@@ -1,0 +1,87 @@
+{
+  "status": "passed",
+  "scope": "offline contract reference, not deployed API or vehicle validation",
+  "checkedAt": "2026-11-24T10:12:31.871474+00:00",
+  "checks": [
+    {
+      "id": "RO-C01",
+      "status": "passed",
+      "detail": "11 standard paths match mapping and pinned VSS fixture; both variants declared"
+    },
+    {
+      "id": "false-is-valid",
+      "status": "passed"
+    },
+    {
+      "id": "soc-zero",
+      "status": "passed"
+    },
+    {
+      "id": "soc-maximum",
+      "status": "passed"
+    },
+    {
+      "id": "soc-boolean-denied",
+      "status": "passed"
+    },
+    {
+      "id": "soc-range",
+      "status": "passed"
+    },
+    {
+      "id": "bool-number-denied",
+      "status": "passed"
+    },
+    {
+      "id": "fresh-boundary",
+      "status": "passed"
+    },
+    {
+      "id": "stale-boundary",
+      "status": "passed"
+    },
+    {
+      "id": "disconnected-cache",
+      "status": "passed"
+    },
+    {
+      "id": "missing-value",
+      "status": "passed"
+    },
+    {
+      "id": "missing-time",
+      "status": "passed"
+    },
+    {
+      "id": "future-time",
+      "status": "passed"
+    },
+    {
+      "id": "malformed-time",
+      "status": "passed"
+    },
+    {
+      "id": "no-timezone",
+      "status": "passed"
+    },
+    {
+      "id": "soc-nan",
+      "status": "passed"
+    },
+    {
+      "id": "RO-C02",
+      "status": "passed",
+      "detail": "type/range cases"
+    },
+    {
+      "id": "RO-C03",
+      "status": "passed",
+      "detail": "freshness boundary cases"
+    },
+    {
+      "id": "RO-C04",
+      "status": "passed",
+      "detail": "missing/disconnected/future/malformed time cases"
+    }
+  ]
+}

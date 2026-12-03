@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-11-26T12:30:19.396756+00:00",
+  "status": "passed",
+  "scope": "Real pinned KUKSA 0.7.2 + SDK 0.6.0 + TLS/JWT + loopback HTTP; synthetic signals, not vehicle/customer authorization",
+  "checks": [
+    {
+      "id": "LIVE-C01",
+      "status": "passed",
+      "detail": "TLS/JWT provider writes 11 synthetic signals; actual HTTP reader returns matching valid values"
+    },
+    {
+      "id": "LIVE-C02",
+      "status": "passed",
+      "detail": "Actual broker stop classified as disconnected; cached samples stale and timestamps unchanged"
+    },
+    {
+      "id": "LIVE-C03",
+      "status": "passed",
+      "detail": "Broker restart and republish recover all 11 current values"
+    },
+    {
+      "id": "LIVE-C04",
+      "status": "passed",
+      "detail": "Actual JWT scope denial from SDK becomes HTTP 403; entire cache cleared"
+    },
+    {
+      "id": "LIVE-C05",
+      "status": "passed",
+      "detail": "Connection failure after denial does not resurrect cached values"
+    },
+    {
+      "id": "LIVE-C06",
+      "status": "passed",
+      "detail": "Expired real JWT rejected and HTTP does not return cached values"
+    },
+    {
+      "id": "LIVE-C07",
+      "status": "passed",
+      "detail": "Restoring authorized reader recovers normal query"
+    }
+  ],
+  "cleanup": "completed"
+}

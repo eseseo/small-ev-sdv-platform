@@ -1,0 +1,96 @@
+{
+  "version": "0.1",
+  "date": "2026-11-30",
+  "status": "draft-not-validated",
+  "voltageBaseline": "400V-class HV / 12V LV proposal",
+  "states": [
+    {
+      "id": "P0",
+      "name": "PARK_SLEEP",
+      "label": "주차·절전",
+      "entryGuard": "차속 0·주행 허가 없음·충전/OTA 없음·종료 완료",
+      "hvPolicy": "HV OPEN 확인 / DC/DC OFF 기본",
+      "lvPolicy": "키·웨이크·필요 감시만; TCU 주기/이벤트",
+      "exit": "유효 키·도어·충전 인렛·허가된 원격 요청 → P1"
+    },
+    {
+      "id": "P1",
+      "name": "WAKE_CHECK",
+      "label": "기동·조건 점검",
+      "entryGuard": "유효 wake, LV 전압·전원/통신 self-test",
+      "hvPolicy": "HV 기본 OPEN",
+      "lvPolicy": "전원관리 MCU·VCU/BMS·필요 존 우선 기동",
+      "exit": "서비스만 P2 / 주행 P3 / 충전 P5 / OTA P7 / 실패 P8"
+    },
+    {
+      "id": "P2",
+      "name": "ACCESSORY",
+      "label": "주차 서비스",
+      "entryGuard": "주차 상태·LV 예산 내",
+      "hvPolicy": "HV OPEN 기본; 유지충전 필요 시 별도 승인 HV 세션",
+      "lvPolicy": "중앙·화면·사용 존 선택 기동",
+      "exit": "주행 요청 P3 / 충전 P5 / OTA P7 / 종료 P8"
+    },
+    {
+      "id": "P3",
+      "name": "DRIVE_PREP",
+      "label": "주행 준비",
+      "entryGuard": "키 인증·케이블 미연결·BMS 허가·필수 ECU 정상",
+      "hvPolicy": "프리차지 및 HV 활성 절차; 실패 시 READY 금지",
+      "lvPolicy": "ESC/EPS/VCU·ADAS·경고 표시 기동",
+      "exit": "HV/ECU 준비 확인 → P4 / 실패 → P8 또는 고장 래치"
+    },
+    {
+      "id": "P4",
+      "name": "DRIVE_READY",
+      "label": "주행 가능·주행",
+      "entryGuard": "최종 주행 허가·HV 및 필수 ECU 준비",
+      "hvPolicy": "HV ACTIVE / DC/DC ON",
+      "lvPolicy": "운행 필수+요청 서비스; 중요 분기 유지",
+      "exit": "정차·P·주행 종료 조건 → P8. 충전/OTA 설치로 직접 전이 금지"
+    },
+    {
+      "id": "P5",
+      "name": "CHARGE_WAIT",
+      "label": "연결·예약 대기",
+      "entryGuard": "인렛/케이블 감지·구동 금지",
+      "hvPolicy": "HV OPEN 기본; handshake/검사 시 승인 절차",
+      "lvPolicy": "충전 ECU·BMS·열관리 감시; 나머지 절전",
+      "exit": "통신/전원/온도 조건 충족 → P6 / 해제 → P8"
+    },
+    {
+      "id": "P6",
+      "name": "CHARGE_ACTIVE",
+      "label": "AC/DC 충전",
+      "entryGuard": "충전 세션·BMS 허용·구동 금지",
+      "hvPolicy": "승인 충전 경로 ACTIVE; DC/DC 필요 시 ON",
+      "lvPolicy": "BMS·충전 ECU·필요 냉각 및 LV 지원",
+      "exit": "완료/예약중지 → P5 (전류 정지·안전 확인 후) / 장애 처리"
+    },
+    {
+      "id": "P7",
+      "name": "UPDATE_HOLD",
+      "label": "정차 OTA 설치",
+      "entryGuard": "주행 불가·전원 예산 확보·서명/호환·정비 정책 승인",
+      "hvPolicy": "기본 OPEN; 전원 유지를 위한 승인 HV 세션만",
+      "lvPolicy": "업데이트 대상·게이트웨이·필수 감시 유지",
+      "exit": "검증·커밋/복구 완료 → P8. 비중단 단계에서 임의 power-off 금지"
+    },
+    {
+      "id": "P8",
+      "name": "SHUTDOWN",
+      "label": "순차 종료",
+      "entryGuard": "주행/충전 토크·전류 종료 조건 확보",
+      "hvPolicy": "HV 해제 요청→OPEN 피드백→잔류 전압 확인",
+      "lvPolicy": "저장·진단·종료 ACK 후 비필수 레일 차단",
+      "exit": "HV/LV 안전 상태 확인 → P0 / 실패 → FAULT_LATCHED"
+    }
+  ],
+  "supervisorStates": [
+    "NORMAL",
+    "DEGRADED",
+    "EMERGENCY",
+    "FAULT_LATCHED"
+  ],
+  "allThresholds": "TBD; no production values validated"
+}

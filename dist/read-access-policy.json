@@ -1,0 +1,193 @@
+{
+  "title": "소형 EV SDV 플랫폼 · 고객/차량별 조회 권한",
+  "version": "vehicle-read-access.v0.1",
+  "status": "draft-review-pending",
+  "implemented": false,
+  "date": "2026-11-27",
+  "variants": [
+    "Lite",
+    "Standard"
+  ],
+  "groups": {
+    "energy.read": [
+      "battery.soc",
+      "charge.isCharging",
+      "charge.connectorConnected"
+    ],
+    "doors.status.read": [
+      "doors.frontLeft.isOpen",
+      "doors.frontLeft.isLocked",
+      "doors.frontRight.isOpen",
+      "doors.frontRight.isLocked",
+      "doors.rearLeft.isOpen",
+      "doors.rearLeft.isLocked",
+      "doors.rearRight.isOpen",
+      "doors.rearRight.isLocked"
+    ]
+  },
+  "baseScope": "vehicle.status.read",
+  "roles": {
+    "owner": {
+      "condition": "verified ownership and active vehicle-specific grant",
+      "groups": [
+        "energy.read",
+        "doors.status.read"
+      ]
+    },
+    "shared": {
+      "condition": "accepted invitation and owner-approved vehicle-specific grant",
+      "proposedDefaultGroups": [
+        "energy.read"
+      ],
+      "optionalGroups": [
+        "doors.status.read"
+      ]
+    },
+    "service": {
+      "condition": "approved work order, named service actor, explicit groups and expiry",
+      "defaultGroups": []
+    }
+  },
+  "grantFields": [
+    "grantId",
+    "subjectId",
+    "vehicleId",
+    "role",
+    "allowedGroups",
+    "status",
+    "notBefore",
+    "expiresAt",
+    "revision",
+    "createdBy",
+    "sessionBinding",
+    "purposeOrWorkOrder"
+  ],
+  "grantStates": [
+    "pending",
+    "active",
+    "revoked",
+    "expired"
+  ],
+  "decision": "authenticated subject + active session + active grant for exact vehicle + time window + requested signal allowlist + current revision",
+  "responsePolicy": {
+    "default": "only current grant allowed signals",
+    "explicitUnauthorizedSignal": "reject entire request with 403; no partial payload",
+    "unauthenticated": 401,
+    "unauthorized": 403,
+    "authorizationStoreUnavailable": 503,
+    "cache": "never bypass authorization; clear app cache on logout/denial; check authorization before cached response"
+  },
+  "revocation": {
+    "durableChange": "revoke grant and increment revision before acknowledging administrative action",
+    "beforeResponse": "recheck revision before release; never use token claims as sole authority",
+    "subscription": "reauthorize before delivery; terminate on revoked/expired/unknown authorization",
+    "timingSla": "TBD before deployment; no instant offline guarantee",
+    "limitation": "already delivered data, screenshots, and in-flight bytes cannot be recalled"
+  },
+  "exclusions": [
+    "actuation",
+    "location",
+    "trip history",
+    "cabin images",
+    "diagnostic write/reset",
+    "production identity provider selection"
+  ],
+  "tests": [
+    {
+      "id": "AUTH-01",
+      "trigger": "미로그인·잘못된 서명·발급자/대상 불일치·만료",
+      "expected": "401, 데이터·캐시 없음",
+      "status": "planned"
+    },
+    {
+      "id": "AUTH-02",
+      "trigger": "차량 A 사용자로 차량 B ID 요청",
+      "expected": "403, 차량 존재·소유자 정보 노출 없음",
+      "status": "planned"
+    },
+    {
+      "id": "AUTH-03",
+      "trigger": "검증된 소유자 + 유효한 해당 차량 권한",
+      "expected": "11개 신호 조회; 제어 권한은 생성되지 않음",
+      "status": "planned"
+    },
+    {
+      "id": "AUTH-04",
+      "trigger": "공유 사용자에게 에너지 조회만 부여",
+      "expected": "기본 응답 3개; 문 상태 명시 요청은 403",
+      "status": "planned"
+    },
+    {
+      "id": "AUTH-05",
+      "trigger": "문 상태 권한 추가 후 다시 회수",
+      "expected": "추가한 8개만 허용/회수; 회수 뒤 신규 응답·캐시에서 제거",
+      "status": "planned"
+    },
+    {
+      "id": "AUTH-06",
+      "trigger": "초대만 발급되고 수락 전",
+      "expected": "조회 권한 없음; 초대 링크 자체를 API 자격증명으로 사용하지 않음",
+      "status": "planned"
+    },
+    {
+      "id": "AUTH-07",
+      "trigger": "정비 작업번호·고객 승인·차량·만료 중 하나 불충족",
+      "expected": "조회 거부; 정비 역할만으로 전 차량 조회 불가",
+      "status": "planned"
+    },
+    {
+      "id": "AUTH-08",
+      "trigger": "권한 회수 후 아직 만료되지 않은 액세스 토큰 재사용",
+      "expected": "현재 권한 기록 확인 후 403; 토큰 만료까지 허용하지 않음",
+      "status": "planned"
+    },
+    {
+      "id": "AUTH-09",
+      "trigger": "회수와 조회가 동시에 실행",
+      "expected": "응답 직전 권한 revision 재확인; 회수 확인된 응답에 값 없음",
+      "status": "planned"
+    },
+    {
+      "id": "AUTH-10",
+      "trigger": "구독 연결 중 권한 만료/회수",
+      "expected": "다음 전달 전 권한 확인, 구독 종료, 재연결 거부",
+      "status": "planned"
+    },
+    {
+      "id": "AUTH-11",
+      "trigger": "권한 저장소 장애",
+      "expected": "503, 권한을 확인하지 못한 캐시·새 데이터 반환 없음",
+      "status": "planned"
+    },
+    {
+      "id": "AUTH-12",
+      "trigger": "소유권 이전 완료",
+      "expected": "이전 소유자·종속 공유/정비 권한 회수, 새 소유자는 검증 후 신규 부여",
+      "status": "planned"
+    },
+    {
+      "id": "AUTH-13",
+      "trigger": "사용자가 role·scope·vehicleId를 임의 수정",
+      "expected": "서버 권한 기록 우선; 요청 값으로 권한 확대 불가",
+      "status": "planned"
+    },
+    {
+      "id": "AUTH-14",
+      "trigger": "유효한 권한은 있지만 차량 통신 단절",
+      "expected": "허용 신호만 stale 처리; 인증 실패와 구분",
+      "status": "planned"
+    },
+    {
+      "id": "AUTH-15",
+      "trigger": "Lite/Standard 동일 역할·그룹 요청",
+      "expected": "동일 권한 의미와 오류 규칙; 옵션 없음은 권한 없음과 구분",
+      "status": "planned"
+    },
+    {
+      "id": "AUTH-16",
+      "trigger": "로그아웃·분실 기기 세션 회수",
+      "expected": "해당 세션의 신규 조회/구독 차단; 다른 허용 세션은 정책대로 유지",
+      "status": "planned"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+.document-navigation{position:sticky;top:0;z-index:9999;display:flex;align-items:center;gap:20px;padding:12px 24px;background:#142843;color:#fff;box-shadow:0 2px 8px #0002;font:16px/1.5 system-ui,sans-serif}
+.document-navigation button{font:inherit;cursor:pointer;background:#fff;color:#142843;border:1px solid #fff;border-radius:8px;min-height:44px;padding:8px 20px}
+.document-navigation a{color:#fff;text-decoration:underline}
+.document-navigation button:focus-visible,.document-navigation a:focus-visible{outline:3px solid #ffcf66;outline-offset:3px}
+@media print{.document-navigation{display:none}}
