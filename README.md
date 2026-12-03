@@ -20,3 +20,16 @@
 ## 공개 범위
 
 라이선스는 아직 결정되지 않았습니다. 외부 라이브러리의 라이선스는 해당 패키지에 따릅니다. 원문 첨부자료나 인증정보는 포함하지 않습니다.
+
+## SSOT 자동 반영
+
+`dist/platform-baseline.json`의 승인 AC 기준과 `dist/lite-power-budget.json`의 loads/assumptions를 수정한 뒤 다음을 실행합니다.
+
+```sh
+python3 scripts/build_ssot.py
+python3 scripts/build_ssot.py --check
+```
+
+HTML 5개는 `templates/`를 원본으로 생성합니다. 생성된 dist HTML의 직접 수정은 다음 생성 시 사라집니다. 전력 합계·DC/DC 계산값·주차 배터리 계산값·부하 CSV도 재계산합니다. GitHub Actions가 생성 누락을 검사합니다.
+
+아키텍처 SVG, 전원 상태표 및 과거 참고 문서는 아직 자동 생성 범위 밖입니다. 공급사 제품 사양과 비교 예시 값은 플랫폼 승인값과 구분합니다. 현재는 전 문서의 완전한 SSOT 전환이 아니라 승인 AC와 전력 예산의 자동 반영 단계입니다.

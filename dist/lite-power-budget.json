@@ -115,9 +115,9 @@
     "mild_W": 418,
     "winter_W": 1336,
     "sum_individual_peak_W": 3343,
-    "dcdc_output_target_W": 1903.1999999999998,
-    "parking_Ah": 12.553333333333333,
-    "battery_capacity_Ah": 35.86666666666667
+    "dcdc_output_target_W": 1903.2,
+    "parking_Ah": 12.553333333333335,
+    "battery_capacity_Ah": 35.866666666666674
   },
   "assumptions": {
     "lv_charge_allowance_W": 250,

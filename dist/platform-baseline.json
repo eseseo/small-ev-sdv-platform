@@ -12,5 +12,5 @@
     "ecu_map": "lite-ecu-power-map.json",
     "interfaces": "lite-system-interfaces.json"
   },
-  "migration": "기존 HTML/SVG 중복 표현은 단계적 이관 대상. 전체 자동 생성 전환 미완료."
+  "migration": "AC 승인 사양·전력 예산 주요 수치·부하표 자동 생성 적용. 나머지 아키텍처/역사 문서는 이관 대상."
 }
