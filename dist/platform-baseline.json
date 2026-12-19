@@ -1,10 +1,10 @@
 {
-  "revision": "2026-12-03",
+  "revision": "2026-12-15",
   "name": "소형 EV SDV 플랫폼",
   "approved": {
-    "lite_ac": "7.4kW 단상",
-    "alternative": "6.6kW 재사용 비용 비교 대안",
-    "evidence": "2026-12-02 사용자 승인"
+    "lite_ac": "AC 완속 전용 · 출력 재선정",
+    "alternative": "기존 6.6/7.4kW는 이전 비교안",
+    "evidence": "2026-12-15 Lite 재정의"
   },
   "sources": {
     "power_budget": "lite-power-budget.json",
@@ -12,5 +12,32 @@
     "ecu_map": "lite-ecu-power-map.json",
     "interfaces": "lite-system-interfaces.json"
   },
-  "migration": "전력 예산·AC 승인값, 전원 모드, ECU 상태표와 통합 매핑 SVG 자동 생성. 초기 참고 아키텍처 도면은 역사 자료로 유지."
+  "migration": "전력 예산·AC 승인값, 전원 모드, ECU 상태표와 통합 매핑 SVG 자동 생성. 초기 참고 아키텍처 도면은 역사 자료로 유지.",
+  "lite_product": {
+    "status": "approved_direction",
+    "body": "도심형 소형차",
+    "max_speed_kmh": 100,
+    "range_target_km": 100,
+    "range_test_basis": "미정; 도심·혼합 목표, 100km/h 정속 보증 아님",
+    "charging": "AC 완속 전용; DC 급속 제외",
+    "battery_kwh": null,
+    "seats": 5,
+    "adas": "AEB·ACC·차선 중앙 유지 기존 방향 유지; 상세 ODD 재검토",
+    "evidence": "2026-12-15 사용자 승인",
+    "supersedes": "도심형 크로스오버 / 약 40kWh / 250km 목표",
+    "ac_power": "기존 7.4kW 기준은 재검토 대상; 새 배터리·사용 패턴 기준으로 재선정"
+  },
+  "previous_ac_decision": {
+    "lite_ac": "7.4kW 단상",
+    "alternative": "6.6kW 재사용 비용 비교 대안",
+    "evidence": "2026-12-02 사용자 승인"
+  },
+  "product_tiers": {
+    "Lite": "초저가 도심형 소형차",
+    "Standard": "일반 승용 EV · 상세 미정",
+    "Luxury": "고급 EV · 추후 개발"
+  },
+  "historical_candidates": {
+    "standard": "기존 40kWh·250km안은 검토 후보이며 승인 사양 아님"
+  }
 }

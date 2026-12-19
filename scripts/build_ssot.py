@@ -11,8 +11,21 @@ from power_views import render
 v.update(render(d))
 outputs={d/'lite-power-budget.json':json.dumps(q,ensure_ascii=False,indent=2), d/'lite-integrated-power-data.svg':v['integrated_svg']}
 for f in (p/'templates').glob('*.html'):
- s=re.sub(r'\{\{(\w+)\}\}',lambda match:v[match[1]],f.read_text());outputs[d/f.name]=s
+ s=re.sub(r'\{\{(\w+)\}\}',lambda match:v[match[1]],f.read_text())
+ product=b.get('lite_product')
+ if product:
+  notice='<aside style="padding:20px;background:#eaf0fb;border-left:5px solid #2456aa;margin:20px 0"><b>최신 Lite 기준 · '+html.escape(b['revision'])+'</b><p>'+html.escape(product['body'])+' / 최고속도 '+str(product['max_speed_kmh'])+'km/h / 주행거리 '+str(product['range_target_km'])+'km 목표 / '+html.escape(product['charging'])+'</p><p>배터리 용량·시험 기준·AC 출력 재산정. 기존 40kWh·250km 계산은 이전안 참고이며 최신 Lite 성능을 뜻하지 않습니다.</p></aside>'
+  pos=s.index('>',s.index('<main'))+1
+  s=s[:pos]+notice+s[pos:]
+ outputs[d/f.name]=s
 buf=io.StringIO(newline='');writer=csv.writer(buf);writer.writerow(['load_group','mild_drive_W','winter_sustained_W','individual_peak_W','evidence']);writer.writerows((x['group'],x['mild_W'],x['winter_W'],x['peak_W'],'engineering_assumption_unverified') for x in loads);outputs[d/'lite-power-budget-estimates.csv']=buf.getvalue()
+
+product=b['lite_product']
+style='body{margin:0;background:#edf2f8;color:#172940;font:18px/1.7 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:30px}section,header{background:white;border:1px solid #d7e0ec;border-radius:16px;padding:26px;margin:20px 0}table{border-collapse:collapse;width:100%}td,th{padding:14px;text-align:left;border-bottom:1px solid #d7e0ec}a{color:#2456aa}'
+rows=[('제품','Lite · '+product['body']),('포지션',b['product_tiers']['Lite']),('좌석',str(product['seats'])+'인승 · 기존 방향 유지'),('최고속도',str(product['max_speed_kmh'])+'km/h 목표'),('주행거리',str(product['range_target_km'])+'km 목표'),('주행거리 시험 기준',product['range_test_basis']),('충전',product['charging']),('AC 출력',product['ac_power']),('배터리','용량·전압·셀 구성 미정'),('ADAS',product['adas']),('판매가격','새 Lite 목표 미정 · 기존 €19,990는 이전 목표'),('Standard',b['product_tiers']['Standard']),('Luxury',b['product_tiers']['Luxury'])]
+page='<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lite 최신 제품 정의</title><style>'+style+'</style><main><nav><a href="/">전체 설계</a> · <a href="/platform-baseline.json">SSOT 원본</a></nav><header><p>사용자 승인 방향 · '+html.escape(b['revision'])+'</p><h1>Lite 최신 제품 정의</h1><p>초저가 도심형 소형차로 재정의했습니다. 제품 방향 승인이며 실차 성능 검증 전입니다.</p></header><section><table>'+''.join('<tr><th>'+html.escape(k)+'</th><td>'+html.escape(v)+'</td></tr>' for k,v in rows)+'</table></section><section><h2>이전안의 처리</h2><p>크로스오버·40kWh·250km·DC 급속 포함 자료는 이전 검토안입니다. Standard의 검토 후보로만 보존하며 자동 확정하지 않습니다. 기존 전력 예산·DC/DC 후보도 새 Lite 부하와 배터리 구성에 맞춰 재검토합니다.</p><h2>다음 단계</h2><p>100km 목표의 측정 조건과 에너지 소비 가정을 정리해 배터리 후보 용량을 비교합니다. 배터리 용량·전압·모터 출력을 이번에 임의 확정하지 않았습니다.</p></section></main></html>'
+outputs[d/'lite-product-definition.html']=page
+
 stale=[]
 for f,s in outputs.items():
  if '--check' in sys.argv:
