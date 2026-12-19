@@ -36,6 +36,10 @@ from lite_powertrain import render as powertrain_render
 powertrain_page,powertrain_results=powertrain_render(d)
 outputs[d/'lite-powertrain-review.html']=powertrain_page
 outputs[d/'lite-powertrain-results.json']=json.dumps(powertrain_results,ensure_ascii=False,indent=2)
+from component_review import render as component_render
+component_page,component_results=component_render(d)
+outputs[d/'lite-component-review.html']=component_page
+outputs[d/'lite-component-cost-results.json']=json.dumps(component_results,ensure_ascii=False,indent=2)
 from abbreviations import process_outputs
 process_outputs(d,outputs)
 stale=[]

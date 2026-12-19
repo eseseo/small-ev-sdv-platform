@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Gotion IFP28148115A-52Ah",
+    "cell_count": 120,
+    "nominal_kwh": 19.968,
+    "currency": "USD",
+    "cell_only_total": 1320
+  },
+  {
+    "name": "EVE LF50K 50Ah",
+    "cell_count": 128,
+    "nominal_kwh": 20.48,
+    "currency": "EUR",
+    "cell_only_total": 1585.92
+  },
+  {
+    "name": "REPT CB3914895EA 50Ah",
+    "cell_count": 128,
+    "nominal_kwh": 20.48,
+    "currency": "EUR",
+    "cell_only_total": 2215.68
+  },
+  {
+    "name": "Headway HW-38120HP 8Ah",
+    "cell_count": 840,
+    "nominal_kwh": 21.504,
+    "currency": "USD",
+    "cell_only_total": 12591.6
+  }
+]
