@@ -1,0 +1,7 @@
+﻿document_id,revision,candidate,order_lot_sets,currency,incoterms_named_place,set_models_motor_inverter_gearbox,base_set_unit,mandatory_extra_unit,royalty_unit,logistics_unit,nonrecoverable_tax_unit,recoverable_vat_unit_cashflow_only,nre_unamortized,nre_already_in_unit_reference,lifetime_units,evidence_quote_id_valid_until,technical_status,scope_status,missing_cost_items,notes
+LITE-EDRIVE-RFQ-001,draft-1,A,1,,,,,,,,,,,,,,,,,
+LITE-EDRIVE-RFQ-001,draft-1,A,100,,,,,,,,,,,,,,,,,
+LITE-EDRIVE-RFQ-001,draft-1,A,1000,,,,,,,,,,,,,,,,,
+LITE-EDRIVE-RFQ-001,draft-1,B,1,,,,,,,,,,,,,,,,,
+LITE-EDRIVE-RFQ-001,draft-1,B,100,,,,,,,,,,,,,,,,,
+LITE-EDRIVE-RFQ-001,draft-1,B,1000,,,,,,,,,,,,,,,,,

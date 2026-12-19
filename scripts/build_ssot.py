@@ -40,6 +40,8 @@ from component_review import render as component_render
 component_page,component_results=component_render(d)
 outputs[d/'lite-component-review.html']=component_page
 outputs[d/'lite-component-cost-results.json']=json.dumps(component_results,ensure_ascii=False,indent=2)
+from drive_rfq import render as drive_rfq_render
+outputs.update(drive_rfq_render(d))
 from abbreviations import process_outputs
 process_outputs(d,outputs)
 stale=[]
