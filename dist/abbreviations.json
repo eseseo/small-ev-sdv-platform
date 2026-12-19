@@ -646,5 +646,17 @@
   "Crr": {
     "full_name": "Rolling Resistance Coefficient",
     "meaning_ko": "구름저항계수"
+  },
+  "S": {
+    "full_name": "Series",
+    "meaning_ko": "셀 구성 표기에서 직렬 개수; 전원 상태표 S는 별도 절전 상태 코드"
+  },
+  "P": {
+    "full_name": "Parallel",
+    "meaning_ko": "셀 구성 표기에서 병렬 개수"
+  },
+  "C-rate": {
+    "full_name": "Capacity-normalized Charge/Discharge Rate",
+    "meaning_ko": "용량 대비 충방전 전류 비율; 1C 전류는 명목 Ah와 같은 수치의 A"
   }
 }

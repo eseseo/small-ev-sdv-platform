@@ -1,0 +1,67 @@
+{
+  "status": "engineering_proposal_not_supplier_specification",
+  "cell_nominal_v": 3.2,
+  "cell_arithmetic_low_v": 2.5,
+  "cell_arithmetic_high_v": 3.65,
+  "motor_peak_kw": 50,
+  "motor_inverter_efficiency": 0.9,
+  "peak_aux_kw": 3,
+  "loaded_mass_kg": 1600,
+  "crr": 0.011,
+  "cda_m2": 0.7,
+  "rho": 1.225,
+  "gear_efficiency": 0.95,
+  "gear_ratio": 9,
+  "wheel_radius_m": 0.28,
+  "peak_torque_nm": 120,
+  "rotating_mass_factor": 1.05,
+  "power_margin": 0.1,
+  "pack_candidates": [
+    {
+      "label": "64S1P · 저전압 비교",
+      "series": 64,
+      "parallel": 1,
+      "cell_ah": 100
+    },
+    {
+      "label": "96S1P · 비용 비교",
+      "series": 96,
+      "parallel": 1,
+      "cell_ah": 65
+    },
+    {
+      "label": "120S1P · 우선 검토",
+      "series": 120,
+      "parallel": 1,
+      "cell_ah": 52
+    },
+    {
+      "label": "128S1P · 상한 전압 주의",
+      "series": 128,
+      "parallel": 1,
+      "cell_ah": 50
+    }
+  ],
+  "road_cases": [
+    {
+      "label": "평지 정속",
+      "speed_kmh": 100,
+      "grade": 0
+    },
+    {
+      "label": "근교 등판",
+      "speed_kmh": 80,
+      "grade": 0.05
+    },
+    {
+      "label": "도심 등판",
+      "speed_kmh": 50,
+      "grade": 0.1
+    },
+    {
+      "label": "급경사 저속",
+      "speed_kmh": 20,
+      "grade": 0.2
+    }
+  ]
+}

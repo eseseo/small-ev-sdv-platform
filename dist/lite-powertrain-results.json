@@ -1,0 +1,117 @@
+{
+  "packs": [
+    {
+      "label": "64S1P · 저전압 비교",
+      "series": 64,
+      "parallel": 1,
+      "cell_ah": 100,
+      "cell_count": 64,
+      "nominal_v": 204.8,
+      "arithmetic_low_v": 160.0,
+      "arithmetic_high_v": 233.6,
+      "pack_ah": 100,
+      "nominal_kwh": 20.48,
+      "peak_dc_kw": 58.55555555555556,
+      "low_voltage_current_a": 365.97222222222223,
+      "cell_c_rate": 3.6597222222222223
+    },
+    {
+      "label": "96S1P · 비용 비교",
+      "series": 96,
+      "parallel": 1,
+      "cell_ah": 65,
+      "cell_count": 96,
+      "nominal_v": 307.20000000000005,
+      "arithmetic_low_v": 240.0,
+      "arithmetic_high_v": 350.4,
+      "pack_ah": 65,
+      "nominal_kwh": 19.968000000000004,
+      "peak_dc_kw": 58.55555555555556,
+      "low_voltage_current_a": 243.98148148148147,
+      "cell_c_rate": 3.7535612535612533
+    },
+    {
+      "label": "120S1P · 우선 검토",
+      "series": 120,
+      "parallel": 1,
+      "cell_ah": 52,
+      "cell_count": 120,
+      "nominal_v": 384.0,
+      "arithmetic_low_v": 300.0,
+      "arithmetic_high_v": 438.0,
+      "pack_ah": 52,
+      "nominal_kwh": 19.968,
+      "peak_dc_kw": 58.55555555555556,
+      "low_voltage_current_a": 195.1851851851852,
+      "cell_c_rate": 3.7535612535612537
+    },
+    {
+      "label": "128S1P · 상한 전압 주의",
+      "series": 128,
+      "parallel": 1,
+      "cell_ah": 50,
+      "cell_count": 128,
+      "nominal_v": 409.6,
+      "arithmetic_low_v": 320.0,
+      "arithmetic_high_v": 467.2,
+      "pack_ah": 50,
+      "nominal_kwh": 20.48,
+      "peak_dc_kw": 58.55555555555556,
+      "low_voltage_current_a": 182.98611111111111,
+      "cell_c_rate": 3.6597222222222223
+    }
+  ],
+  "roads": [
+    {
+      "label": "평지 정속",
+      "speed_kmh": 100,
+      "grade": 0,
+      "motor_shaft_kw": 14.72168471590499,
+      "motor_torque_nm": 16.48828688181359,
+      "with_margin_kw": 16.193853187495492
+    },
+    {
+      "label": "근교 등판",
+      "speed_kmh": 80,
+      "grade": 0.05,
+      "motor_shaft_kw": 27.321399168055066,
+      "motor_torque_nm": 38.249958835277106,
+      "with_margin_kw": 30.053539084860574
+    },
+    {
+      "label": "도심 등판",
+      "speed_kmh": 50,
+      "grade": 0.1,
+      "motor_shaft_kw": 26.55432630391057,
+      "motor_torque_nm": 59.48169092075969,
+      "with_margin_kw": 29.20975893430163
+    },
+    {
+      "label": "급경사 저속",
+      "speed_kmh": 20,
+      "grade": 0.2,
+      "motor_shaft_kw": 19.068859760013954,
+      "motor_torque_nm": 106.78561465607817,
+      "with_margin_kw": 20.97574573601535
+    }
+  ],
+  "acceleration": [
+    {
+      "motor_peak_kw": 35,
+      "estimated_0_100_s": 27.4
+    },
+    {
+      "motor_peak_kw": 40,
+      "estimated_0_100_s": 23.7
+    },
+    {
+      "motor_peak_kw": 45,
+      "estimated_0_100_s": 21.1
+    },
+    {
+      "motor_peak_kw": 50,
+      "estimated_0_100_s": 19.3
+    }
+  ],
+  "rpm_at_100": 8526.157665637249
+}

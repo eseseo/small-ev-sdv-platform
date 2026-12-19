@@ -11,7 +11,8 @@
     "power_states": "lite-power-states.json",
     "ecu_map": "lite-ecu-power-map.json",
     "interfaces": "lite-system-interfaces.json",
-    "energy_model": "lite-energy-model.json"
+    "energy_model": "lite-energy-model.json",
+    "powertrain_inputs": "lite-powertrain-inputs.json"
   },
   "migration": "전력 예산·AC 승인값, 전원 모드, ECU 상태표와 통합 매핑 SVG 자동 생성. 초기 참고 아키텍처 도면은 역사 자료로 유지.",
   "lite_product": {
@@ -21,13 +22,14 @@
     "range_target_km": 100,
     "range_test_basis": "A안 승인: 도심·혼합 주행 기준 100km 목표. 구체 시험 사이클·온도·적재·공조 조건은 미정. 겨울/100km/h 정속 100km 보증 아님",
     "charging": "AC 완속 전용; DC 급속 제외",
-    "battery_kwh": null,
+    "battery_kwh": 20,
     "seats": 5,
     "adas": "AEB·ACC·차선 중앙 유지 기존 방향 유지; 상세 ODD 재검토",
     "evidence": "2026-12-15 사용자 승인",
     "supersedes": "도심형 크로스오버 / 약 40kWh / 250km 목표",
     "ac_power": "기존 7.4kW 기준은 재검토 대상; 새 배터리·사용 패턴 기준으로 재선정",
-    "range_basis_approval": "사용자: Lite는 일단 a안으로 가자"
+    "range_basis_approval": "사용자: Lite는 일단 a안으로 가자",
+    "battery_capacity_basis": "약 20kWh 명목 에너지 · 사용자 승인; 실제 셀 조합에 따른 편차 검토"
   },
   "previous_ac_decision": {
     "lite_ac": "7.4kW 단상",
@@ -46,7 +48,15 @@
     "recommended_candidate_kwh": 20,
     "cost_alternative_kwh": 18,
     "not_prioritized_kwh": 15,
-    "status": "PM recommendation; not approved component specification",
+    "status": "20kWh design basis approved by user; cells and voltage not selected",
     "basis": "Synthetic mixed-cycle, payload and HVAC model; see lite-energy-review.html"
+  },
+  "powertrain_review": {
+    "status": "PM proposal; awaiting user review",
+    "preferred_series": 120,
+    "alternative_series": 96,
+    "motor_peak_kw": 50,
+    "motor_continuous_target_kw": 31,
+    "motor_peak_torque_nm": 120
   }
 }
