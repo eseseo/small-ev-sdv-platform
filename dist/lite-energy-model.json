@@ -1,0 +1,137 @@
+{
+  "status": "engineering_model_unvalidated",
+  "capacities_kwh": [
+    15,
+    18,
+    20
+  ],
+  "reference_pack_kwh": 18,
+  "incremental_pack_kwh_per_kg": 0.12,
+  "crr": 0.011,
+  "cda_m2": 0.7,
+  "air_density": 1.225,
+  "rotating_mass_factor": 1.05,
+  "drive_efficiency": 0.86,
+  "regen_efficiency": 0.55,
+  "base_aux_battery_kw": 0.25,
+  "usable_fraction": 0.9,
+  "energy_margin": 0.1,
+  "trace": [
+    {
+      "type": "hold",
+      "speed_kmh": 0,
+      "seconds": 20
+    },
+    {
+      "type": "ramp",
+      "from_kmh": 0,
+      "to_kmh": 50,
+      "seconds": 15
+    },
+    {
+      "type": "hold",
+      "speed_kmh": 50,
+      "seconds": 60
+    },
+    {
+      "type": "ramp",
+      "from_kmh": 50,
+      "to_kmh": 0,
+      "seconds": 15
+    },
+    {
+      "type": "hold",
+      "speed_kmh": 0,
+      "seconds": 20
+    },
+    {
+      "type": "ramp",
+      "from_kmh": 0,
+      "to_kmh": 80,
+      "seconds": 20
+    },
+    {
+      "type": "hold",
+      "speed_kmh": 80,
+      "seconds": 80
+    },
+    {
+      "type": "ramp",
+      "from_kmh": 80,
+      "to_kmh": 0,
+      "seconds": 20
+    }
+  ],
+  "cases": [
+    {
+      "name": "온화·2인",
+      "curb_kg": 1100,
+      "payload_kg": 150,
+      "hvac_battery_kw": 0.3,
+      "warmup_kwh_per_trip": 0,
+      "cold_available_factor": 1,
+      "state_of_health": 1,
+      "extra_idle_seconds_per_cycle": 0
+    },
+    {
+      "name": "여름·2인",
+      "curb_kg": 1100,
+      "payload_kg": 150,
+      "hvac_battery_kw": 1,
+      "warmup_kwh_per_trip": 0.2,
+      "cold_available_factor": 1,
+      "state_of_health": 1,
+      "extra_idle_seconds_per_cycle": 0
+    },
+    {
+      "name": "여름·5인",
+      "curb_kg": 1100,
+      "payload_kg": 375,
+      "hvac_battery_kw": 1,
+      "warmup_kwh_per_trip": 0.2,
+      "cold_available_factor": 1,
+      "state_of_health": 1,
+      "extra_idle_seconds_per_cycle": 0
+    },
+    {
+      "name": "여름·무거운 차체·5인",
+      "curb_kg": 1200,
+      "payload_kg": 375,
+      "hvac_battery_kw": 1,
+      "warmup_kwh_per_trip": 0.2,
+      "cold_available_factor": 1,
+      "state_of_health": 1,
+      "extra_idle_seconds_per_cycle": 0
+    },
+    {
+      "name": "겨울·5인",
+      "curb_kg": 1100,
+      "payload_kg": 375,
+      "hvac_battery_kw": 2.5,
+      "warmup_kwh_per_trip": 0.6,
+      "cold_available_factor": 0.85,
+      "state_of_health": 1,
+      "extra_idle_seconds_per_cycle": 0
+    },
+    {
+      "name": "겨울·정체·5인",
+      "curb_kg": 1100,
+      "payload_kg": 375,
+      "hvac_battery_kw": 2.5,
+      "warmup_kwh_per_trip": 0.6,
+      "cold_available_factor": 0.85,
+      "state_of_health": 1,
+      "extra_idle_seconds_per_cycle": 250
+    },
+    {
+      "name": "온화·노화80%·2인",
+      "curb_kg": 1100,
+      "payload_kg": 150,
+      "hvac_battery_kw": 0.3,
+      "warmup_kwh_per_trip": 0,
+      "cold_available_factor": 1,
+      "state_of_health": 0.8,
+      "extra_idle_seconds_per_cycle": 0
+    }
+  ]
+}

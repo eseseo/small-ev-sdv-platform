@@ -28,6 +28,10 @@ outputs[d/'lite-product-definition.html']=page
 
 from battery_view import render as battery_render
 outputs[d/'lite-battery-options.html']=battery_render(d)
+from lite_energy_model import render as energy_render
+energy_page,energy_results=energy_render(d)
+outputs[d/'lite-energy-review.html']=energy_page
+outputs[d/'lite-energy-results.json']=json.dumps(energy_results,ensure_ascii=False,indent=2)
 from abbreviations import process_outputs
 process_outputs(d,outputs)
 stale=[]

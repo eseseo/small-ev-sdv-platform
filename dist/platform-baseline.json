@@ -10,7 +10,8 @@
     "power_budget": "lite-power-budget.json",
     "power_states": "lite-power-states.json",
     "ecu_map": "lite-ecu-power-map.json",
-    "interfaces": "lite-system-interfaces.json"
+    "interfaces": "lite-system-interfaces.json",
+    "energy_model": "lite-energy-model.json"
   },
   "migration": "전력 예산·AC 승인값, 전원 모드, ECU 상태표와 통합 매핑 SVG 자동 생성. 초기 참고 아키텍처 도면은 역사 자료로 유지.",
   "lite_product": {
@@ -40,5 +41,12 @@
   },
   "historical_candidates": {
     "standard": "기존 40kWh·250km안은 검토 후보이며 승인 사양 아님"
+  },
+  "battery_review": {
+    "recommended_candidate_kwh": 20,
+    "cost_alternative_kwh": 18,
+    "not_prioritized_kwh": 15,
+    "status": "PM recommendation; not approved component specification",
+    "basis": "Synthetic mixed-cycle, payload and HVAC model; see lite-energy-review.html"
   }
 }

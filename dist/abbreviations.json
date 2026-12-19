@@ -634,5 +634,17 @@
   "ADI": {
     "full_name": "Analog Devices, Inc.",
     "meaning_ko": "반도체 제조사 이름"
+  },
+  "SOH": {
+    "full_name": "State of Health",
+    "meaning_ko": "배터리 건강 상태; 이 모델에서는 신품 대비 용량 유지율"
+  },
+  "CdA": {
+    "full_name": "Drag Coefficient × Frontal Area",
+    "meaning_ko": "공기저항계수와 전면 투영면적의 곱"
+  },
+  "Crr": {
+    "full_name": "Rolling Resistance Coefficient",
+    "meaning_ko": "구름저항계수"
   }
 }
