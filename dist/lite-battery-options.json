@@ -1,0 +1,18 @@
+{
+  "status": "engineering_sensitivity_not_validated",
+  "target_range_km": 100,
+  "gross_capacities_kwh": [
+    15,
+    18,
+    20
+  ],
+  "usable_fraction_assumption": 0.9,
+  "consumption_scenarios_kwh_per_100km": [
+    12,
+    15,
+    18
+  ],
+  "cost_reference_gross_kwh": 40,
+  "supplier_quote": null,
+  "note": "효율·가용비율은 비교용 가정. 시험·실차 또는 공급사 보증 아님. 명목 용량과 사용 가능 용량을 구분."
+}

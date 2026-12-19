@@ -28,8 +28,8 @@ def apply(s,dictionary):
 
 def process_outputs(root,outputs):
  dictionary=json.loads((root/'abbreviations.json').read_text())
- for f in root.rglob('*.html'):
+ for f in sorted(set(root.rglob('*.html')) | {f for f in outputs if f.suffix=='.html'}):
   if f.name=='abbreviations.html':continue
-  outputs[f]=apply(outputs.get(f,f.read_text()),dictionary)
+  outputs[f]=apply(outputs[f] if f in outputs else f.read_text(),dictionary)
  rows=''.join('<tr><th>'+html.escape(k)+'</th><td>'+html.escape(v['full_name'])+'</td><td>'+html.escape(v['meaning_ko'])+'</td></tr>' for k,v in dictionary.items())
  outputs[root/'abbreviations.html']='<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SDV 전체 약어 사전</title><style>body{margin:0;background:#eef3f8;color:#172940;font:17px/1.7 system-ui}main{max-width:1300px;margin:auto;padding:28px}table{border-collapse:collapse;background:white;width:100%}th,td{padding:14px;text-align:left;border-bottom:1px solid #d0daea}a{color:#2456aa}</style><main><a href="/">전체 문서</a><h1>전체 약어 사전</h1><p>약어 원본: abbreviations.json · 도면과 페이지는 이 사전에서 설명표를 생성합니다.</p><div style="overflow:auto"><table><thead><tr><th>약어</th><th>영문 전체 이름</th><th>한글 뜻</th></tr></thead><tbody>'+rows+'</tbody></table></div></main></html>'

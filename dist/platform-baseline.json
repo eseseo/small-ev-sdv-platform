@@ -18,14 +18,15 @@
     "body": "도심형 소형차",
     "max_speed_kmh": 100,
     "range_target_km": 100,
-    "range_test_basis": "미정; 도심·혼합 목표, 100km/h 정속 보증 아님",
+    "range_test_basis": "A안 승인: 도심·혼합 주행 기준 100km 목표. 구체 시험 사이클·온도·적재·공조 조건은 미정. 겨울/100km/h 정속 100km 보증 아님",
     "charging": "AC 완속 전용; DC 급속 제외",
     "battery_kwh": null,
     "seats": 5,
     "adas": "AEB·ACC·차선 중앙 유지 기존 방향 유지; 상세 ODD 재검토",
     "evidence": "2026-12-15 사용자 승인",
     "supersedes": "도심형 크로스오버 / 약 40kWh / 250km 목표",
-    "ac_power": "기존 7.4kW 기준은 재검토 대상; 새 배터리·사용 패턴 기준으로 재선정"
+    "ac_power": "기존 7.4kW 기준은 재검토 대상; 새 배터리·사용 패턴 기준으로 재선정",
+    "range_basis_approval": "사용자: Lite는 일단 a안으로 가자"
   },
   "previous_ac_decision": {
     "lite_ac": "7.4kW 단상",
