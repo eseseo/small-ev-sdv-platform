@@ -1,0 +1,37 @@
+{
+  "parts": {
+    "low": 10630,
+    "base": 13000,
+    "high": 17950
+  },
+  "separate_costs": {
+    "low": 700,
+    "base": 1150,
+    "high": 1900
+  },
+  "manufacturing_subtotal_excluding_fixed_investment": {
+    "low": 11330,
+    "base": 14150,
+    "high": 19850
+  },
+  "parts_contingency": {
+    "low": 1063.0,
+    "base": 1300.0,
+    "high": 1795.0
+  },
+  "planning_total": {
+    "low": 12393.0,
+    "base": 15450.0,
+    "high": 21645.0
+  },
+  "battery_pack_base_per_kwh": 120.0,
+  "exclusions": [
+    "차량/SDV/ADAS 소프트웨어 개발·검증·인증·충돌 시험",
+    "금형·생산설비·공장 신설·고정투자 및 누적 생산량별 상각",
+    "국제/내륙 물류·보험·관세·세금·환율 변동",
+    "판매·유통·정비망·제품 보증 충당·금융·이익",
+    "SIM·클라우드·지도 등 서비스 운영료",
+    "시제품 일회성 부품 제작·소량 구매 할증"
+  ],
+  "all_non_drive_lines_unverified": true
+}

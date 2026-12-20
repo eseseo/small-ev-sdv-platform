@@ -1,0 +1,190 @@
+{
+  "id": "LITE-BOM-BUDGET-001",
+  "revision": "budget-draft-1",
+  "currency": "USD",
+  "unit": "vehicle",
+  "status": "PM 내부 개략 예산 · 실견적/완성 BOM 아님",
+  "approved_drive_set_usd": 2500,
+  "battery_nominal_kwh": 20,
+  "basis": "기성 부품·기존 차체/플랫폼 활용 및 반복 조달을 전제로 한 초기 검토. 생산국·발주량·누적 생산량 미정. 중국 공급망의 저가 조달 가능성을 검토하는 가정이며 시제품 1대 구매가·국내/유럽 생산가를 보증하지 않음.",
+  "product_basis": "5인승 방향 유지 · 도심형 소형차 · 최고100km/h · 도심/혼합100km 목표 · 20kWh · AC 완속 전용 · 기본 ADAS 유지",
+  "line_items": [
+    {
+      "id": "battery",
+      "name": "20kWh 배터리 완성 팩",
+      "low": 2000,
+      "base": 2400,
+      "high": 3200,
+      "scope": "셀·모듈·팩 케이스·BMS·팩 내부 퓨즈/접촉기/프리차지·내부 냉각판 포함. 셀 단품 가격을 다시 더하지 않음.",
+      "evidence": "PM_unverified_allowance"
+    },
+    {
+      "id": "drive",
+      "name": "구동계 세트",
+      "low": 2500,
+      "base": 2500,
+      "high": 2500,
+      "scope": "사용자 승인 예산: 모터·매칭 인버터·단단 감속기·차동기어·세트 기본 제어 소프트웨어. 실견적 아님.",
+      "evidence": "user_approved_budget"
+    },
+    {
+      "id": "body",
+      "name": "차체·도어·유리·외장",
+      "low": 1600,
+      "base": 2000,
+      "high": 2800,
+      "scope": "도장된 차체 부품·도어/후드/테일게이트·유리·범퍼·씰. 부품 공급가 내 도장 포함; 최종 차량 조립 제외. 금형·차체 공장 투자 별도.",
+      "evidence": "PM_unverified_allowance"
+    },
+    {
+      "id": "chassis",
+      "name": "서스펜션·조향·제동·구동축",
+      "low": 800,
+      "base": 1000,
+      "high": 1400,
+      "scope": "서브프레임·서스펜션·허브·EPS·ESC/ABS·브레이크·주차브레이크·좌우 드라이브샤프트. ESC/EPS 제어기는 본 항목에만 포함.",
+      "evidence": "PM_unverified_allowance"
+    },
+    {
+      "id": "wheels",
+      "name": "휠·타이어",
+      "low": 280,
+      "base": 350,
+      "high": 500,
+      "scope": "주행용4개 휠/타이어·TPMS·기본 수리키트. 스페어휠 추가는 미반영.",
+      "evidence": "PM_unverified_allowance"
+    },
+    {
+      "id": "interior",
+      "name": "실내·5인승 시트",
+      "low": 600,
+      "base": 800,
+      "high": 1100,
+      "scope": "기본 시트·대시보드·도어트림·바닥·헤드라이닝·기본 조작계. 디스플레이·에어백·벨트는 다른 항목.",
+      "evidence": "PM_unverified_allowance"
+    },
+    {
+      "id": "safety",
+      "name": "에어백·안전벨트·충돌 감지",
+      "low": 350,
+      "base": 500,
+      "high": 800,
+      "scope": "에어백·벨트/프리텐셔너·충돌 센서·에어백 ECU. 개수/형식은 시장별 안전 설계·인증에서 확정; 저가화를 이유로 기능 삭제하지 않음.",
+      "evidence": "PM_unverified_allowance"
+    },
+    {
+      "id": "hvac",
+      "name": "실내 냉난방·제상",
+      "low": 350,
+      "base": 500,
+      "high": 800,
+      "scope": "기본 압축기·콘덴서/증발기·블로어·덕트·히터·기본 제어. 기본 냉난방 가정; 히트펌프 미반영. 구동계 외부 냉각회로와 구분.",
+      "evidence": "PM_unverified_allowance"
+    },
+    {
+      "id": "charging",
+      "name": "AC 충전기·DC/DC·충전 포트",
+      "low": 450,
+      "base": 600,
+      "high": 900,
+      "scope": "차량 탑재 AC 충전기·HV→12V DC/DC·충전 포트/잠금·기본 충전 제어. AC 정격 미정; DC 급속 장비 제외.",
+      "evidence": "PM_unverified_allowance"
+    },
+    {
+      "id": "electrical",
+      "name": "고저압 배선·전력분배·12V 배터리",
+      "low": 400,
+      "base": 500,
+      "high": 800,
+      "scope": "차량 HV/LV 하네스·외부 배전/퓨즈·서비스 차단·접지·12V 배터리. 팩 내부 보호 부품은 배터리 항목과 중복 금지.",
+      "evidence": "PM_unverified_allowance"
+    },
+    {
+      "id": "sdv",
+      "name": "SDV 컴퓨팅·화면·통신",
+      "low": 350,
+      "base": 500,
+      "high": 850,
+      "scope": "기본 차량 컴퓨팅·화면/계기판·Ethernet 스위치/게이트웨이·TCU/안테나·기본 오디오. ADAS 전용 연산장치는 ADAS 항목. 클라우드/SIM 운영료 별도.",
+      "evidence": "PM_unverified_allowance"
+    },
+    {
+      "id": "body_controls",
+      "name": "바디 제어·조명·스마트키",
+      "low": 350,
+      "base": 500,
+      "high": 800,
+      "scope": "프론트/리어 존 제어기·램프·와이퍼·워셔·경적·도어락·창문/미러 구동·센서·스마트폰 자동 인증/NFC 카드키 부품. 차량 외부 배선은 배선 항목.",
+      "evidence": "PM_unverified_allowance"
+    },
+    {
+      "id": "adas",
+      "name": "ADAS·주차 카메라/센서",
+      "low": 350,
+      "base": 500,
+      "high": 900,
+      "scope": "AEB·ACC·차선 중앙 유지용 전방 카메라/레이더·필요 연산/기본 실행 라이선스·후방 카메라/초음파 검토분. 안전 검증·독자 알고리즘 개발비 별도. 성능/ODD·센서 구성 미확정.",
+      "evidence": "PM_unverified_allowance"
+    },
+    {
+      "id": "thermal",
+      "name": "구동계·배터리 외부 냉각",
+      "low": 150,
+      "base": 200,
+      "high": 350,
+      "scope": "외부 펌프·라디에이터·리저버·호스·밸브. 모터/인버터 내부 재킷·팩 냉각판·실내 HVAC는 다른 항목. 회로 공유 시 한 번만 배분.",
+      "evidence": "PM_unverified_allowance"
+    },
+    {
+      "id": "misc",
+      "name": "체결·실링·차량 충진재",
+      "low": 100,
+      "base": 150,
+      "high": 250,
+      "scope": "차량 조립용 체결품·접착/실링·냉각수/윤활 등. 개별 완성 부품 공급가에 이미 포함된 품목은 제외.",
+      "evidence": "PM_unverified_allowance"
+    }
+  ],
+  "separate_costs": [
+    {
+      "id": "assembly",
+      "name": "최종 차량 조립·라인 검사",
+      "low": 400,
+      "base": 650,
+      "high": 1000,
+      "scope": "최종 차량 조립 인건비·라인 시험. 도장 부품 공급가에 포함된 도장비는 재계상하지 않음."
+    },
+    {
+      "id": "operations",
+      "name": "공장 운영·수율·품질 대응 배분",
+      "low": 300,
+      "base": 500,
+      "high": 900,
+      "scope": "공장 운영·스크랩/재작업·품질 대응 내부 예산. 공장 신설/금형 투자·연구개발 상각 제외; 부품 공급가 포함 비용 중복 금지."
+    }
+  ],
+  "parts_reserve_fraction": 0.1,
+  "reserve_basis": "미확정 부품 가격에 대한 별도10% 예비비. 실제 부품 원가나 통계 신뢰구간이 아니며 15개 항목 합계와 분리.",
+  "exclusions": [
+    "차량/SDV/ADAS 소프트웨어 개발·검증·인증·충돌 시험",
+    "금형·생산설비·공장 신설·고정투자 및 누적 생산량별 상각",
+    "국제/내륙 물류·보험·관세·세금·환율 변동",
+    "판매·유통·정비망·제품 보증 충당·금융·이익",
+    "SIM·클라우드·지도 등 서비스 운영료",
+    "시제품 일회성 부품 제작·소량 구매 할증"
+  ],
+  "sources": [
+    {
+      "title": "BloombergNEF 2026 조사 검색 색인: 전 화학계 팩 평균117달러/kWh",
+      "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+      "scope": "시장 평균 참고만 사용. 검색 색인 확인·본문 직접 열람 실패. 우리20kWh 차량용 고출력 LFP 팩의 가격 근거 아님."
+    },
+    {
+      "title": "BloombergNEF 2025 LFP 팩 평균81달러/kWh (과거 자료)",
+      "url": "https://about.bnef.com/insights/clean-transport/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour-despite-rising-metal-prices-bloombergnef/",
+      "scope": "과거 전 용도 평균으로, 소형 차량용 팩에 그대로 적용하지 않음."
+    }
+  ],
+  "battery_allowance_note": "기준 팩 예산2400달러=120달러/kWh, 범위100–160달러/kWh. 소형 팩·차량용 보호/냉각·출력 적합성 불확실성을 감안해 둔 PM 예산으로 공급가 근거/성능 보증 아님. 이전 셀 단품 소매가와 혼합 합산하지 않음.",
+  "next": "부품 원가를 낮추려면 차체/섀시/실내/구동계를 기존 양산 플랫폼에서 공용화하는 안과 현재 개별 조달안을 비교한다. 20kWh·안전 기능·기본 ADAS를 임의 삭제하지 않는다. 현재 판매가 미정이므로 판매가 대비 비율이나 수익성 판정은 보류."
+}

@@ -4,7 +4,9 @@
   "approved": {
     "lite_ac": "AC 완속 전용 · 출력 재선정",
     "alternative": "기존 6.6/7.4kW는 이전 비교안",
-    "evidence": "2026-12-15 Lite 재정의"
+    "evidence": "2026-12-15 Lite 재정의",
+    "lite_drive_set_budget_usd": 2500,
+    "lite_drive_set_budget_basis": "사용자 승인 내부 예산: 모터·인버터·감속기·차동기어 세트; 견적 아님"
   },
   "sources": {
     "power_budget": "lite-power-budget.json",
@@ -12,7 +14,8 @@
     "ecu_map": "lite-ecu-power-map.json",
     "interfaces": "lite-system-interfaces.json",
     "energy_model": "lite-energy-model.json",
-    "powertrain_inputs": "lite-powertrain-inputs.json"
+    "powertrain_inputs": "lite-powertrain-inputs.json",
+    "bom_budget": "lite-bom-budget.json"
   },
   "migration": "전력 예산·AC 승인값, 전원 모드, ECU 상태표와 통합 매핑 SVG 자동 생성. 초기 참고 아키텍처 도면은 역사 자료로 유지.",
   "lite_product": {

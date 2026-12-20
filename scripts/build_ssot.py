@@ -42,6 +42,8 @@ outputs[d/'lite-component-review.html']=component_page
 outputs[d/'lite-component-cost-results.json']=json.dumps(component_results,ensure_ascii=False,indent=2)
 from drive_rfq import render as drive_rfq_render
 outputs.update(drive_rfq_render(d))
+from bom_budget import render as bom_budget_render
+outputs.update(bom_budget_render(d))
 from abbreviations import process_outputs
 process_outputs(d,outputs)
 stale=[]
