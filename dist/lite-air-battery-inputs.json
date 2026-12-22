@@ -1,0 +1,144 @@
+{
+  "id": "LITE-AIR-BATTERY-001",
+  "status": "Air EV 기준 검토 승인 ·16kWh는 PM 계산 기준, 부품 선정 미승인",
+  "reference": "Wuling Air EV 중국형2인승",
+  "original_pack_kwh": 26.7,
+  "review_pack_kwh": 16,
+  "cost_alternative_kwh": 15,
+  "target_top_speed_kmh": 100,
+  "target_range_km": 100,
+  "target_retail_eur": 9990,
+  "energy_model": {
+    "status": "engineering_model_unvalidated",
+    "capacities_kwh": [
+      12,
+      15,
+      16,
+      18
+    ],
+    "reference_pack_kwh": 26.7,
+    "incremental_pack_kwh_per_kg": 0.12,
+    "crr": 0.011,
+    "cda_m2": 0.65,
+    "air_density": 1.225,
+    "rotating_mass_factor": 1.05,
+    "drive_efficiency": 0.86,
+    "regen_efficiency": 0.55,
+    "base_aux_battery_kw": 0.25,
+    "usable_fraction": 0.9,
+    "energy_margin": 0.1,
+    "trace": [
+      {
+        "type": "hold",
+        "speed_kmh": 0,
+        "seconds": 20
+      },
+      {
+        "type": "ramp",
+        "from_kmh": 0,
+        "to_kmh": 50,
+        "seconds": 15
+      },
+      {
+        "type": "hold",
+        "speed_kmh": 50,
+        "seconds": 60
+      },
+      {
+        "type": "ramp",
+        "from_kmh": 50,
+        "to_kmh": 0,
+        "seconds": 15
+      },
+      {
+        "type": "hold",
+        "speed_kmh": 0,
+        "seconds": 20
+      },
+      {
+        "type": "ramp",
+        "from_kmh": 0,
+        "to_kmh": 80,
+        "seconds": 20
+      },
+      {
+        "type": "hold",
+        "speed_kmh": 80,
+        "seconds": 80
+      },
+      {
+        "type": "ramp",
+        "from_kmh": 80,
+        "to_kmh": 0,
+        "seconds": 20
+      }
+    ],
+    "cases": [
+      {
+        "name": "온화·2인",
+        "curb_kg": 818,
+        "payload_kg": 150,
+        "hvac_battery_kw": 0.3,
+        "warmup_kwh_per_trip": 0,
+        "cold_available_factor": 1,
+        "state_of_health": 1,
+        "extra_idle_seconds_per_cycle": 0
+      },
+      {
+        "name": "여름공조·2인",
+        "curb_kg": 818,
+        "payload_kg": 150,
+        "hvac_battery_kw": 1,
+        "warmup_kwh_per_trip": 0.2,
+        "cold_available_factor": 1,
+        "state_of_health": 1,
+        "extra_idle_seconds_per_cycle": 0
+      },
+      {
+        "name": "겨울난방·2인",
+        "curb_kg": 818,
+        "payload_kg": 150,
+        "hvac_battery_kw": 2.5,
+        "warmup_kwh_per_trip": 0.6,
+        "cold_available_factor": 0.85,
+        "state_of_health": 1,
+        "extra_idle_seconds_per_cycle": 0
+      },
+      {
+        "name": "온화·노화80%·2인",
+        "curb_kg": 818,
+        "payload_kg": 150,
+        "hvac_battery_kw": 0.3,
+        "warmup_kwh_per_trip": 0,
+        "cold_available_factor": 1,
+        "state_of_health": 0.8,
+        "extra_idle_seconds_per_cycle": 0
+      }
+    ]
+  },
+  "cost": {
+    "marginal_avoided_usd_per_kwh": [
+      60,
+      80,
+      100
+    ],
+    "reference_export_estimate_usd": 10600,
+    "fixed_redesign_cost_usd": null,
+    "basis": "60/80/100달러/kWh는 제거되는 셀·일부 모듈/냉각재료의 회피 비용을 비교하는 PM 가정. 케이스·BMS·접촉기·보호·조립/시험 고정비는 비례 삭감하지 않음. BNEF2026 평균 LFP셀58달러/kWh와팩88달러/kWh는 규모 참고이며 이 차량의 한계비용/공급 견적 근거 아님.",
+    "pass_through": "전체 절감액이 차량 가격에서 빠진다는 가정으로만 수출표시가 차이를 계산. 재설계·시험·인증·툴링·개발권/공급권·MOQ 비용은 미확정이며 절감액과 상쇄될 수 있음."
+  },
+  "assumptions": "기준 차량818kg·26.7kWh. 팩 증분120Wh/kg 가정으로 축소 질량을 계산하고2인150kg 적재. CdA0.65m²·Crr0.011·구동효율86%·회생55%·가용SOC90%·에너지여유10%. 기존250초 합성 도심/근교50·80km/h 사이클, 평균약47km/h. 보조0.25kW와추가공조0.3/1.0/2.5kW·초기0/0.2/0.6kWh. 겨울가용85%·노화80%는 별도 스트레스 가정. 온도별 실측·실차 공기저항·열성능 미검증.",
+  "limits": "CLTC300km를단순히3으로나눠8.9kWh로 정하지 않음. 100km/h 정속100km·등판·바람·혹서/혹한·노화를보장하지 않음. 16kWh 결과는 일반 공조 신품 도심/혼합 조건에서의 검토값.",
+  "power": "최고100km/h 목표와30kW급 구동 참조는 유지. 원차의모터/인버터 DC전압창을 맞추면서 용량을 줄이는 셀/구성 검토가 필요하며 직렬수를단순히줄이지 않는다. 축소 팩이 피크/연속 구동·회생 전력과 저SOC/저온 요구를 감당하는지는 미확인; 용량 축소만으로최고속도유지가보증되지 않음.",
+  "next": "원가 검토는잠정 종료하고 Lite SDV 최소기능 배치와내부개발 범위를1장으로정리. 차량제어기/소형컴퓨팅·Ethernet·스마트폰/NFC·조회/진단·OTA·보안·기본ADAS의실행위치와기존플랫폼제공기능/우리가개발할기능을구분. 구체부품구매·외부문의·최종아키텍처확정은수행하지않음.",
+  "sources": [
+    [
+      "Air EV 공식2인승 제원",
+      "https://www.sgmw.com.cn/carDetail?id=51"
+    ],
+    [
+      "BNEF2026 배터리 가격조사",
+      "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/"
+    ]
+  ]
+}

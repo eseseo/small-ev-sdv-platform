@@ -54,6 +54,8 @@ for f in list(outputs):
   s=outputs[f]; pos=s.index(">",s.index("<main"))+1
   note='<aside style="padding:20px;background:#fff0c7;border-left:6px solid #a87100;margin:20px 0"><b>이전 계산/조사 자료 · 최신 Lite는2인승·100km/h·100km</b><p>본문의5인승·20kWh·50kW·1600kg 및그원가값은 이전안입니다. 새2인승 부품사양/가격으로 확정하지 않습니다. <a href="/lite-2seat-platforms">최신 양산 플랫폼 비교</a></p></aside>'
   outputs[f]=s[:pos]+note+s[pos:]
+from air_battery import render as air_battery_render
+outputs.update(air_battery_render(d))
 from abbreviations import process_outputs
 process_outputs(d,outputs)
 stale=[]

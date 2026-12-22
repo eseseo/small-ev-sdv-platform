@@ -19,7 +19,8 @@
     "powertrain_inputs": "lite-powertrain-inputs.json",
     "bom_budget": "lite-bom-budget.json",
     "target_cost": "lite-target-cost.json",
-    "two_seat_platforms": "lite-2seat-platforms.json"
+    "two_seat_platforms": "lite-2seat-platforms.json",
+    "air_battery": "lite-air-battery-inputs.json"
   },
   "migration": "전력 예산·AC 승인값, 전원 모드, ECU 상태표와 통합 매핑 SVG 자동 생성. 초기 참고 아키텍처 도면은 역사 자료로 유지.",
   "lite_product": {
@@ -36,7 +37,8 @@
     "supersedes": "이전5인승·20kWh·50kW·1600kg 계산안",
     "ac_power": "기존 7.4kW 기준은 재검토 대상; 새 배터리·사용 패턴 기준으로 재선정",
     "range_basis_approval": "사용자: Lite는 일단 a안으로 가자",
-    "battery_capacity_basis": "이전5인승 계산의20kWh 승인 이력은 보존.2인승 플랫폼 선정에 맞춰 용량/전압 재검토; 새 용량 미선정"
+    "battery_capacity_basis": "Air EV26.7kWh 대비16kWh를 PM 계산기준으로 검토;15kWh 비용대안.최종용량 미승인, 출력·실차거리 미검증",
+    "reference_platform": "Wuling Air EV 중국형2인승 · 사용자 승인 참고차, 공급사선정 아님"
   },
   "previous_ac_decision": {
     "lite_ac": "7.4kW 단상",
@@ -81,5 +83,12 @@
     "motor_peak_kw": 50,
     "motor_continuous_target_kw": 31,
     "motor_peak_torque_nm": 120
+  },
+  "air_battery_review": {
+    "proposed_nominal_kwh": 16,
+    "cost_alternative_kwh": 15,
+    "status": "PM calculation basis, not approved component specification",
+    "price_target_verified": false,
+    "next": "Lite SDV minimum functional allocation and internal development responsibility diagram"
   }
 }
