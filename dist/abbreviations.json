@@ -652,11 +652,27 @@
     "meaning_ko": "셀 구성 표기에서 직렬 개수; 전원 상태표 S는 별도 절전 상태 코드"
   },
   "P": {
-    "full_name": "Parallel",
-    "meaning_ko": "셀 구성 표기에서 병렬 개수"
+    "full_name": "Park / Parallel (context-dependent)",
+    "meaning_ko": "기어 문맥에서는 주차, 배터리 셀 구성 문맥에서는 병렬 개수"
   },
   "C-rate": {
     "full_name": "Capacity-normalized Charge/Discharge Rate",
     "meaning_ko": "용량 대비 충방전 전류 비율; 1C 전류는 명목 Ah와 같은 수치의 A"
+  },
+  "RACI": {
+    "full_name": "Responsible, Accountable, Consulted, Informed",
+    "meaning_ko": "실행·최종 책임·협의·공유의 책임 배정 방식"
+  },
+  "ODX": {
+    "full_name": "Open Diagnostic Data Exchange",
+    "meaning_ko": "차량 진단 데이터 교환 형식"
+  },
+  "ISO-TP": {
+    "full_name": "ISO Transport Protocol",
+    "meaning_ko": "CAN에서 다중 프레임 진단 데이터를 전송하는 프로토콜"
+  },
+  "OEM": {
+    "full_name": "Original Equipment Manufacturer",
+    "meaning_ko": "원차/완성차 제조사"
   }
 }

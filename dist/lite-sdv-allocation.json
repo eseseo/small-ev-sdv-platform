@@ -1,6 +1,6 @@
 {
   "id": "LITE-SDV-ALLOCATION-001",
-  "revision": "proposal-1",
+  "revision": "proposal-2",
   "status": "검토용 기능 배치·R&R 초안 · 물리 부품/배선/공급계약 미확정",
   "basis": "2인승·최고100km/h·도심혼합100km·Air EV참고·16kWh PM 계산기준·€9990목표. Air EV공급/개발권·통합가격은 미확인.",
   "hardware_strategy": "SDV 서비스 컴퓨터와 차량 게이트웨이의 HW통합을 우선 검토한다. 도면 상자는 논리 기능 경계이며 상자 수만큼 ECU를 신설한다는 뜻이 아니다. 전후 존은 바디 기능 묶음이며 별도 존제어기/보드 추가는 공급사 ECU/배선/전력분배 조사를 거쳐 결정.",
@@ -307,5 +307,268 @@
     "서비스/GW HW통합의 자원·격리·고장/보안·전원 요구와 추가원가"
   ],
   "next": "첫 검토는 ECU/서비스별로 반드시 필요한 조회 신호와 제어/진단 권한을 정리한 인터페이스 목록1장. 공급사 확인 전 구현 완료·안전 검증 완료·원가 달성으로 표시하지 않는다.",
-  "staffing": "R&R은 역할 기준이며 실제 인원/공급사는 미배정·미선정. 총괄PM이 설계를 조정하고 사장이 범위를 승인한다. 전문 차량/보안/안전 검증과 법적 인증의 대체가 아니다."
+  "staffing": "R&R은 역할 기준이며 실제 인원/공급사는 미배정·미선정. 총괄PM이 설계를 조정하고 사장이 범위를 승인한다. 전문 차량/보안/안전 검증과 법적 인증의 대체가 아니다.",
+  "connections": [
+    {
+      "id": "E01",
+      "source": "cloud",
+      "target": "phone",
+      "kind": "wireless",
+      "points": [
+        [
+          710,
+          120
+        ],
+        [
+          1050,
+          120
+        ]
+      ],
+      "bidirectional": true,
+      "data": "고객 서비스 조회/알림",
+      "physical_status": "제안 · 실제 배선/지원 미확인"
+    },
+    {
+      "id": "E02",
+      "source": "cloud",
+      "target": "tcu",
+      "kind": "wireless",
+      "points": [
+        [
+          330,
+          180
+        ],
+        [
+          330,
+          280
+        ]
+      ],
+      "bidirectional": true,
+      "data": "차량 연결/진단 결과",
+      "physical_status": "제안 · 실제 배선/지원 미확인"
+    },
+    {
+      "id": "E03",
+      "source": "phone",
+      "target": "keys",
+      "kind": "local",
+      "points": [
+        [
+          1200,
+          180
+        ],
+        [
+          1200,
+          230
+        ],
+        [
+          925,
+          230
+        ],
+        [
+          925,
+          280
+        ]
+      ],
+      "bidirectional": true,
+      "data": "로컬 인증 요청/결과",
+      "physical_status": "제안 · 실제 배선/지원 미확인"
+    },
+    {
+      "id": "E04",
+      "source": "tcu",
+      "target": "service",
+      "kind": "eth",
+      "points": [
+        [
+          330,
+          400
+        ],
+        [
+          330,
+          510
+        ]
+      ],
+      "bidirectional": true,
+      "data": "차량 텔레메트리/허용된 진단",
+      "physical_status": "제안 · 실제 배선/지원 미확인"
+    },
+    {
+      "id": "E05",
+      "source": "keys",
+      "target": "gateway",
+      "kind": "local",
+      "points": [
+        [
+          925,
+          400
+        ],
+        [
+          925,
+          510
+        ]
+      ],
+      "bidirectional": true,
+      "data": "인증 상태/허용 요청 결과",
+      "physical_status": "제안 · 실제 배선/지원 미확인"
+    },
+    {
+      "id": "E06",
+      "source": "sensors",
+      "target": "adas",
+      "kind": "sensor",
+      "points": [
+        [
+          1495,
+          400
+        ],
+        [
+          1495,
+          510
+        ]
+      ],
+      "bidirectional": false,
+      "data": "전방 영상/센서 데이터",
+      "physical_status": "제안 · 실제 배선/지원 미확인"
+    },
+    {
+      "id": "E07",
+      "source": "service",
+      "target": "gateway",
+      "kind": "eth",
+      "points": [
+        [
+          630,
+          650
+        ],
+        [
+          700,
+          650
+        ]
+      ],
+      "bidirectional": true,
+      "data": "상태 조회·진단/허용된 요청",
+      "physical_status": "제안 · 실제 배선/지원 미확인"
+    },
+    {
+      "id": "E08",
+      "source": "gateway",
+      "target": "adas",
+      "kind": "can",
+      "points": [
+        [
+          1040,
+          620
+        ],
+        [
+          1110,
+          620
+        ]
+      ],
+      "bidirectional": true,
+      "data": "ADAS 상태/진단",
+      "physical_status": "제안 · 실제 배선/지원 미확인"
+    },
+    {
+      "id": "E09",
+      "source": "gateway",
+      "target": "oem",
+      "kind": "can",
+      "points": [
+        [
+          1040,
+          790
+        ],
+        [
+          1070,
+          790
+        ],
+        [
+          1070,
+          930
+        ],
+        [
+          1110,
+          930
+        ]
+      ],
+      "bidirectional": true,
+      "data": "차량 상태·진단/허용 요청",
+      "physical_status": "제안 · 실제 배선/지원 미확인"
+    },
+    {
+      "id": "E10",
+      "source": "adas",
+      "target": "oem",
+      "kind": "can",
+      "points": [
+        [
+          1435,
+          700
+        ],
+        [
+          1435,
+          830
+        ]
+      ],
+      "bidirectional": true,
+      "data": "전용 제동/조향 요청·실행 피드백",
+      "physical_status": "제안 · 실제 배선/지원 미확인"
+    },
+    {
+      "id": "E11",
+      "source": "gateway",
+      "target": "front",
+      "kind": "eth",
+      "points": [
+        [
+          800,
+          860
+        ],
+        [
+          800,
+          1060
+        ],
+        [
+          420,
+          1060
+        ],
+        [
+          420,
+          1150
+        ]
+      ],
+      "bidirectional": true,
+      "data": "전방 바디 상태/허용 요청",
+      "physical_status": "제안 · 실제 배선/지원 미확인"
+    },
+    {
+      "id": "E12",
+      "source": "gateway",
+      "target": "rear",
+      "kind": "eth",
+      "points": [
+        [
+          940,
+          860
+        ],
+        [
+          940,
+          1100
+        ],
+        [
+          1360,
+          1100
+        ],
+        [
+          1360,
+          1150
+        ]
+      ],
+      "bidirectional": true,
+      "data": "후방 바디 상태/허용 요청",
+      "physical_status": "제안 · 실제 배선/지원 미확인"
+    }
+  ],
+  "diagram_rules": "직각 경로·박스 경계 포트·화살표 방향·Ethernet 개별 링크。양방향 화살표는 요청/결과 교환이며 일반 앱의 제어 권한을 의미하지 않음。"
 }
