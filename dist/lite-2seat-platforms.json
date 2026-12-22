@@ -1,0 +1,128 @@
+{
+  "id": "LITE-2SEAT-PLATFORM-001",
+  "status": "공개 자료 조사 · 공급 계약/견적/구매 없음",
+  "requirements": {
+    "seats": 2,
+    "min_top_speed_kmh": 100,
+    "min_advertised_range_km": 100,
+    "range_basis": "도심·혼합100km 목표 유지. 최고속도100km/h로100km 정속 주행 보증 요구로 확대하지 않음.",
+    "target_retail_eur": 9990
+  },
+  "direction": "토폴리노급 크기의2인승 출퇴근용 초소형 EV.45km/h급은 제외. 20kWh·50kW·1600kg 및5인승 원가표는 이전 계산안; 신규 플랫폼에 자동 적용하지 않음. 배터리 용량과 모터 정격은 재검토이며 기존20kWh 승인 이력은 보존.",
+  "candidates": [
+    {
+      "id": "air2",
+      "name": "Wuling Air EV 중국형 2인승 표준/상위",
+      "seats": 2,
+      "top_speed_kmh": 100,
+      "range_km": 300,
+      "range_basis": "중국 CLTC 공식 제원; 실주행/고속 정속 보증 아님",
+      "length_mm": 2599,
+      "battery_kwh": 26.7,
+      "motor_peak_kw": 30,
+      "price": "중국 공식 안내가 CNY57,800 /65,800; 공개 중개 사이트2인 표준 FOB 추정 USD10,600",
+      "price_kind": "중국 내수 안내가와 비공식 수출 추정가를 분리; 플랫폼 계약가 아님",
+      "availability": "공식 구성표 공개·양산 이력 확인. 현재2인승 신규 생산/납기·수출 실차는 미확인. 인도네시아4인승과 혼용 금지.",
+      "verdict": "크기·성능의 우선 참고 후보. 제시된 수출 추정가로 단순 매입/재판매하면€9990 원가 여유 없음. 공장직공급·자가브랜드·플랫폼/SDV 개조권 미확보.",
+      "sources": [
+        [
+          "SGMW 공식2인승 제원·가격",
+          "https://www.sgmw.com.cn/carDetail?id=51"
+        ],
+        [
+          "양산 출시 이력",
+          "https://news.gm.com.cn/en/home.detail.html/Pages/news/cn/en/2022/Dec/1212-wuling.html"
+        ],
+        [
+          "수출 중개 사이트 추정가격",
+          "https://www.craveuo.com/pt/cars/prices"
+        ]
+      ]
+    },
+    {
+      "id": "d2s17",
+      "name": "Zhidou / Invicta D2S CITY17 M1",
+      "seats": 2,
+      "top_speed_kmh": 105,
+      "range_km": 150,
+      "range_basis": "브랜드 자료의최대150km, 비교 시험조건 미명시. 제3자 WLTP120km 표기와 혼용하지 않음",
+      "length_mm": 2811,
+      "battery_kwh": 17,
+      "motor_peak_kw": 36,
+      "price": "스페인 Invicta 공식 사이트 목록 표시 EUR14,995",
+      "price_kind": "현지 완성차 표시가격; 최종 세금/지원/배송 조건 재확인. 도매·OEM 공급가 아님",
+      "availability": "양산 이력·공식 판매 목록 확인. 현행 신차 생산과 재고차 구분·최종 발주 가능성 미확인.",
+      "verdict": "100km/h 이상2인승 승용차의 참고 후보. 표시 소매가가€9990 초과. 자체브랜드 공급·장기부품·안전/ADAS/SDV 통합권 미확인.",
+      "sources": [
+        [
+          "브랜드 공식 가격 목록",
+          "https://invictaelectric.es/"
+        ],
+        [
+          "브랜드 공식 사양 PDF",
+          "https://invictaelectric.es/wp-content/uploads/D2S.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "d2s27",
+      "name": "Zhidou / Invicta D2S NEXT27 M1",
+      "seats": 2,
+      "top_speed_kmh": 105,
+      "range_km": 250,
+      "range_basis": "브랜드 자료의최대250km, 실주행100km를보증하는시험아님",
+      "length_mm": 2811,
+      "battery_kwh": 27,
+      "motor_peak_kw": 36,
+      "price": "Invicta 제품 페이지 EUR16,995; 등록/집배송 옵션각+EUR300 표시",
+      "price_kind": "현지 소매 표시가격. 검색 색인의지원차감13620과 혼용하지 않고 열린 제품 페이지16995사용",
+      "availability": "공식 판매 페이지 En stock 표시. 실제 재고/생산연식/납기 미확인.",
+      "verdict": "D2S17과 같은 차량 계열의 배터리 대안, 별도 독립 플랫폼으로 세지 않음.€9990 목표에는 우선순위 낮음.",
+      "sources": [
+        [
+          "공식 판매가격·105km/h·최대250km",
+          "https://invictaelectric.es/tienda/d2s-24kw-copia/"
+        ],
+        [
+          "공식 사양 PDF",
+          "https://invictaelectric.es/wp-content/uploads/D2S.pdf"
+        ]
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Fiat Topolino / Citroën Ami",
+      "reason": "45km/h로 최고속도 조건 미달. 크기/디자인 참고용만 유지.",
+      "source": "https://store.citroen.fr/ami/ami?journey=cash"
+    },
+    {
+      "name": "XEV YOYO PRO",
+      "reason": "공식 자료90km/h로 조건 미달; 저가 대안이라며100km/h 후보로 제시하지 않음.",
+      "source": "https://www.xev-global.com/yoyo"
+    },
+    {
+      "name": "D2S L7 JUNIOR",
+      "reason": "브랜드 PDF의85km/h 버전. M1 CITY/NEXT105km/h와 혼용 금지.",
+      "source": "https://invictaelectric.es/wp-content/uploads/D2S.pdf"
+    },
+    {
+      "name": "smart EQ fortwo",
+      "reason": "130km/h급 양산 이력은 있으나 공식2024년3월 생산종료. 신차 지속공급 후보에서 제외.",
+      "source": "https://uk.smart.com/en/about-us/legacy-cars-fortwo/"
+    },
+    {
+      "name": "Wuling Nano EV / Baojun E200",
+      "reason": "2인승 양산 이력 참고. 과거 가격을 현재 신규 공급가로 사용하지 않음; 현행 생산/계약 가능성 미확인.",
+      "source": "https://news.gm.com.cn/en/home.detail.html/Pages/news/cn/en/2021/Nov/1117-wuling.html"
+    }
+  ],
+  "purchase_model": {
+    "source": "lite-target-cost.json",
+    "sdv_increment_allowance_usd": 500,
+    "reserve_fraction": 0.1,
+    "assumption": "기존 판매/물류/관세/보증/개발회수 배분2500달러·순매출10% 여유를 이전 시나리오에서 유지. SDV 추가500달러와10% 예비비는 미검증 PM 가정. 생산 완성차 공급가에는 차량 조립/공장운영이 포함된다고 가정해 기존1150달러를 또 빼지 않는다. SDV500은 기존AEB/ACC/차선중앙 유지까지개발/인증된다는견적이 아니며, 권한과기본기능이부족하면추가비용이생긴다. 아시아 국가별 세금·원산지·시장접근 비용은 미반영이며 유럽20%VAT 예산 틀을 유지한 비교일 뿐."
+  },
+  "judgment": "기술 조건에 맞는 양산차 계열은 존재. 현재 확인한 가격·공급 범위만으로 우리 브랜드의신차+SDV를€9990에 판매할 수 있다고 확인할 근거는 없다. 우선Air EV2인과 D2S CITY17 두 계열을 설계/가격 참고로 남긴다.",
+  "next": "100km/h를90/45로 낮추지 않는다.2인승·100km/h·100km 방향 유지. 완성차 대량 직접 공급 또는 플랫폼 사용/위탁생산의 가능성과 원가 갭은 미결로 기록한다. 업체 문의/계약/발주는 이번 단계에서 보류. 배터리·ADAS·내부SDV 권한·안전/시장 인증이 확인되지 않은 후보를 선정 완료로 표시하지 않는다."
+}

@@ -1,0 +1,4 @@
+﻿id,name,seats,top_speed_kmh,advertised_range_km,range_basis,price_description,availability,meets_three_advertised_requirements
+air2,Wuling Air EV 중국형 2인승 표준/상위,2,100,300,중국 CLTC 공식 제원; 실주행/고속 정속 보증 아님,"중국 공식 안내가 CNY57,800 /65,800; 공개 중개 사이트2인 표준 FOB 추정 USD10,600",공식 구성표 공개·양산 이력 확인. 현재2인승 신규 생산/납기·수출 실차는 미확인. 인도네시아4인승과 혼용 금지.,True
+d2s17,Zhidou / Invicta D2S CITY17 M1,2,105,150,"브랜드 자료의최대150km, 비교 시험조건 미명시. 제3자 WLTP120km 표기와 혼용하지 않음","스페인 Invicta 공식 사이트 목록 표시 EUR14,995",양산 이력·공식 판매 목록 확인. 현행 신차 생산과 재고차 구분·최종 발주 가능성 미확인.,True
+d2s27,Zhidou / Invicta D2S NEXT27 M1,2,105,250,"브랜드 자료의최대250km, 실주행100km를보증하는시험아님","Invicta 제품 페이지 EUR16,995; 등록/집배송 옵션각+EUR300 표시",공식 판매 페이지 En stock 표시. 실제 재고/생산연식/납기 미확인.,True

@@ -14,7 +14,7 @@ for f in (p/'templates').glob('*.html'):
  s=re.sub(r'\{\{(\w+)\}\}',lambda match:v[match[1]],f.read_text())
  product=b.get('lite_product')
  if product:
-  notice='<aside style="padding:20px;background:#eaf0fb;border-left:5px solid #2456aa;margin:20px 0"><b>최신 Lite 기준 · '+html.escape(b['revision'])+'</b><p>'+html.escape(product['body'])+' / 최고속도 '+str(product['max_speed_kmh'])+'km/h / 주행거리 '+str(product['range_target_km'])+'km 목표 / '+html.escape(product['charging'])+'</p><p>A안: 도심·혼합 100km 목표 승인. 배터리 20kWh 설계 기준 승인 · 전압·셀 구성·상세 시험 조건·AC 출력 검토 중. 기존 40kWh·250km 계산은 이전안 참고이며 최신 Lite 성능을 뜻하지 않습니다.</p></aside>'
+  notice='<aside style="padding:20px;background:#eaf0fb;border-left:5px solid #2456aa;margin:20px 0"><b>최신 Lite 기준 · '+html.escape(b['revision'])+'</b><p>'+html.escape(product['body'])+' / 최고속도 '+str(product['max_speed_kmh'])+'km/h / 주행거리 '+str(product['range_target_km'])+'km 목표 / '+html.escape(product['charging'])+'</p><p>최신 방향은2인승·100km/h·도심혼합100km·€9990 목표입니다. 배터리/전압/모터는 실제2인승 플랫폼에 맞춰 재검토합니다. 기존5인승·20kWh·50kW 계산과40kWh·250km안은 이전 참고 자료입니다. <a href="/lite-2seat-platforms">최신 양산 플랫폼 비교</a></p></aside>'
   pos=s.index('>',s.index('<main'))+1
   s=s[:pos]+notice+s[pos:]
  outputs[d/f.name]=s
@@ -22,8 +22,8 @@ buf=io.StringIO(newline='');writer=csv.writer(buf);writer.writerow(['load_group'
 
 product=b['lite_product']
 style='body{margin:0;background:#edf2f8;color:#172940;font:18px/1.7 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:30px}section,header{background:white;border:1px solid #d7e0ec;border-radius:16px;padding:26px;margin:20px 0}table{border-collapse:collapse;width:100%}td,th{padding:14px;text-align:left;border-bottom:1px solid #d7e0ec}a{color:#2456aa}'
-rows=[('제품','Lite · '+product['body']),('포지션',b['product_tiers']['Lite']),('좌석',str(product['seats'])+'인승 · 기존 방향 유지'),('최고속도',str(product['max_speed_kmh'])+'km/h 목표'),('주행거리',str(product['range_target_km'])+'km 목표'),('주행거리 시험 기준',product['range_test_basis']),('충전',product['charging']),('AC 출력',product['ac_power']),('배터리',str(product['battery_kwh'])+'kWh 명목 설계 기준 · 전압·셀 구성 검토 중'),('ADAS',product['adas']),('판매가격','€9,990 · VAT 포함/보조금 전 사용자 지시 목표; 원가 달성 미확인'),('Standard',b['product_tiers']['Standard']),('Luxury',b['product_tiers']['Luxury'])]
-page='<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lite 최신 제품 정의</title><style>'+style+'</style><main><nav><a href="/">전체 설계</a> · <a href="/platform-baseline.json">SSOT 원본</a></nav><header><p>사용자 승인 방향 · '+html.escape(b['revision'])+'</p><h1>Lite 최신 제품 정의</h1><p>초저가 도심형 소형차로 재정의했습니다. 제품 방향 승인이며 실차 성능 검증 전입니다.</p></header><section><table>'+''.join('<tr><th>'+html.escape(k)+'</th><td>'+html.escape(v)+'</td></tr>' for k,v in rows)+'</table></section><section><h2>이전안의 처리</h2><p>크로스오버·40kWh·250km·DC 급속 포함 자료는 이전 검토안입니다. Standard의 검토 후보로만 보존하며 자동 확정하지 않습니다. 기존 전력 예산·DC/DC 후보도 새 Lite 부하와 배터리 구성에 맞춰 재검토합니다.</p><h2>다음 단계</h2><p>100km 목표의 측정 조건과 에너지 소비 가정을 정리해 배터리 후보 용량을 비교합니다. 20kWh 명목 설계 기준은 사용자 승인됐으며, 팩 전압·셀 구성·모터 출력은 후속 검토 대상입니다.</p></section></main></html>'
+rows=[('제품','Lite · '+product['body']),('포지션',b['product_tiers']['Lite']),('좌석',str(product['seats'])+'인승 · 사용자 최신 방향'),('최고속도',str(product['max_speed_kmh'])+'km/h 목표'),('주행거리',str(product['range_target_km'])+'km 목표'),('주행거리 시험 기준',product['range_test_basis']),('충전',product['charging']),('AC 출력',product['ac_power']),('배터리',product['battery_capacity_basis']),('ADAS',product['adas']),('판매가격','€9,990 · VAT 포함/보조금 전 사용자 지시 목표; 원가 달성 미확인'),('Standard',b['product_tiers']['Standard']),('Luxury',b['product_tiers']['Luxury'])]
+page='<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lite 최신 제품 정의</title><style>'+style+'</style><main><nav><a href="/">전체 설계</a> · <a href="/platform-baseline.json">SSOT 원본</a></nav><header><p>사용자 승인 방향 · '+html.escape(b['revision'])+'</p><h1>Lite 최신 제품 정의</h1><p>초저가 도심형 소형차로 재정의했습니다. 제품 방향 승인이며 실차 성능 검증 전입니다.</p></header><section><table>'+''.join('<tr><th>'+html.escape(k)+'</th><td>'+html.escape(v)+'</td></tr>' for k,v in rows)+'</table></section><section><h2>이전안의 처리</h2><p>크로스오버·40kWh·250km·DC 급속 포함 자료는 이전 검토안입니다. Standard의 검토 후보로만 보존하며 자동 확정하지 않습니다. 기존 전력 예산·DC/DC 후보도 새 Lite 부하와 배터리 구성에 맞춰 재검토합니다.</p><h2>다음 단계</h2><p>100km 목표의 측정 조건과 에너지 소비 가정을 정리해 배터리 후보 용량을 비교합니다. 기존20kWh는 이전 계산의 승인 이력으로 보존합니다.2인승·100km/h·100km 양산 플랫폼을 비교하고 배터리 용량·전압·구동계 사양을 다시 검토합니다. <a href="/lite-2seat-platforms">최신 비교표</a></p></section></main></html>'
 outputs[d/'lite-product-definition.html']=page
 
 from battery_view import render as battery_render
@@ -46,6 +46,14 @@ from bom_budget import render as bom_budget_render
 outputs.update(bom_budget_render(d))
 from target_cost import render as target_cost_render
 outputs.update(target_cost_render(d))
+from two_seat_platforms import render as two_seat_render
+outputs.update(two_seat_render(d))
+legacy_pages={"lite-bom-budget.html","lite-target-cost.html","lite-energy-review.html","lite-powertrain-review.html","lite-battery-options.html","lite-drive-rfq.html","lite-component-review.html"}
+for f in list(outputs):
+ if f.name in legacy_pages:
+  s=outputs[f]; pos=s.index(">",s.index("<main"))+1
+  note='<aside style="padding:20px;background:#fff0c7;border-left:6px solid #a87100;margin:20px 0"><b>이전 계산/조사 자료 · 최신 Lite는2인승·100km/h·100km</b><p>본문의5인승·20kWh·50kW·1600kg 및그원가값은 이전안입니다. 새2인승 부품사양/가격으로 확정하지 않습니다. <a href="/lite-2seat-platforms">최신 양산 플랫폼 비교</a></p></aside>'
+  outputs[f]=s[:pos]+note+s[pos:]
 from abbreviations import process_outputs
 process_outputs(d,outputs)
 stale=[]

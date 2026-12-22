@@ -1,12 +1,12 @@
 {
-  "revision": "2026-12-15",
+  "revision": "Lite-2seat-100-100",
   "name": "소형 EV SDV 플랫폼",
   "approved": {
     "lite_ac": "AC 완속 전용 · 출력 재선정",
     "alternative": "기존 6.6/7.4kW는 이전 비교안",
     "evidence": "2026-12-15 Lite 재정의",
     "lite_drive_set_budget_usd": 2500,
-    "lite_drive_set_budget_basis": "사용자 승인 내부 예산: 모터·인버터·감속기·차동기어 세트; 견적 아님",
+    "lite_drive_set_budget_basis": "이전5인승 부품 예산의 사용자 승인2500달러 기준 보존.신규2인승 플랫폼에 자동 적용하지 않음.",
     "lite_retail_target_eur": 9990,
     "lite_retail_target_basis": "사용자 지시 목표 · VAT포함/보조금전 · 판매국별 세금 재계산 · 원가 달성 미확인"
   },
@@ -18,24 +18,25 @@
     "energy_model": "lite-energy-model.json",
     "powertrain_inputs": "lite-powertrain-inputs.json",
     "bom_budget": "lite-bom-budget.json",
-    "target_cost": "lite-target-cost.json"
+    "target_cost": "lite-target-cost.json",
+    "two_seat_platforms": "lite-2seat-platforms.json"
   },
   "migration": "전력 예산·AC 승인값, 전원 모드, ECU 상태표와 통합 매핑 SVG 자동 생성. 초기 참고 아키텍처 도면은 역사 자료로 유지.",
   "lite_product": {
-    "status": "approved_direction",
-    "body": "도심형 소형차",
+    "status": "approved_2seat_100kmh_100km_direction_components_reopened",
+    "body": "토폴리노급 크기의2인승 출퇴근용 초소형 EV",
     "max_speed_kmh": 100,
     "range_target_km": 100,
     "range_test_basis": "A안 승인: 도심·혼합 주행 기준 100km 목표. 구체 시험 사이클·온도·적재·공조 조건은 미정. 겨울/100km/h 정속 100km 보증 아님",
     "charging": "AC 완속 전용; DC 급속 제외",
-    "battery_kwh": 20,
-    "seats": 5,
+    "battery_kwh": null,
+    "seats": 2,
     "adas": "AEB·ACC·차선 중앙 유지 기존 방향 유지; 상세 ODD 재검토",
-    "evidence": "2026-12-15 사용자 승인",
-    "supersedes": "도심형 크로스오버 / 약 40kWh / 250km 목표",
+    "evidence": "사용자:2인승·최고속도100km/h·주행거리100km 양산 플랫폼 조사 지시",
+    "supersedes": "이전5인승·20kWh·50kW·1600kg 계산안",
     "ac_power": "기존 7.4kW 기준은 재검토 대상; 새 배터리·사용 패턴 기준으로 재선정",
     "range_basis_approval": "사용자: Lite는 일단 a안으로 가자",
-    "battery_capacity_basis": "약 20kWh 명목 에너지 · 사용자 승인; 실제 셀 조합에 따른 편차 검토"
+    "battery_capacity_basis": "이전5인승 계산의20kWh 승인 이력은 보존.2인승 플랫폼 선정에 맞춰 용량/전압 재검토; 새 용량 미선정"
   },
   "previous_ac_decision": {
     "lite_ac": "7.4kW 단상",
@@ -43,22 +44,38 @@
     "evidence": "2026-12-02 사용자 승인"
   },
   "product_tiers": {
-    "Lite": "초저가 도심형 소형차",
+    "Lite": "초소형2인승 출퇴근용 EV · €9990 목표",
     "Standard": "일반 승용 EV · 상세 미정",
     "Luxury": "고급 EV · 추후 개발"
   },
   "historical_candidates": {
-    "standard": "기존 40kWh·250km안은 검토 후보이며 승인 사양 아님"
+    "standard": "기존 40kWh·250km안은 검토 후보이며 승인 사양 아님",
+    "lite_5seat_20kwh": {
+      "status": "approved_direction",
+      "body": "도심형 소형차",
+      "max_speed_kmh": 100,
+      "range_target_km": 100,
+      "range_test_basis": "A안 승인: 도심·혼합 주행 기준 100km 목표. 구체 시험 사이클·온도·적재·공조 조건은 미정. 겨울/100km/h 정속 100km 보증 아님",
+      "charging": "AC 완속 전용; DC 급속 제외",
+      "battery_kwh": 20,
+      "seats": 5,
+      "adas": "AEB·ACC·차선 중앙 유지 기존 방향 유지; 상세 ODD 재검토",
+      "evidence": "2026-12-15 사용자 승인",
+      "supersedes": "도심형 크로스오버 / 약 40kWh / 250km 목표",
+      "ac_power": "기존 7.4kW 기준은 재검토 대상; 새 배터리·사용 패턴 기준으로 재선정",
+      "range_basis_approval": "사용자: Lite는 일단 a안으로 가자",
+      "battery_capacity_basis": "약 20kWh 명목 에너지 · 사용자 승인; 실제 셀 조합에 따른 편차 검토"
+    }
   },
   "battery_review": {
     "recommended_candidate_kwh": 20,
     "cost_alternative_kwh": 18,
     "not_prioritized_kwh": 15,
-    "status": "20kWh design basis approved by user; cells and voltage not selected",
+    "status": "historical 20kWh approval for prior calculation; capacity review reopened for 2-seat platform",
     "basis": "Synthetic mixed-cycle, payload and HVAC model; see lite-energy-review.html"
   },
   "powertrain_review": {
-    "status": "PM proposal; awaiting user review",
+    "status": "historical 5-seat calculation; not imposed on the new 2-seat platform",
     "preferred_series": 120,
     "alternative_series": 96,
     "motor_peak_kw": 50,
