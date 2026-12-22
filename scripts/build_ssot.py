@@ -56,6 +56,8 @@ for f in list(outputs):
   outputs[f]=s[:pos]+note+s[pos:]
 from air_battery import render as air_battery_render
 outputs.update(air_battery_render(d))
+from sdv_allocation import render as allocation_render
+outputs.update(allocation_render(d))
 from abbreviations import process_outputs
 process_outputs(d,outputs)
 stale=[]
