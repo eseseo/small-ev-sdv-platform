@@ -60,6 +60,8 @@ from sdv_allocation import render as allocation_render
 outputs.update(allocation_render(d))
 from interface_register import render as interface_register_render
 outputs.update(interface_register_render(d))
+from lite_status_mock import render as lite_status_mock_render
+outputs.update(lite_status_mock_render(d))
 from abbreviations import process_outputs
 process_outputs(d,outputs)
 stale=[]
