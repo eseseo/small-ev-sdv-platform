@@ -9,7 +9,7 @@ v={'ac':b['approved']['lite_ac'],'target1':f'{target:,.1f}','target0':f'{target:
 v['load_rows']=''.join('<tr><td>'+html.escape(x['group'])+'</td>'+''.join('<td>'+str(x[k])+'</td>' for k in ['mild_W','winter_W','peak_W'])+'</tr>' for x in loads)+f'<tr><th>합계</th><th>{m}</th><th>{w}</th><th>{peak}</th></tr>'
 from power_views import render
 v.update(render(d))
-outputs={d/'lite-power-budget.json':json.dumps(q,ensure_ascii=False,indent=2), d/'lite-integrated-power-data.svg':v['integrated_svg']}
+outputs={d/'lite-power-budget.json':json.dumps(q,ensure_ascii=False,indent=2), d/'lite-integrated-power-data.svg':v['integrated_svg'],d/'lite-power-lv.svg':v['low_voltage_svg']}
 for f in (p/'templates').glob('*.html'):
  s=re.sub(r'\{\{(\w+)\}\}',lambda match:v[match[1]],f.read_text())
  product=b.get('lite_product')
@@ -68,6 +68,8 @@ from lite_safety import apply as apply_lite_safety
 apply_lite_safety(d,outputs)
 from abbreviations import process_outputs
 process_outputs(d,outputs)
+from readability import apply as apply_readability
+apply_readability(d,outputs)
 stale=[]
 for f,s in outputs.items():
  if '--check' in sys.argv:

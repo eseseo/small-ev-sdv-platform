@@ -1,8 +1,8 @@
 {
   "version": "0.1",
   "date": "2026-11-30",
-  "status": "draft-not-validated",
-  "voltageBaseline": "400V-class HV / 12V LV proposal",
+  "status": "proposal-vehicle-baseline-reopened",
+  "voltageBaseline": "고전압/저전압 구성 미확정. 기존 400V급/12V는 비교 기준",
   "states": [
     {
       "id": "P0",
@@ -37,7 +37,7 @@
       "label": "주행 준비",
       "entryGuard": "키 인증·케이블 미연결·BMS 허가·필수 ECU 정상",
       "hvPolicy": "프리차지 및 HV 활성 절차; 실패 시 READY 금지",
-      "lvPolicy": "ESC/EPS/VCU·ADAS·경고 표시 기동",
+      "lvPolicy": "차량·제동·조향 제어기 및 적용되는 법정 안전·경고 표시 기동",
       "exit": "HV/ECU 준비 확인 → P4 / 실패 → P8 또는 고장 래치"
     },
     {
@@ -61,7 +61,7 @@
     {
       "id": "P6",
       "name": "CHARGE_ACTIVE",
-      "label": "AC/DC 충전",
+      "label": "교류 완속 충전",
       "entryGuard": "충전 세션·BMS 허용·구동 금지",
       "hvPolicy": "승인 충전 경로 ACTIVE; DC/DC 필요 시 ON",
       "lvPolicy": "BMS·충전 ECU·필요 냉각 및 LV 지원",
@@ -92,5 +92,6 @@
     "EMERGENCY",
     "FAULT_LATCHED"
   ],
-  "allThresholds": "TBD; no production values validated"
+  "allThresholds": "TBD; no production values validated",
+  "safety_policy_ref": "lite-safety-policy.json"
 }

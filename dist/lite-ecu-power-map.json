@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "status": "proposal-not-validated",
+  "status": "functional-proposal-not-validated",
   "modes": [
     "P0",
     "P1",
@@ -20,9 +20,9 @@
   },
   "rows": [
     {
-      "group": "전원관리 MCU / 키 인증",
-      "powerBranchProposal": "LV-A 상시 보호 분기",
-      "communicationProposal": "wake 입력 / CAN 후보",
+      "group": "전원 관리 제어기 · 키 인증",
+      "powerBranchProposal": "상시·깨우기 전원 / 개별 보호",
+      "communicationProposal": "키·문·충전 연결 감지 / 차량 통신",
       "states": {
         "P0": "S",
         "P1": "ON",
@@ -36,9 +36,9 @@
       }
     },
     {
-      "group": "TCU / eCall",
-      "powerBranchProposal": "LV-A 개별 보호·게이팅",
-      "communicationProposal": "Ethernet → 중앙 / 외부 무선",
+      "group": "외부 통신 · 비상통화 장치",
+      "powerBranchProposal": "상시 감지 전원 / 선택 작동·개별 보호",
+      "communicationProposal": "서비스 컴퓨터 / 외부 무선 연결",
       "states": {
         "P0": "S",
         "P1": "C",
@@ -52,9 +52,9 @@
       }
     },
     {
-      "group": "VCU / BMS 제어부",
-      "powerBranchProposal": "LV-S 보호 우선 분기",
-      "communicationProposal": "CAN FD 제어 / 에너지 채널",
+      "group": "차량·배터리 제어기",
+      "powerBranchProposal": "차량 제어·보호 전원 / 우선 유지",
+      "communicationProposal": "차량 제어 통신 / 에너지 상태",
       "states": {
         "P0": "S",
         "P1": "ON",
@@ -68,9 +68,9 @@
       }
     },
     {
-      "group": "ESC / EPS / ACU",
-      "powerBranchProposal": "LV-S 개별 보호 분기",
-      "communicationProposal": "CAN FD 제어 / 안전 입력",
+      "group": "제동·조향·탑승자 보호 제어기",
+      "powerBranchProposal": "주행 안전·보호 전원 / 개별 보호",
+      "communicationProposal": "전용 차량 통신 / 안전 입력",
       "states": {
         "P0": "S",
         "P1": "C",
@@ -84,9 +84,9 @@
       }
     },
     {
-      "group": "중앙 컴퓨터 / 화면",
-      "powerBranchProposal": "LV-C 서비스 분기",
-      "communicationProposal": "Ethernet → 스위치 / 영상 수신",
+      "group": "서비스 컴퓨터 · 화면",
+      "powerBranchProposal": "화면·서비스 전원 / 선택 작동",
+      "communicationProposal": "차량 이더넷 / 표시 영상",
       "states": {
         "P0": "OFF",
         "P1": "C",
@@ -100,9 +100,9 @@
       }
     },
     {
-      "group": "게이트웨이 MCU / 스위치",
-      "powerBranchProposal": "LV-A wake + LV-C 작동",
-      "communicationProposal": "Ethernet ↔ CAN FD 라우팅",
+      "group": "차량 게이트웨이 · 이더넷 스위치",
+      "powerBranchProposal": "상시 감지 + 서비스 작동 전원",
+      "communicationProposal": "이더넷·차량 통신 중계",
       "states": {
         "P0": "S",
         "P1": "ON",
@@ -116,41 +116,43 @@
       }
     },
     {
-      "group": "스마트카메라 / ADAS",
-      "powerBranchProposal": "LV-D ADAS 보호 분기",
-      "communicationProposal": "CAN FD → ESC/EPS/VCU",
+      "group": "법정 안전 제어기 · 적용 시",
+      "powerBranchProposal": "법정 안전 전원 / 적용 시 개별 보호",
+      "communicationProposal": "필요한 제동·조향 중재 / 전용 경로",
       "states": {
         "P0": "OFF",
         "P1": "C",
         "P2": "OFF",
-        "P3": "ON",
-        "P4": "ON",
+        "P3": "C",
+        "P4": "C",
         "P5": "OFF",
         "P6": "OFF",
         "P7": "C",
         "P8": "C"
-      }
+      },
+      "applicability": "판매국·차량분류별 법정 기능/구성에 따라 적용. 해당 기능이 필요하면 원차의 작동·보호·경고 요구 준수."
     },
     {
-      "group": "전방 레이더",
-      "powerBranchProposal": "LV-D 별도 보호 출력",
-      "communicationProposal": "CAN FD → ADAS",
+      "group": "법정 안전 센서 · 적용 시",
+      "powerBranchProposal": "센서별 보호 전원 / 법규에 필요한 구성",
+      "communicationProposal": "해당 법정 안전 제어기로 연결",
       "states": {
         "P0": "OFF",
         "P1": "C",
         "P2": "OFF",
-        "P3": "ON",
-        "P4": "ON",
+        "P3": "C",
+        "P4": "C",
         "P5": "OFF",
         "P6": "OFF",
         "P7": "C",
         "P8": "C"
-      }
+      },
+      "applicability": "판매국·차량분류별 법정 기능/구성에 따라 적용. 해당 기능이 필요하면 원차의 작동·보호·경고 요구 준수."
     },
     {
-      "group": "후방 영상 카메라",
-      "powerBranchProposal": "LV-C 또는 존 전용 출력",
-      "communicationProposal": "GMSL / FPD-Link → 중앙",
+      "group": "후진 감지·표시 장치 · 적용 시",
+      "powerBranchProposal": "후진 감지·표시 전원 / 개별 보호",
+      "communicationProposal": "카메라 또는 센서 / 표시·경고 경로",
       "states": {
         "P0": "OFF",
         "P1": "OFF",
@@ -161,12 +163,13 @@
         "P6": "OFF",
         "P7": "C",
         "P8": "C"
-      }
+      },
+      "applicability": "판매국·차량분류별 법정 기능/구성에 따라 적용. 해당 기능이 필요하면 원차의 작동·보호·경고 요구 준수."
     },
     {
-      "group": "Front / Rear Zone",
-      "powerBranchProposal": "LV-Z 전후 독립 보호",
-      "communicationProposal": "Ethernet → 스위치 / 로컬 I/O",
+      "group": "전방·후방 바디 제어 기능",
+      "powerBranchProposal": "전방·후방 바디 전원 / 독립 보호",
+      "communicationProposal": "차량 이더넷 제안 / 기존 배선 재사용",
       "states": {
         "P0": "S",
         "P1": "ON",
@@ -180,9 +183,9 @@
       }
     },
     {
-      "group": "OBC 제어 / 충전 통신",
-      "powerBranchProposal": "LV-S 충전 제어 분기",
-      "communicationProposal": "CAN FD → BMS/VCU",
+      "group": "차량 충전 제어기 · 충전 통신",
+      "powerBranchProposal": "충전 제어·보호 전원",
+      "communicationProposal": "배터리·차량 제어기로 연결",
       "states": {
         "P0": "S",
         "P1": "C",
@@ -196,9 +199,9 @@
       }
     },
     {
-      "group": "팬 / 펌프 / 바디 모터",
-      "powerBranchProposal": "LV-Z 부하별 보호 출력",
-      "communicationProposal": "LIN / PWM / 직접 I/O",
+      "group": "팬·펌프·바디 모터",
+      "powerBranchProposal": "부하별 전원 / 개별 보호 출력",
+      "communicationProposal": "기존 로컬 통신·직접 입력/출력",
       "states": {
         "P0": "OFF",
         "P1": "C",
@@ -213,5 +216,7 @@
     }
   ],
   "safety_policy_ref": "lite-safety-policy.json",
-  "currentLiteSafetyNote": "Lite 자율주행·ACC·상시 차선 중앙 유지 제외. 본문 이전 ADAS 원가/부하/장치는 역사 가정이며 최소 법정 안전 패키지 확정 후 재산정. 절감액 미확정."
+  "currentLiteSafetyNote": "자율주행·ACC·상시 차선 중앙 유지·자동주차 제외. 법정 안전 제어기/센서/후진 감지는 시장과 차량 분류별 적용. 기존 ADAS 전용 분기 이름과 기본 센서 세트는 사용하지 않음.",
+  "revision": "korean-readable-minimum-safety",
+  "namingPolicy": "전원 분기는 용도를 한글로 표기. 상시 공급과 상시 실행을 구분하고 실제 보호/차단 회로는 부하별로 검토."
 }
