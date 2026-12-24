@@ -1,0 +1,249 @@
+{
+  "status": "draft",
+  "mappedSignals": 12,
+  "evidenceCompleteCount": 0,
+  "liveEnabledCount": 0,
+  "scope": "문서/증거 누락 검사. 명세 진위·디코더 정확성·차량 안전성의 자동 판정이 아님.",
+  "signals": [
+    {
+      "id": "MAP-S01",
+      "signalId": "S01",
+      "key": "battery.soc",
+      "evidenceComplete": false,
+      "liveEnabled": false,
+      "missing": [
+        "transport",
+        "busOrService",
+        "dbcOrEquivalentRef",
+        "documentRevision",
+        "timestampDefinition",
+        "supplierAccessConfirmed",
+        "mappingReviewed",
+        "decodeTestPassed",
+        "vehicleTestPassed",
+        "sampleInput",
+        "expectedOutput"
+      ]
+    },
+    {
+      "id": "MAP-S06",
+      "signalId": "S06",
+      "key": "charge.isCharging",
+      "evidenceComplete": false,
+      "liveEnabled": false,
+      "missing": [
+        "transport",
+        "busOrService",
+        "dbcOrEquivalentRef",
+        "documentRevision",
+        "timestampDefinition",
+        "supplierAccessConfirmed",
+        "mappingReviewed",
+        "decodeTestPassed",
+        "vehicleTestPassed",
+        "sampleInput",
+        "expectedOutput"
+      ]
+    },
+    {
+      "id": "MAP-S07",
+      "signalId": "S07",
+      "key": "charge.connectorConnected",
+      "evidenceComplete": false,
+      "liveEnabled": false,
+      "missing": [
+        "transport",
+        "busOrService",
+        "dbcOrEquivalentRef",
+        "documentRevision",
+        "timestampDefinition",
+        "supplierAccessConfirmed",
+        "mappingReviewed",
+        "decodeTestPassed",
+        "vehicleTestPassed",
+        "sampleInput",
+        "expectedOutput"
+      ]
+    },
+    {
+      "id": "MAP-S08",
+      "signalId": "S08",
+      "key": "charge.state",
+      "evidenceComplete": false,
+      "liveEnabled": false,
+      "missing": [
+        "transport",
+        "busOrService",
+        "dbcOrEquivalentRef",
+        "documentRevision",
+        "timestampDefinition",
+        "supplierAccessConfirmed",
+        "mappingReviewed",
+        "decodeTestPassed",
+        "vehicleTestPassed",
+        "sampleInput",
+        "expectedOutput"
+      ]
+    },
+    {
+      "id": "MAP-S11",
+      "signalId": "S11",
+      "key": "vehicle.speed",
+      "evidenceComplete": false,
+      "liveEnabled": false,
+      "missing": [
+        "transport",
+        "busOrService",
+        "dbcOrEquivalentRef",
+        "documentRevision",
+        "timestampDefinition",
+        "supplierAccessConfirmed",
+        "mappingReviewed",
+        "decodeTestPassed",
+        "vehicleTestPassed",
+        "sampleInput",
+        "expectedOutput"
+      ]
+    },
+    {
+      "id": "MAP-S12",
+      "signalId": "S12",
+      "key": "vehicle.gear",
+      "evidenceComplete": false,
+      "liveEnabled": false,
+      "missing": [
+        "transport",
+        "busOrService",
+        "dbcOrEquivalentRef",
+        "documentRevision",
+        "timestampDefinition",
+        "supplierAccessConfirmed",
+        "mappingReviewed",
+        "decodeTestPassed",
+        "vehicleTestPassed",
+        "sampleInput",
+        "expectedOutput"
+      ]
+    },
+    {
+      "id": "MAP-S13",
+      "signalId": "S13",
+      "key": "vehicle.ready",
+      "evidenceComplete": false,
+      "liveEnabled": false,
+      "missing": [
+        "transport",
+        "busOrService",
+        "dbcOrEquivalentRef",
+        "documentRevision",
+        "timestampDefinition",
+        "supplierAccessConfirmed",
+        "mappingReviewed",
+        "decodeTestPassed",
+        "vehicleTestPassed",
+        "sampleInput",
+        "expectedOutput"
+      ]
+    },
+    {
+      "id": "MAP-S14",
+      "signalId": "S14",
+      "key": "vehicle.brakePressed",
+      "evidenceComplete": false,
+      "liveEnabled": false,
+      "missing": [
+        "transport",
+        "busOrService",
+        "dbcOrEquivalentRef",
+        "documentRevision",
+        "timestampDefinition",
+        "supplierAccessConfirmed",
+        "mappingReviewed",
+        "decodeTestPassed",
+        "vehicleTestPassed",
+        "sampleInput",
+        "expectedOutput"
+      ]
+    },
+    {
+      "id": "MAP-S21",
+      "signalId": "S21",
+      "key": "doors.frontLeft.isOpen",
+      "evidenceComplete": false,
+      "liveEnabled": false,
+      "missing": [
+        "transport",
+        "busOrService",
+        "dbcOrEquivalentRef",
+        "documentRevision",
+        "timestampDefinition",
+        "supplierAccessConfirmed",
+        "mappingReviewed",
+        "decodeTestPassed",
+        "vehicleTestPassed",
+        "sampleInput",
+        "expectedOutput"
+      ]
+    },
+    {
+      "id": "MAP-S22",
+      "signalId": "S22",
+      "key": "doors.frontLeft.isLocked",
+      "evidenceComplete": false,
+      "liveEnabled": false,
+      "missing": [
+        "transport",
+        "busOrService",
+        "dbcOrEquivalentRef",
+        "documentRevision",
+        "timestampDefinition",
+        "supplierAccessConfirmed",
+        "mappingReviewed",
+        "decodeTestPassed",
+        "vehicleTestPassed",
+        "sampleInput",
+        "expectedOutput"
+      ]
+    },
+    {
+      "id": "MAP-S23",
+      "signalId": "S23",
+      "key": "doors.frontRight.isOpen",
+      "evidenceComplete": false,
+      "liveEnabled": false,
+      "missing": [
+        "transport",
+        "busOrService",
+        "dbcOrEquivalentRef",
+        "documentRevision",
+        "timestampDefinition",
+        "supplierAccessConfirmed",
+        "mappingReviewed",
+        "decodeTestPassed",
+        "vehicleTestPassed",
+        "sampleInput",
+        "expectedOutput"
+      ]
+    },
+    {
+      "id": "MAP-S24",
+      "signalId": "S24",
+      "key": "doors.frontRight.isLocked",
+      "evidenceComplete": false,
+      "liveEnabled": false,
+      "missing": [
+        "transport",
+        "busOrService",
+        "dbcOrEquivalentRef",
+        "documentRevision",
+        "timestampDefinition",
+        "supplierAccessConfirmed",
+        "mappingReviewed",
+        "decodeTestPassed",
+        "vehicleTestPassed",
+        "sampleInput",
+        "expectedOutput"
+      ]
+    }
+  ]
+}
