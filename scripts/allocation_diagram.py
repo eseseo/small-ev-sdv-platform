@@ -28,7 +28,7 @@ def render_svg(q):
   parts.append(f'<g data-edge="{edge["id"]}"><title>{e(edge["id"]+" · "+edge["data"])}</title>')
   if k=='eth':parts.append(f'<path d="{path}" fill="none" stroke="#6c5700" stroke-width="11" stroke-linejoin="round"/>')
   parts.append(f'<path d="{path}" fill="none" stroke="{COLORS[k]}" stroke-width="5" stroke-linejoin="round" marker-end="url(#end-{k})"'+(f' marker-start="url(#start-{k})"' if edge['bidirectional'] else '')+(' stroke-dasharray="10 7"' if k in ('local','wireless') else '')+'/></g>')
- labels=[(752,105,'서비스 조회/알림'),(350,260,'LTE / 5G'),(1010,215,'로컬 인증/결과'),(55,465,'Ethernet · 개별 링크'),(748,462,'인증/결과'),(1525,465,'영상/센서 전용'),(1458,752,'제동/조향 요청'),(1458,787,'실행 상태/거부'),(48,1020,'Ethernet 개별 포트 · 원차 종단/어댑터 확인 필요'),(1120,1080,'Ethernet 개별 링크 · 제안')]
+ labels=[(752,105,'서비스 조회/알림'),(350,260,'LTE / 5G'),(1010,215,'로컬 인증/결과'),(55,465,'Ethernet · 개별 링크'),(748,462,'인증/결과'),(1525,465,'법정 센서 · 조건부'),(1458,752,'법정 기능 요청'),(1458,787,'실행 상태/거부'),(48,1020,'Ethernet 개별 포트 · 원차 종단/어댑터 확인 필요'),(1120,1080,'Ethernet 개별 링크 · 제안')]
  for x,y,t in labels:
   parts.append(f'<rect x="{x-9}" y="{y-24}" width="{len(t)*12+25}" height="34" rx="7" fill="white"/><text x="{x}" y="{y}" class="wirelabel">{e(t)}</text>')
  colors={'ours':('#edf4ff','#2563eb','우리 개발'),'existing':('#f1f5f9','#65758b','기존 차량 재사용'),'joint':('#fff8e6','#b9800b','공동 통합 · 확인 필요')}

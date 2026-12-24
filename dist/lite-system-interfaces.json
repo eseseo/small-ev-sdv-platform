@@ -1,7 +1,7 @@
 {
   "version": "0.1",
   "date": "2026-11-29",
-  "status": "proposal-not-approved-not-vehicle-validated",
+  "status": "previous-interface-proposals-superseded-by-lite-minimum-safety",
   "interfaces": [
     {
       "id": "SYS-IF-01",
@@ -9,7 +9,8 @@
       "data": "영상 / 프레임 시각",
       "transportProposal": "모듈 내부 CSI-2 등 후보",
       "openContract": "노출·프레임 드롭·시간 동기·자체 코드 실행권",
-      "requirements": "L-05,06"
+      "requirements": "L-05,06",
+      "currentLiteApplicability": "법정 안전 패키지 적용 시에만. 아래 스마트카메라/레이더/ADAS 제어 조합은 이전 제안이며 기본 구성 확정 아님."
     },
     {
       "id": "SYS-IF-02",
@@ -17,7 +18,8 @@
       "data": "객체·속도·신뢰도·표본 시각",
       "transportProposal": "CAN FD 후보; 원시 레이더 출력은 별도 검토",
       "openContract": "객체/원시 출력 구분·주기·만료·동기·진단",
-      "requirements": "L-05,06"
+      "requirements": "L-05,06",
+      "currentLiteApplicability": "법정 안전 패키지 적용 시에만. 아래 스마트카메라/레이더/ADAS 제어 조합은 이전 제안이며 기본 구성 확정 아님."
     },
     {
       "id": "SYS-IF-03",
@@ -25,7 +27,8 @@
       "data": "제동·조향·구동 요청 / 실제 실행 피드백",
       "transportProposal": "독립 CAN FD 제어 채널 제안",
       "openContract": "IF-01~10 ACC 초안 연결; 중재·E2E·timeout·안전 분석 필요",
-      "requirements": "L-05,11"
+      "requirements": "L-05,11",
+      "currentLiteApplicability": "법정 안전 패키지 적용 시에만. 아래 스마트카메라/레이더/ADAS 제어 조합은 이전 제안이며 기본 구성 확정 아님."
     },
     {
       "id": "SYS-IF-04",
@@ -33,7 +36,8 @@
       "data": "활성 상태·경고·진단; 객체 목록은 필요 시",
       "transportProposal": "CAN FD 기본 후보; Ethernet은 부품 지원 시",
       "openContract": "계기판 경고 경로·중앙 고장 시 표시 방안 미결",
-      "requirements": "L-05,07"
+      "requirements": "L-05,07",
+      "currentLiteApplicability": "법정 안전 패키지 적용 시에만. 아래 스마트카메라/레이더/ADAS 제어 조합은 이전 제안이며 기본 구성 확정 아님."
     },
     {
       "id": "SYS-IF-05",
@@ -99,5 +103,6 @@
       "openContract": "로컬 인증·분실 철회·릴레이 방어·전원 고장 대안",
       "requirements": "L-08,11"
     }
-  ]
+  ],
+  "safety_policy_ref": "lite-safety-policy.json"
 }

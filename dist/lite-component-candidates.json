@@ -170,5 +170,7 @@
   "excluded": "OBERON 45–50kW 인버터 USD1,150 광고는 사이트에 영업 종료·해산 안내가 있어 조달 후보 제외. 가격만 근거로 채택하지 않음.",
   "excluded_source": "https://oberonev.com/product/integrated-drive-motor-controller-for-45-50kw-motors/",
   "recommendation": "저가 신품 각형 LFP 셀 + 양산품 기반 매칭 모터/인버터/감속기 일괄 공급을 우선 견적 검토. 아직 가격과 적합성을 동시에 입증한 조합은 없다. 20kWh·100km/h를 유지하고, 미승인 전압/출력안은 실부품 기준으로 다시 맞춘다.",
-  "next": "현재 업체 문의는 보류. 사용자 승인 구동계 세트2500달러를 기준으로 Lite 전체 부품 예산을 합산했다. 양산 준비 때 정식 견적·성능·공급 범위를 확인한다. 셀 출력 적합성은 별도 미결."
+  "next": "현재 업체 문의는 보류. 사용자 승인 구동계 세트2500달러를 기준으로 Lite 전체 부품 예산을 합산했다. 양산 준비 때 정식 견적·성능·공급 범위를 확인한다. 셀 출력 적합성은 별도 미결.",
+  "safety_policy_ref": "lite-safety-policy.json",
+  "currentLiteSafetyNote": "Lite 자율주행·ACC·상시 차선 중앙 유지 제외. 본문 이전 ADAS 원가/부하/장치는 역사 가정이며 최소 법정 안전 패키지 확정 후 재산정. 절감액 미확정."
 }

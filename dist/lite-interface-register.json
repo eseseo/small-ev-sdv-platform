@@ -1,9 +1,9 @@
 {
   "id": "LITE-INTERFACE-REGISTER-001",
-  "revision": "draft-1",
+  "revision": "draft-2-minimum-safety",
   "status": "설계 초안 · 차량 명세/실차/공급 권한 미확인",
   "basis": "Lite 2인승·100km/h·도심혼합100km·AC 완속 전용. Air EV는 참고차, 공급/개발권 미확정. 16kWh는 PM 계산 기준. ",
-  "scope": "1차 조회/진단 설계. 제어는 인터페이스 요구만 정의하며 구현·작동 승인이 아니다. ",
+  "scope": "1차 조회/진단 설계. 제어는 인터페이스 요구만 정의하며 구현·작동 승인이 아니다.  Lite 편의 주행보조/자율주행 제외·법정 안전기능 조건부 적용.",
   "source_contract": "readonly-contract.json",
   "legacy_note": "기존 11신호 조회 프로토타입의 실험 결과는 합성 데이터 근거다. 앞문/배터리/충전 7신호만 현재 Lite 매핑 재사용 후보이며, 뒷문 4신호는 2인승 Lite 필수 목록에서 제외한다. 프로토타입 실행 계약 자체는 이번 문서 작업에서 바꾸지 않는다. ",
   "timing_note": "표의 갱신/만료는 SDV 조회 화면·어댑터 시험용 제안이다. ADAS/키/충전/주행 안전 제어 주기·타임아웃으로 사용하지 않는다. 원차 송신 주기·버스 부하·안전 분석 후 조정. ",
@@ -761,16 +761,16 @@
     {
       "id": "S31",
       "key": "adas.state",
-      "name": "ADAS 가용/활성/해제 사유",
-      "producer": "ADAS ECU",
+      "name": "법정 안전 기능 가용/활성/고장 상태",
+      "producer": "법정 안전 ECU · 적용 시",
       "unit": null,
-      "schema": "object AEB/ACC/lane status",
+      "schema": "object legally-required systems status",
       "profile": "event",
-      "purpose": "ADAS 통합",
-      "receive": "장착/가용·운전자 개입·제한/고장·전이",
-      "develop": "기능/상태 UI·진단; 기본차 제공 미확인",
+      "purpose": "법정 안전 상태/정비",
+      "receive": "판매국·차량분류별 실제 법정 안전기능·가용/고장/전이",
+      "develop": "필요 상태/경고/진단 연계; ACC·상시 중앙 유지 제외",
       "legacy_key": null,
-      "availability": "미확인",
+      "availability": "법규/원차 확인 전 조건부",
       "source_mapping": {
         "bus": null,
         "message_id": null,
@@ -786,16 +786,16 @@
     {
       "id": "S32",
       "key": "adas.driverWarning",
-      "name": "ADAS 운전자 경고/인수 요구",
-      "producer": "ADAS ECU",
+      "name": "법정 안전 운전자 경고",
+      "producer": "법정 안전 ECU · 적용 시",
       "unit": null,
       "schema": "enum severity + reason",
       "profile": "event",
-      "purpose": "운전자 경고",
-      "receive": "기존 계기판/음향 경로·지연/고장 조건",
-      "develop": "상태 표시 연계; 전용 안전 경고 경로 보존",
+      "purpose": "필요 안전 경고",
+      "receive": "해당 법정 기능의 로컬 경고/실패 표시 경로",
+      "develop": "필요 경고/진단 연계; 자율주행 인수 요구 제외",
       "legacy_key": null,
-      "availability": "미확인",
+      "availability": "법규/원차 확인 전 조건부",
       "source_mapping": {
         "bus": null,
         "message_id": null,
@@ -1071,12 +1071,12 @@
     },
     {
       "id": "C06",
-      "name": "주행 중 ADAS 제어",
-      "producer": "ADAS ↔ ESC/EPS/VCU",
-      "receive": "기성 ADAS의 제동/조향/구동 요청·중재·피드백·고장 조건",
-      "develop": "운전자 UI/상태 통합·검증; 제어 알고리즘 범위 별도",
+      "name": "법정 안전 제동/조향 중재 · 적용 시",
+      "producer": "법정 안전 ECU ↔ 기존 제어기",
+      "receive": "의무인 기능의 요청·중재·실행/거부·고장 조건",
+      "develop": "필요 상태/표시/진단 통합; Lite 자율주행·ACC·상시 중앙 유지 제외",
       "phase": "dedicated-safety-path",
-      "boundary": "서비스 브로커/클라우드 제어 API 제외",
+      "boundary": "법규 적용 시 전용 안전 경로. 서비스 브로커/클라우드 제어 API 제외",
       "implemented": false
     },
     {
@@ -1125,7 +1125,7 @@
   "supplier_documents": [
     [
       "실제 ECU/장치 목록",
-      "장치/트림·제동/조향/키/ADAS 제공 범위·버전",
+      "장치/트림·제동/조향/키/법정 안전 제공 범위·버전",
       "차량통합",
       "개발 가능 범위 확정"
     ],
@@ -1149,7 +1149,7 @@
     ],
     [
       "제어·안전 경계",
-      "ADAS/키/충전 중재·경고 경로·거부/고장/복귀 조건",
+      "법정 안전/키/충전 중재·경고 경로·거부/고장/복귀 조건",
       "차량통합/검증",
       "서비스 장애 영향 제한"
     ],
@@ -1227,5 +1227,6 @@
       "Eclipse KUKSA CAN Provider 설정·DBC 입력",
       "https://github.com/eclipse-kuksa/kuksa-can-provider/blob/main/doc/configuration.md"
     ]
-  ]
+  ],
+  "safety_policy_ref": "lite-safety-policy.json"
 }

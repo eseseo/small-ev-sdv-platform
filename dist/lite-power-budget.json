@@ -1,6 +1,6 @@
 {
   "revision": "2026-12-01",
-  "status": "draft_assumptions_not_supplier_data",
+  "status": "historical-load-assumptions-rebudget-required-minimum-safety",
   "loads": [
     {
       "group": "중앙 컴퓨터·화면·오디오",
@@ -129,5 +129,7 @@
     "nominal_V": 12,
     "usable_SOC_fraction": 0.5,
     "cold_aging_factor": 0.7
-  }
+  },
+  "safety_policy_ref": "lite-safety-policy.json",
+  "current_lite_note": "아래 전력 수치는 이전 ADAS 부하 가정. 최신 Lite는 법정 안전 패키지 확정 후 재산정. 센서 부하를 0으로 가정하지 않음."
 }

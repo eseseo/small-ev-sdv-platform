@@ -138,5 +138,7 @@
       "title": "프랑스 정부 VAT 세율 설명",
       "url": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/gerer-mes-autres-impots-et-taxes/tva-quels-sont-les-taux-de-votre-quotidien?source=post_page---------------------------"
     }
-  ]
+  ],
+  "safety_policy_ref": "lite-safety-policy.json",
+  "currentLiteSafetyNote": "Lite 자율주행·ACC·상시 차선 중앙 유지 제외. 본문 이전 ADAS 원가/부하/장치는 역사 가정이며 최소 법정 안전 패키지 확정 후 재산정. 절감액 미확정."
 }

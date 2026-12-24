@@ -1,5 +1,5 @@
 {
-  "revision": "Lite-2seat-100-100",
+  "revision": "Lite-2seat-minimum-legal-safety",
   "name": "소형 EV SDV 플랫폼",
   "approved": {
     "lite_ac": "AC 완속 전용 · 출력 재선정",
@@ -20,7 +20,8 @@
     "bom_budget": "lite-bom-budget.json",
     "target_cost": "lite-target-cost.json",
     "two_seat_platforms": "lite-2seat-platforms.json",
-    "air_battery": "lite-air-battery-inputs.json"
+    "air_battery": "lite-air-battery-inputs.json",
+    "safety_policy": "lite-safety-policy.json"
   },
   "migration": "전력 예산·AC 승인값, 전원 모드, ECU 상태표와 통합 매핑 SVG 자동 생성. 초기 참고 아키텍처 도면은 역사 자료로 유지.",
   "lite_product": {
@@ -32,13 +33,14 @@
     "charging": "AC 완속 전용; DC 급속 제외",
     "battery_kwh": null,
     "seats": 2,
-    "adas": "AEB·ACC·차선 중앙 유지 기존 방향 유지; 상세 ODD 재검토",
-    "evidence": "사용자:2인승·최고속도100km/h·주행거리100km 양산 플랫폼 조사 지시",
+    "adas": "자율주행·ACC·상시 차선 중앙 유지·자동주차 제외. 판매국/차량분류별 법정 안전기능만 반영; AEB·ELKS 등 적용 여부 미확정",
+    "evidence": "사용자:2인승·최고속도100km/h·주행거리100km 양산 플랫폼 조사 지시; 사용자 최소 법정 안전기능 방향 승인",
     "supersedes": "이전5인승·20kWh·50kW·1600kg 계산안",
     "ac_power": "기존 7.4kW 기준은 재검토 대상; 새 배터리·사용 패턴 기준으로 재선정",
     "range_basis_approval": "사용자: Lite는 일단 a안으로 가자",
     "battery_capacity_basis": "Air EV26.7kWh 대비16kWh를 PM 계산기준으로 검토;15kWh 비용대안.최종용량 미승인, 출력·실차거리 미검증",
-    "reference_platform": "Wuling Air EV 중국형2인승 · 사용자 승인 참고차, 공급사선정 아님"
+    "reference_platform": "Wuling Air EV 중국형2인승 · 사용자 승인 참고차, 공급사선정 아님",
+    "safety_policy_ref": "lite-safety-policy.json"
   },
   "previous_ac_decision": {
     "lite_ac": "7.4kW 단상",
@@ -46,7 +48,7 @@
     "evidence": "2026-12-02 사용자 승인"
   },
   "product_tiers": {
-    "Lite": "초소형2인승 출퇴근용 EV · €9990 목표",
+    "Lite": "초소형 2인승 출퇴근용 EV · 최소 법정 안전기능 · €9990 목표",
     "Standard": "일반 승용 EV · 상세 미정",
     "Luxury": "고급 EV · 추후 개발"
   },

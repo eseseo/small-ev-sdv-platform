@@ -22,7 +22,7 @@ buf=io.StringIO(newline='');writer=csv.writer(buf);writer.writerow(['load_group'
 
 product=b['lite_product']
 style='body{margin:0;background:#edf2f8;color:#172940;font:18px/1.7 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:30px}section,header{background:white;border:1px solid #d7e0ec;border-radius:16px;padding:26px;margin:20px 0}table{border-collapse:collapse;width:100%}td,th{padding:14px;text-align:left;border-bottom:1px solid #d7e0ec}a{color:#2456aa}'
-rows=[('제품','Lite · '+product['body']),('포지션',b['product_tiers']['Lite']),('좌석',str(product['seats'])+'인승 · 사용자 최신 방향'),('최고속도',str(product['max_speed_kmh'])+'km/h 목표'),('주행거리',str(product['range_target_km'])+'km 목표'),('주행거리 시험 기준',product['range_test_basis']),('충전',product['charging']),('AC 출력',product['ac_power']),('배터리',product['battery_capacity_basis']),('ADAS',product['adas']),('판매가격','€9,990 · VAT 포함/보조금 전 사용자 지시 목표; 원가 달성 미확인'),('Standard',b['product_tiers']['Standard']),('Luxury',b['product_tiers']['Luxury'])]
+rows=[('제품','Lite · '+product['body']),('포지션',b['product_tiers']['Lite']),('좌석',str(product['seats'])+'인승 · 사용자 최신 방향'),('최고속도',str(product['max_speed_kmh'])+'km/h 목표'),('주행거리',str(product['range_target_km'])+'km 목표'),('주행거리 시험 기준',product['range_test_basis']),('충전',product['charging']),('AC 출력',product['ac_power']),('배터리',product['battery_capacity_basis']),('안전/주행보조',product['adas']),('판매가격','€9,990 · VAT 포함/보조금 전 사용자 지시 목표; 원가 달성 미확인'),('Standard',b['product_tiers']['Standard']),('Luxury',b['product_tiers']['Luxury'])]
 page='<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lite 최신 제품 정의</title><style>'+style+'</style><main><nav><a href="/">전체 설계</a> · <a href="/platform-baseline.json">SSOT 원본</a></nav><header><p>사용자 승인 방향 · '+html.escape(b['revision'])+'</p><h1>Lite 최신 제품 정의</h1><p>초저가 도심형 소형차로 재정의했습니다. 제품 방향 승인이며 실차 성능 검증 전입니다.</p></header><section><table>'+''.join('<tr><th>'+html.escape(k)+'</th><td>'+html.escape(v)+'</td></tr>' for k,v in rows)+'</table></section><section><h2>이전안의 처리</h2><p>크로스오버·40kWh·250km·DC 급속 포함 자료는 이전 검토안입니다. Standard의 검토 후보로만 보존하며 자동 확정하지 않습니다. 기존 전력 예산·DC/DC 후보도 새 Lite 부하와 배터리 구성에 맞춰 재검토합니다.</p><h2>다음 단계</h2><p>100km 목표의 측정 조건과 에너지 소비 가정을 정리해 배터리 후보 용량을 비교합니다. 기존20kWh는 이전 계산의 승인 이력으로 보존합니다.2인승·100km/h·100km 양산 플랫폼을 비교하고 배터리 용량·전압·구동계 사양을 다시 검토합니다. <a href="/lite-2seat-platforms">최신 비교표</a></p></section></main></html>'
 outputs[d/'lite-product-definition.html']=page
 
@@ -64,6 +64,8 @@ from lite_status_mock import render as lite_status_mock_render
 outputs.update(lite_status_mock_render(d))
 from adapter_mapping import render as adapter_mapping_render
 outputs.update(adapter_mapping_render(d))
+from lite_safety import apply as apply_lite_safety
+apply_lite_safety(d,outputs)
 from abbreviations import process_outputs
 process_outputs(d,outputs)
 stale=[]
