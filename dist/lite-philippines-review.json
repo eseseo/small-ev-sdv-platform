@@ -1,0 +1,75 @@
+{
+  "id": "LITE-PH-SAFETY-COST-001",
+  "checked_date": "2026-12-25",
+  "status": "provisional_public_source_review_not_launch_approval",
+  "launch_country_approved": false,
+  "legal_minimum_finalized": false,
+  "reference": "SGMW Air EV China two-seat standard; publicly listed variant, not a supply agreement",
+  "budget": {
+    "basis": "PM reverse budget allocations, not supplier or certification quotations",
+    "retail_target_eur": 9990,
+    "vat": 0.12,
+    "import_duty_assumed": 0,
+    "automobile_excise_assumed": 0,
+    "tax_condition": "Applicable tariff classification and BEV recognition must be confirmed at import/sale date; zero tariff not assumed beyond 2028",
+    "freight_insurance_eur": 700,
+    "illustrative_nre_eur": 250000,
+    "illustrative_volume": 1000,
+    "recurring_allocations": [
+      {"item": "현지 유통·정비·보증·사업 이익", "eur_per_vehicle": 1150},
+      {"item": "등화·표시·동봉품 등 현지 적합화 여유", "eur_per_vehicle": 100},
+      {"item": "우리 SDV 장치·설치·운영 배분", "eur_per_vehicle": 200},
+      {"item": "기타 변동비 여유", "eur_per_vehicle": 100}
+    ]
+  },
+  "requirements": [
+    {"item": "운전석·동승석 안전벨트", "legal_status": "장착 의무 확인 · RA 8750 제6조", "reference_platform": "좌석·안전벨트 실물 및 인증 자료 미확인", "action": "기존 안전벨트·고정부 유지. 해당 부품 인증 증명과 형식 일치 확인. 교체비 미확정", "sources": ["S1", "S3"]},
+    {"item": "이중 유압 제동계", "legal_status": "4륜차 요구 확인 · RA 4136 제34조", "reference_platform": "잠김방지 제동과 제동력 배분은 표기됨. 이중 유압 회로 증명은 미확인", "action": "원차 회로도·제동 시험 자료 확인. 제동 장치 유지; 재설계비 미반영", "sources": ["S2", "S4"]},
+    {"item": "전조등·후미등·제동등·번호판등·와이퍼·경적", "legal_status": "기본 장착 요구 확인 · RA 4136 제34조", "reference_platform": "일부 등화·와이퍼 공개 표기. 모든 부품의 현지 적합은 미확인", "action": "좌핸들 차량 재사용. 배광·색·표시·부품 인증 및 경적 확인. 적합화 예산 €100/대 안에서 검토", "sources": ["S2", "S3", "S4"]},
+    {"item": "타이어·안전유리·안전벨트 등 규제 부품", "legal_status": "BPS 의무 인증 목록 확인. 완성차 순정부품/별도 수입 적용 경로는 추가 판정", "reference_platform": "중국 판매 사양은 필리핀 적합성 증명이 아님", "action": "부품 번호별 증명서 확보. DAO 26-09의 대상·전환일·예외 확인 전 비용 확정 불가", "sources": ["S3", "S5"]},
+    {"item": "잠김방지 제동·전자식 제동력 배분", "legal_status": "전체 해당 신차에 대한 현행 장착 의무는 이번 조사로 확정하지 못함", "reference_platform": "중국형 2인승 기본형 장착", "action": "원차 장치 유지·공급가 포함. 삭제 절감 없음", "sources": ["S4", "S6"]},
+    {"item": "차체자세제어", "legal_status": "19대 의회 HB11293은 법안. 2027년 의무 시행 근거로 사용 불가; 현행 적용 별도 확인", "reference_platform": "2인승 기본형 미장착, 2인승 상위형 장착", "action": "필요 판정 시 제조사 검증 패키지로 변경. €200/€400은 민감도 가정이며 실제 견적 아님", "sources": ["S4", "S6", "S7"]},
+    {"item": "에어백", "legal_status": "에어백 수량의 보편적 장착 의무는 이번 조사로 확정하지 못함", "reference_platform": "중국형 2인승 두 사양 모두 운전석만 공개 표기", "action": "운전석 유지. 동승석 필요 판정 시 승인된 구성 보유 플랫폼 검토; 사후 장착비 임의 산정 금지", "sources": ["S4"]},
+    {"item": "자동긴급제동·비상 차로유지·운전자 감시", "legal_status": "현행 일반 의무 또는 면제를 확인하지 못함", "reference_platform": "참고 2인승 사양표에 해당 기능 확인 안 됨", "action": "필리핀 적용성 확인 전 장착 의무 없음으로 단정하지 않음. 필요 시 안전 패키지 견적과 목표가 재검토", "sources": ["S7", "S8"]},
+    {"item": "후방카메라·후방센서·타이어 공기압 경고·저속 보행자 경고", "legal_status": "각 기능의 현지 보편적 의무 여부 미확정", "reference_platform": "중국형 2인승 기본형에 모두 표기", "action": "기존 장치 유지. 후방카메라는 자율주행 센서와 구분. 추가 구매비 중복 산정 없음", "sources": ["S4"]},
+    {"item": "전기·구동 배터리·충전 안전", "legal_status": "국내 표준 채택만으로 차량별 의무/증명 경로를 확정할 수 없음", "reference_platform": "순정 26.7kWh에서 16kWh 변경 시 시험·보증 연속성 미확인", "action": "원차 보호 유지, 배터리 관리·절연·충전·출력 검증. PNS UN R100 적용/승인 자료와 팩 변경 범위 확인", "sources": ["S8"]},
+    {"item": "좌핸들 구성", "legal_status": "일반 차량 우핸들 수입 금지 확인", "reference_platform": "중국형 좌핸들 참고", "action": "조향 위치 변경 개발을 피하고 실제 수입 형식 확인", "sources": ["S9"]},
+    {"item": "어린이 탑승 제한", "legal_status": "12세 이하 앞좌석 제한; 법의 신장·벨트 예외 확인 필요", "reference_platform": "앞좌석만 있는 2인승", "action": "어린 자녀 통학용으로 홍보하지 않음. 사용설명서/판매 안내에 조건 명시. 별도 어린이 탑승 설계로 우회하지 않음", "sources": ["S10"]},
+    {"item": "수입·등록·배출가스 비대상 증명", "legal_status": "안전장치는 아니지만 등록 경로상 확인 필요", "reference_platform": "정확한 모델/변경 배터리의 현지 등록 증빙 미확보", "action": "수입업체 등록·재고보고·세관 납부·보험·검사와 순수 전기차 배출가스 비대상 서류 확인", "sources": ["S11"]},
+    {"item": "스마트폰 키·카드키·무선통신", "legal_status": "차량 의무 장치는 아님. 채택 무선기기는 NTC 승인 적용 검토", "reference_platform": "기본형 원격키·차량 앱 기능; 상위형 블루투스 키 표기. 우리 앱/키 호환 미확인", "action": "필리핀 인정 통신모듈·증명서 재사용 검토. 차량 키·안전 회로를 임의 우회하지 않음. SDV 예산 €200/대 내 목표", "sources": ["S4", "S12"]}
+  ],
+  "design_actions": [
+    "기본형의 잠김방지 제동·운전석 에어백·후방카메라·타이어 경고를 그대로 유지합니다. 이미 공급가에 들어간 장치를 추가 부품비로 다시 더하지 않습니다.",
+    "차체자세제어가 필요하면 제조사가 검증한 상위 안전 구성만 공용화하는 안을 우선 비교합니다. 중국 소매 상위형 전체 가격 차이를 안전 장치 단가로 간주하지 않습니다.",
+    "안전 회로와 제어 소프트웨어를 재개발하지 않고, 우리 SDV는 조회·진단·키·우리 소프트웨어 업데이트 경계에서 통합합니다. 원차 앱을 우리 플랫폼으로 사용할 권한은 확보되지 않았습니다.",
+    "등화·경적·표시·취급설명서·동봉품은 실제 차종을 검사한 뒤 필요한 부분만 현지화합니다. 고장·충돌·감전·충전 보호를 가격 절감 목적으로 삭제하지 않습니다.",
+    "자율주행·자동차간격 순항·상시 차선 중앙 유지·자동주차는 Lite 개발 제외 방향을 유지합니다. 법정 기능 적용 판정은 별도로 남깁니다."
+  ],
+  "gates": [
+    ["차량 분류·판매 시점별 법정 장치 목록", "현지 등록·인증 담당 / PM", "관할 기관 적용 근거 확보; 미확인 항목을 필수/비대상으로 판정"],
+    ["원차 형식·부품·시험 문서", "플랫폼 제조사 / 차량 통합", "정확한 2인승·배터리 형식의 제동·벨트·전기·부품 증빙 일치"],
+    ["법안·새 부품 인증 규정", "현지 인증 담당", "HB11293 후속 입법 상태와 DAO26-09 원문·전환일·순정부품 적용 확인"],
+    ["키·통신·충전 모듈 적합성", "SDV 통합 / 현지 인증 담당", "무선기기·충전 장치 적용 인증과 모듈 재사용 가능 여부 확인"],
+    ["완성차 공급가·개발권·판매권", "구매·사업 / 제조사", "공급가 목표 €6,000, 상한 약 €6,420. 실제 견적·계약 필요"],
+    ["배터리 변경 포함 일회성 비용", "차량 통합 / 재무", "확정 비용·회수 판매량으로 재계산; 총비용 한도 초과 시 순정 팩 대안 비교"],
+    ["도심 실사용·보증·정비", "차량 시험 / 현지 서비스", "냉방 포함 100km 목표·배터리 출력·온도·서비스 비용 검증"]
+  ],
+  "sources": [
+    {"id":"S1","title":"RA 8750 · Seat Belts Use Act, section 6","url":"https://lawphil.net/statutes/repacts/ra1999/ra_8750_1999.html","note":"제조·조립·유통사의 안전벨트 설치 요구. 장착 사실과 부품 인증 충족은 별도 확인."},
+    {"id":"S2","title":"RA 4136 · section 34 basic vehicle equipment","url":"https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/26188","note":"이중 유압 제동·기본 등화·경적·와이퍼 요구. 전체 현대 차량 형식승인 규정의 완결 목록은 아님."},
+    {"id":"S3","title":"DTI-BPS · Products under mandatory certification","url":"https://bps.dti.gov.ph/product-certification/list-of-products-under-mandatory-certification","note":"안전벨트·타이어·안전유리·브레이크액 등의 규제 부품 목록. 완성차 순정 부품의 적용/예외는 별도 판정."},
+    {"id":"S4","title":"SGMW · Air EV China official variant specification","url":"https://www.sgmw.com.cn/carDetail?id=51","note":"중국형 2인승 기본형/상위형을 구분해 확인. 4인승·인도네시아형 사양을 혼용하지 않음. 현재 공급 가능 여부·공급가 미확인."},
+    {"id":"S5","title":"DTI-BPS · DAO 26-09 Series of 2026 listing","url":"https://bps.dti.gov.ph/component/edocman/7-laws-and-issuances/11-department-administrative-orders/1601-department-administrative-order-dao-no-26-09-series-of-2026?Itemid=&tmpl=component","note":"공식 제목·목록 확인. 원문 다운로드는 로그인으로 제한돼 세부 대상·예외·효력/경과일은 이번 검토에서 확정하지 않음."},
+    {"id":"S6","title":"19th Congress · HB11293 proposed vehicle safety bill","url":"https://docs.congress.hrep.online/legisdocs/basic_19/HB11293.pdf","note":"입법안의 2027년 날짜를 현행 의무로 인용하지 않음. 의회 회기 번호를 포함해 식별하며 후속 입법 상태 추가 확인 필요."},
+    {"id":"S7","title":"Asia and Pacific Road Safety Report · December 2026","url":"https://www.aprso.org/sites/default/files/2026-12/Asia%20and%20Pacific%20Road%20Safety%20Report%20%28Main%20Report%29.pdf","note":"필리핀 차체자세제어 법안을 신흥 입법 제안으로 설명. 현행 모든 신차 규정의 부재나 장착 면제를 입증하는 문서는 아님."},
+    {"id":"S8","title":"LTO FOI · PNS UN ECE R100 implementation query","url":"https://www.foi.gov.ph/agencies/lto/implementation-of-pns-un-ece-r100-as-type-approval-for-electric-vehicle-registration/","note":"공개 질의와 답변 발행 사실만 확인. 답변 첨부 내용을 확보하지 못해 R100 의무 여부 판단 근거로 사용하지 않음."},
+    {"id":"S9","title":"DTI-FTEB · Right-hand-drive import prohibition","url":"https://fairtrade.dti.gov.ph/faq/are-right-hand-drive-vehicles-allowed-for-importation/","note":"일반 수입 좌핸들 기준 안내. 특수 예외는 Lite 사업 전제에 사용하지 않음."},
+    {"id":"S10","title":"RA 11229 · Child Safety in Motor Vehicles, sections 4–5","url":"https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/95785","note":"12세 이하 앞좌석 제한과 신장150cm·벨트 조건. 앞좌석만 있는 2인승의 판매 대상/설명서에 반영 필요."},
+    {"id":"S11","title":"LTO Citizen Charter · stock reporting and registration documents","url":"https://www.lto.gov.ph/wp-content/uploads/2023/09/LTO-CITIZENS-CHARTER_2023_0905.pdf","note":"기존 공식 등록 경로 참고; 신청 시 최신 서식·개정 요구를 재확인. 순수 전기차 배출가스 비대상 증명은 안전 형식승인과 다름."},
+    {"id":"S12","title":"NTC · application for type approval / acceptance","url":"https://ncr.ntc.gov.ph/wp-content/uploads/2023/Info/Downloadable_Forms/Form-No-NTC-1-17-APPLICATION-FOR-TYPE-APPROVAL-ACCEPTANCE-GRANT-OF-EQUIPMENT-CONFORMITY-CERTIFICATE.pdf","note":"차량 추적기·근거리 무선기기 등의 승인 경로. 실제 모듈·안테나·모델별 적용 검토 필요."},
+    {"id":"T1","title":"Philippines presidential office · EO62 tariff schedule","url":"https://pco.gov.ph/news_releases/pbbm-orders-modification-of-tariff-rates-on-various-products/","note":"특정 전기차 품목의 낮춘 관세 유지. 실제 HS품목·판매 시점 확인을 조건으로 예산상 0% 가정."},
+    {"id":"T2","title":"BIR · RR18-2025 automobile excise tax","url":"https://bir-cdn.bir.gov.ph/BIR/pdf/RR%20No.%2018-2025%20Digest.pdf","note":"순수 전기차 자동차 소비세 면제. 인정을 위한 모델 서류 별도 필요."},
+    {"id":"T3","title":"BIR · RR1-2025 BEV recognition","url":"https://bir-cdn.bir.gov.ph/BIR/pdf/RR%201-2025.pdf","note":"에너지부 인정 목록을 기준으로 전기차 세금 분류 판단."},
+    {"id":"T4","title":"BIR · Ruling ITAD035-25 VAT provisions","url":"https://bir-cdn.bir.gov.ph/BIR/pdf/BIR%20Ruling%20No.%20ITAD-035-25.pdf","note":"부가세12% 기준 참고. 거래구조별 과세·매입 공제·부대 과세와 통관 현금흐름 확인 필요."}
+  ]
+}

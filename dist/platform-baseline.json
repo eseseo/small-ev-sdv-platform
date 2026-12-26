@@ -21,7 +21,8 @@
     "target_cost": "lite-target-cost.json",
     "two_seat_platforms": "lite-2seat-platforms.json",
     "air_battery": "lite-air-battery-inputs.json",
-    "safety_policy": "lite-safety-policy.json"
+    "safety_policy": "lite-safety-policy.json",
+    "philippines_safety_cost_review": "lite-philippines-review.json"
   },
   "migration": "전력 예산·AC 승인값, 전원 모드, ECU 상태표와 통합 매핑 SVG 자동 생성. 초기 참고 아키텍처 도면은 역사 자료로 유지.",
   "lite_product": {

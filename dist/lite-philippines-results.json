@@ -1,0 +1,50 @@
+{
+  "recurring_allocations_eur": 1550,
+  "nre_per_vehicle_eur": 250.0,
+  "total_reserve_eur": 1800.0,
+  "net_retail_pool_eur": 8919.64,
+  "maximum_fob_eur": 6419.64,
+  "price_cases": [
+    {
+      "fob_eur": 6000,
+      "retail_eur": 9520.0,
+      "meets_budget": true
+    },
+    {
+      "fob_eur": 6400,
+      "retail_eur": 9968.0,
+      "meets_budget": true
+    },
+    {
+      "fob_eur": 7000,
+      "retail_eur": 10640.0,
+      "meets_budget": false
+    }
+  ],
+  "volume_cases": [
+    {
+      "volume": 100,
+      "nre_per_vehicle_eur": 2500.0,
+      "retail_eur": 12040.0
+    },
+    {
+      "volume": 500,
+      "nre_per_vehicle_eur": 500.0,
+      "retail_eur": 9800.0
+    },
+    {
+      "volume": 1000,
+      "nre_per_vehicle_eur": 250.0,
+      "retail_eur": 9520.0
+    },
+    {
+      "volume": 2000,
+      "nre_per_vehicle_eur": 125.0,
+      "retail_eur": 9380.0
+    }
+  ],
+  "actual_supply_quote_eur": null,
+  "actual_certification_quote_eur": null,
+  "price_target_verified": false,
+  "legal_minimum_finalized": false
+}
