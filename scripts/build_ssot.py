@@ -66,6 +66,8 @@ from adapter_mapping import render as adapter_mapping_render
 outputs.update(adapter_mapping_render(d))
 from philippines_review import render as philippines_review_render
 outputs.update(philippines_review_render(d))
+from battery_tradeoff import render as battery_tradeoff_render
+outputs.update(battery_tradeoff_render(d))
 from lite_safety import apply as apply_lite_safety
 apply_lite_safety(d,outputs)
 from abbreviations import process_outputs

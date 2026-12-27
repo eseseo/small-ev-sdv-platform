@@ -1,0 +1,198 @@
+{
+  "removed_kwh": 10.7,
+  "scenarios": [
+    {
+      "id": "conservative",
+      "label": "절감 적음·변경 부담 큼",
+      "avoided_material_eur": 600.28,
+      "supplier_price_reduction_eur": 300.14,
+      "net_recurring_saving_eur": 150.14,
+      "incremental_fixed_eur": 600000,
+      "crossover_volume": 3997,
+      "volumes": [
+        {
+          "volume": 100,
+          "stock_retail_eur": 12040.0,
+          "modified_retail_eur": 18591.84,
+          "saving_per_vehicle_pretax_eur": -5849.86,
+          "stock_fixed_per_vehicle_eur": 2500.0,
+          "modified_fixed_per_vehicle_eur": 8500.0,
+          "stock_supply_ceiling_eur": 4169.64,
+          "stock_supply_ceiling_if_modified_eur": -1680.22
+        },
+        {
+          "volume": 500,
+          "stock_retail_eur": 9800.0,
+          "modified_retail_eur": 10975.84,
+          "saving_per_vehicle_pretax_eur": -1049.86,
+          "stock_fixed_per_vehicle_eur": 500.0,
+          "modified_fixed_per_vehicle_eur": 1700.0,
+          "stock_supply_ceiling_eur": 6169.64,
+          "stock_supply_ceiling_if_modified_eur": 5119.78
+        },
+        {
+          "volume": 1000,
+          "stock_retail_eur": 9520.0,
+          "modified_retail_eur": 10023.84,
+          "saving_per_vehicle_pretax_eur": -449.86,
+          "stock_fixed_per_vehicle_eur": 250.0,
+          "modified_fixed_per_vehicle_eur": 850.0,
+          "stock_supply_ceiling_eur": 6419.64,
+          "stock_supply_ceiling_if_modified_eur": 5969.78
+        },
+        {
+          "volume": 2000,
+          "stock_retail_eur": 9380.0,
+          "modified_retail_eur": 9547.84,
+          "saving_per_vehicle_pretax_eur": -149.86,
+          "stock_fixed_per_vehicle_eur": 125.0,
+          "modified_fixed_per_vehicle_eur": 425.0,
+          "stock_supply_ceiling_eur": 6544.64,
+          "stock_supply_ceiling_if_modified_eur": 6394.78
+        },
+        {
+          "volume": 5000,
+          "stock_retail_eur": 9296.0,
+          "modified_retail_eur": 9262.24,
+          "saving_per_vehicle_pretax_eur": 30.14,
+          "stock_fixed_per_vehicle_eur": 50.0,
+          "modified_fixed_per_vehicle_eur": 170.0,
+          "stock_supply_ceiling_eur": 6619.64,
+          "stock_supply_ceiling_if_modified_eur": 6649.78
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "label": "중간 비교 가정",
+      "avoided_material_eur": 800.37,
+      "supplier_price_reduction_eur": 640.3,
+      "net_recurring_saving_eur": 540.3,
+      "incremental_fixed_eur": 300000,
+      "crossover_volume": 556,
+      "volumes": [
+        {
+          "volume": 100,
+          "stock_retail_eur": 12040.0,
+          "modified_retail_eur": 14794.86,
+          "saving_per_vehicle_pretax_eur": -2459.7,
+          "stock_fixed_per_vehicle_eur": 2500.0,
+          "modified_fixed_per_vehicle_eur": 5500.0,
+          "stock_supply_ceiling_eur": 4169.64,
+          "stock_supply_ceiling_if_modified_eur": 1709.94
+        },
+        {
+          "volume": 500,
+          "stock_retail_eur": 9800.0,
+          "modified_retail_eur": 9866.86,
+          "saving_per_vehicle_pretax_eur": -59.7,
+          "stock_fixed_per_vehicle_eur": 500.0,
+          "modified_fixed_per_vehicle_eur": 1100.0,
+          "stock_supply_ceiling_eur": 6169.64,
+          "stock_supply_ceiling_if_modified_eur": 6109.94
+        },
+        {
+          "volume": 1000,
+          "stock_retail_eur": 9520.0,
+          "modified_retail_eur": 9250.86,
+          "saving_per_vehicle_pretax_eur": 240.3,
+          "stock_fixed_per_vehicle_eur": 250.0,
+          "modified_fixed_per_vehicle_eur": 550.0,
+          "stock_supply_ceiling_eur": 6419.64,
+          "stock_supply_ceiling_if_modified_eur": 6659.94
+        },
+        {
+          "volume": 2000,
+          "stock_retail_eur": 9380.0,
+          "modified_retail_eur": 8942.86,
+          "saving_per_vehicle_pretax_eur": 390.3,
+          "stock_fixed_per_vehicle_eur": 125.0,
+          "modified_fixed_per_vehicle_eur": 275.0,
+          "stock_supply_ceiling_eur": 6544.64,
+          "stock_supply_ceiling_if_modified_eur": 6934.94
+        },
+        {
+          "volume": 5000,
+          "stock_retail_eur": 9296.0,
+          "modified_retail_eur": 8758.06,
+          "saving_per_vehicle_pretax_eur": 480.3,
+          "stock_fixed_per_vehicle_eur": 50.0,
+          "modified_fixed_per_vehicle_eur": 110.0,
+          "stock_supply_ceiling_eur": 6619.64,
+          "stock_supply_ceiling_if_modified_eur": 7099.94
+        }
+      ]
+    },
+    {
+      "id": "favorable",
+      "label": "제조사 기존 소형팩 공용화 가정",
+      "avoided_material_eur": 1000.47,
+      "supplier_price_reduction_eur": 1000.47,
+      "net_recurring_saving_eur": 950.47,
+      "incremental_fixed_eur": 150000,
+      "crossover_volume": 158,
+      "volumes": [
+        {
+          "volume": 100,
+          "stock_retail_eur": 12040.0,
+          "modified_retail_eur": 12655.48,
+          "saving_per_vehicle_pretax_eur": -549.53,
+          "stock_fixed_per_vehicle_eur": 2500.0,
+          "modified_fixed_per_vehicle_eur": 4000.0,
+          "stock_supply_ceiling_eur": 4169.64,
+          "stock_supply_ceiling_if_modified_eur": 3620.11
+        },
+        {
+          "volume": 500,
+          "stock_retail_eur": 9800.0,
+          "modified_retail_eur": 9071.48,
+          "saving_per_vehicle_pretax_eur": 650.47,
+          "stock_fixed_per_vehicle_eur": 500.0,
+          "modified_fixed_per_vehicle_eur": 800.0,
+          "stock_supply_ceiling_eur": 6169.64,
+          "stock_supply_ceiling_if_modified_eur": 6820.11
+        },
+        {
+          "volume": 1000,
+          "stock_retail_eur": 9520.0,
+          "modified_retail_eur": 8623.48,
+          "saving_per_vehicle_pretax_eur": 800.47,
+          "stock_fixed_per_vehicle_eur": 250.0,
+          "modified_fixed_per_vehicle_eur": 400.0,
+          "stock_supply_ceiling_eur": 6419.64,
+          "stock_supply_ceiling_if_modified_eur": 7220.11
+        },
+        {
+          "volume": 2000,
+          "stock_retail_eur": 9380.0,
+          "modified_retail_eur": 8399.48,
+          "saving_per_vehicle_pretax_eur": 875.47,
+          "stock_fixed_per_vehicle_eur": 125.0,
+          "modified_fixed_per_vehicle_eur": 200.0,
+          "stock_supply_ceiling_eur": 6544.64,
+          "stock_supply_ceiling_if_modified_eur": 7420.11
+        },
+        {
+          "volume": 5000,
+          "stock_retail_eur": 9296.0,
+          "modified_retail_eur": 8265.08,
+          "saving_per_vehicle_pretax_eur": 920.47,
+          "stock_fixed_per_vehicle_eur": 50.0,
+          "modified_fixed_per_vehicle_eur": 80.0,
+          "stock_supply_ceiling_eur": 6619.64,
+          "stock_supply_ceiling_if_modified_eur": 7540.11
+        }
+      ]
+    }
+  ],
+  "common_fixed_eur": 250000,
+  "common_recurring_eur": 1550,
+  "doe_application_fee_eur": 43.76,
+  "actual_supply_quote_eur": null,
+  "actual_redesign_quote_eur": null,
+  "actual_test_quote_eur": null,
+  "target_price_verified": false,
+  "battery_selection_approved": false,
+  "recommendation": "Initial low-volume pack reuse first; redesign only if contracted total cost, volume and compliance support it",
+  "base_crossover_volume": 556
+}

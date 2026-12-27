@@ -1,0 +1,64 @@
+{
+  "id": "LITE-BATTERY-TOTAL-COST-001",
+  "checked_date": "2026-12-27",
+  "status": "conditional_budget_comparison_not_battery_selection",
+  "source_refs": ["lite-air-battery-inputs.json", "lite-philippines-review.json"],
+  "stock_vehicle_supply_eur": 6000,
+  "supply_price_status": "hypothetical_factory_vehicle_supply_price_not_quote",
+  "fx": {"date": "2026-12-24", "usd_per_eur": 1.0695, "php_per_eur": 68.560, "basis": "ECB comparison reference, not transaction rate"},
+  "doe_application_fee_php": 3000,
+  "fee_treatment": "Per model application, included in paperwork budgets; not added twice, not full certification cost",
+  "volumes": [100, 500, 1000, 2000, 5000],
+  "common_fixed_breakdown": [
+    {"item": "우리 소프트웨어·키·차량 연계 통합 개발", "eur": 100000},
+    {"item": "현지 인정·부품 증빙·적합성 검토·서류", "eur": 50000},
+    {"item": "현지화·차량 검증·시험차·시운전", "eur": 50000},
+    {"item": "공통 개발·인증·권리 비용 예비비", "eur": 50000}
+  ],
+  "scenarios": [
+    {"id": "conservative", "label": "절감 적음·변경 부담 큼", "marginal_avoided_usd_per_kwh": 60, "supplier_pass_through": 0.5, "extra_recurring_eur": 150,
+      "incremental_fixed_allocations": [{"item": "배터리 변경 전체 작업·시험·인증 예산 가정", "eur": 600000}]},
+    {"id": "base", "label": "중간 비교 가정", "marginal_avoided_usd_per_kwh": 80, "supplier_pass_through": 0.8, "extra_recurring_eur": 100,
+      "incremental_fixed_allocations": [
+        {"item": "팩 기구·셀/모듈·고정·하네스·치구 설계", "eur": 100000},
+        {"item": "배터리 관리·충전·구동 연계 소프트웨어 보정", "eur": 70000},
+        {"item": "팩·차량 검증·시험차·시험기관 대응", "eur": 80000},
+        {"item": "변경 승인·현지 재신청·시험 문서", "eur": 30000},
+        {"item": "변경 개발·인증 추가 예비비", "eur": 20000}
+      ]},
+    {"id": "favorable", "label": "제조사 기존 소형팩 공용화 가정", "marginal_avoided_usd_per_kwh": 100, "supplier_pass_through": 1.0, "extra_recurring_eur": 50,
+      "incremental_fixed_allocations": [{"item": "기존 설계·증명 재사용을 가정한 변경 전체 작업 예산", "eur": 150000}]}
+  ],
+  "comparison": [
+    ["구동 배터리", "26.7kWh 순정 제원", "16kWh 설계 가정 · 미선정"],
+    ["주행거리", "제조사 CLTC300km · 우리 실사용 조건과 구분", "도심혼합100km 목표 · 냉방·노화·출력 실차 검증 필요"],
+    ["모터·최고속도", "30kW·100km/h 공개 제원", "동일 목표 · 팩 축소 후 출력·전압·전류 검증 필요"],
+    ["충전", "중국형2인승은 AC완속 · DC급속 없음", "AC완속 유지 목표 · 기존 충전기·보호 호환성 미확인"],
+    ["기존 시험·인증 자료", "형식 일치·사용권 확인 시 재사용 검토", "그대로 유효하다고 간주 불가 · 변경 범위별 재검토"],
+    ["차량 중량·내구", "원차 기준으로 추가 통합 영향 검증", "중량·무게중심·마운트·내구·보호 영향 재검토"],
+    ["공급가", "실제 견적 미확보 · €6,000 계산 가정", "재료비 절감의 공급가 반영·소량 추가비 미확인"],
+    ["초도 소량", "변경 작업이 적은 방향으로 우선 검토", "추가 개발비 회수가 불리할 수 있음"]
+  ],
+  "work": [
+    ["현지 전기차 인정", "현재 브랜드·형식 인정 상태와 사용권 확인. 필요 서류/신청 진행", "배터리 에너지 변경은 새 신청 대상 · 새 형식 자료 준비", "에너지부 DC2025-09-0015 제6·7.6조 / 현지 인증 담당"],
+    ["배터리 안전 자료", "기존 팩 형식·부품·시험 성적서 확보; 변경 없는지 확인", "셀·구조·전기 연결·보호·안전 시험 적용 범위를 제조사·기관과 판정", "배터리 제조사 / 시험·인증 담당 · 전체 시험비 미확정"],
+    ["기구·전기 설계", "기존 팩·고정부·보호 유지. SDV 추가 전원 영향 검토", "직렬수 단순 축소 금지. 전압창·피크/연속전력·회생·충돌 보호 재설계 검토", "차량 통합 / 배터리·구동 담당"],
+    ["소프트웨어·충전", "원차 보정값 유지 가능한지 검증", "충전 상한·전류·잔량·고장 처리·열 제한·진단·정비 보정", "배터리 관리·차량 제어·충전 소프트웨어 담당"],
+    ["차량 시험", "현지 사용·통합·충전·안전 적합성 확인", "주행거리·등판·100km/h·저잔량·혹서 냉방·회생·충전·내구 추가 검증", "차량 시험 / 시험기관 · 모든 시험을 일괄 재실시한다고 단정하지 않음"],
+    ["공급·보증", "기존 완성차·팩 보증과 판매/데이터 권리 확인", "배터리 변경 후 책임·보증·예비품·최소주문량·개발비 부담 주체 재계약", "구매·사업 / 제조사"]
+  ],
+  "recommendations": [
+    "초도 소량의 비교 기준은 순정 팩 유지안으로 추천합니다. 26.7kWh를 최종 Lite 승인 용량으로 변경한 것은 아닙니다.",
+    "1,000대 회수 가정에서 순정 완성차 공급가 상한은 약 €6,420이며, 공급가 목표는 €6,000입니다. 제조사 직접 공급·수출·개발/판매권 확보 가능성은 미확인입니다.",
+    "16kWh는 제조사가 기존 승인 설계·부품·시험 자료를 공용화하고 절감액을 공급가에 반영할 때 우선 검토합니다. 완성차를 사서 우리만 팩을 바꾸는 방식의 비용·보증은 별도입니다.",
+    "중간 가정의 교차점 556대만 보고 변경하지 않습니다. 계약 판매량·실제 개발비·반영 절감액·법적 적합성·100km 목표 검증이 모두 필요합니다.",
+    "소량 시험 단계에서는 순정 팩으로 SDV 데이터·진단·키 통합을 검증하고, 배터리 변경에 대한 일회성 비용 집행은 별도 결정으로 남기는 방향을 추천합니다.",
+    "두 안 모두 실제 공급가가 예산 상한을 넘으면 목표 달성으로 표시하지 않습니다. 기존 비공식 수출 참고가에서 제조사 공급가 €6,000이 확보됐다고 추정하지 않습니다."
+  ],
+  "sources": [
+    {"title": "SGMW · Air EV 중국형 공식 사양", "url": "https://www.sgmw.com.cn/carDetail?id=51", "note": "2인승26.7kWh·30kW·100km/h·AC완속. 공개 제원과 실차 공급 가능 여부·수출 견적은 다름."},
+    {"title": "필리핀 에너지부 · DC2025-09-0015 공식 개정 규정", "url": "https://doe.gov.ph/circular-no-dc-2025-09-0015", "note": "공식 첨부 원문 제6·7.6·8·9조와 Annex G 확인. 배터리 에너지 변경은 새 인정 신청, 승용차 신청료3,000페소/모델. 전체 차량 인증비와 구분."},
+    {"title": "유럽중앙은행 · 2026-12-24 비교 환율", "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.eu.html", "note": "EUR1=USD1.0695, PHP68.560. 참고 환율이며 실제 지급 환율·환헤지 비용은 별도."},
+    {"title": "BloombergNEF · 2026 배터리 가격 조사", "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/", "note": "평균 LFP 셀58달러/kWh·팩88달러/kWh는 규모 참고. 이번60/80/100달러 회피비용과 개발·시험비의 실제 견적 근거로 사용하지 않음."}
+  ]
+}
