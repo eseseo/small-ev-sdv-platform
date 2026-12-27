@@ -23,7 +23,8 @@
     "air_battery": "lite-air-battery-inputs.json",
     "safety_policy": "lite-safety-policy.json",
     "philippines_safety_cost_review": "lite-philippines-review.json",
-    "battery_total_cost": "lite-battery-tradeoff.json"
+    "battery_total_cost": "lite-battery-tradeoff.json",
+    "platform_requirements": "lite-platform-requirements.json"
   },
   "migration": "전력 예산·AC 승인값, 전원 모드, ECU 상태표와 통합 매핑 SVG 자동 생성. 초기 참고 아키텍처 도면은 역사 자료로 유지.",
   "lite_product": {
@@ -42,7 +43,8 @@
     "range_basis_approval": "사용자: Lite는 일단 a안으로 가자",
     "battery_capacity_basis": "Air EV26.7kWh 대비16kWh를 PM 계산기준으로 검토;15kWh 비용대안.최종용량 미승인, 출력·실차거리 미검증",
     "reference_platform": "Wuling Air EV 중국형2인승 · 사용자 승인 참고차, 공급사선정 아님",
-    "safety_policy_ref": "lite-safety-policy.json"
+    "safety_policy_ref": "lite-safety-policy.json",
+    "platform_requirements_working_basis": "사용자 지시: 순정 팩 기준으로 공급가·안전·충전기·SDV 연결 요구조건 작성. Air EV26.7kWh 참고이며 최종 부품 선정/구매 승인 아님.16kWh는 비용 비교 대안으로 보존."
   },
   "previous_ac_decision": {
     "lite_ac": "7.4kW 단상",

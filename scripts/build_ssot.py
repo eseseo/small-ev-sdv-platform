@@ -68,6 +68,8 @@ from philippines_review import render as philippines_review_render
 outputs.update(philippines_review_render(d))
 from battery_tradeoff import render as battery_tradeoff_render
 outputs.update(battery_tradeoff_render(d))
+from platform_requirements import render as platform_requirements_render
+outputs.update(platform_requirements_render(d))
 from lite_safety import apply as apply_lite_safety
 apply_lite_safety(d,outputs)
 from abbreviations import process_outputs
