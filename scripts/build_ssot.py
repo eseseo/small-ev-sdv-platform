@@ -9,6 +9,8 @@ v={'ac':b['approved']['lite_ac'],'target1':f'{target:,.1f}','target0':f'{target:
 v['load_rows']=''.join('<tr><td>'+html.escape(x['group'])+'</td>'+''.join('<td>'+str(x[k])+'</td>' for k in ['mild_W','winter_W','peak_W'])+'</tr>' for x in loads)+f'<tr><th>합계</th><th>{m}</th><th>{w}</th><th>{peak}</th></tr>'
 from power_views import render
 v.update(render(d))
+market_strategy=json.loads((d/'lite-market-strategy.json').read_text())
+v['market_summary']='<aside style="padding:20px;background:#e8f4f8;border-left:6px solid #176079"><b>타깃: '+html.escape(' · '.join(x['name'] for x in market_strategy['regions']))+'</b><p>첫 출시국은 미선정입니다. 필리핀은 기존 세금·가격 비교 시나리오이며, 약€6,420 공급가 상한은 해당 가정의 계산입니다. 다른 지역은 별도 재산정합니다.</p><a href="/lite-air-platform-fit">공개자료 적합성과 업체 질문 보기</a></aside>'
 outputs={d/'lite-power-budget.json':json.dumps(q,ensure_ascii=False,indent=2), d/'lite-integrated-power-data.svg':v['integrated_svg'],d/'lite-power-lv.svg':v['low_voltage_svg']}
 for f in (p/'templates').glob('*.html'):
  s=re.sub(r'\{\{(\w+)\}\}',lambda match:v[match[1]],f.read_text())
@@ -23,6 +25,7 @@ buf=io.StringIO(newline='');writer=csv.writer(buf);writer.writerow(['load_group'
 product=b['lite_product']
 style='body{margin:0;background:#edf2f8;color:#172940;font:18px/1.7 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:30px}section,header{background:white;border:1px solid #d7e0ec;border-radius:16px;padding:26px;margin:20px 0}table{border-collapse:collapse;width:100%}td,th{padding:14px;text-align:left;border-bottom:1px solid #d7e0ec}a{color:#2456aa}'
 rows=[('제품','Lite · '+product['body']),('포지션',b['product_tiers']['Lite']),('좌석',str(product['seats'])+'인승 · 사용자 최신 방향'),('최고속도',str(product['max_speed_kmh'])+'km/h 목표'),('주행거리',str(product['range_target_km'])+'km 목표'),('주행거리 시험 기준',product['range_test_basis']),('충전',product['charging']),('AC 출력',product['ac_power']),('배터리',product['battery_capacity_basis']),('안전/주행보조',product['adas']),('판매가격','€9,990 · VAT 포함/보조금 전 사용자 지시 목표; 원가 달성 미확인'),('Standard',b['product_tiers']['Standard']),('Luxury',b['product_tiers']['Luxury'])]
+rows.extend([('타깃 시장',' · '.join(x['name'] for x in market_strategy['regions'])),('첫 출시국','미선정 · 필리핀은 세금/원가 비교 시나리오')])
 page='<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lite 최신 제품 정의</title><style>'+style+'</style><main><nav><a href="/">전체 설계</a> · <a href="/platform-baseline.json">SSOT 원본</a></nav><header><p>사용자 승인 방향 · '+html.escape(b['revision'])+'</p><h1>Lite 최신 제품 정의</h1><p>초저가 도심형 소형차로 재정의했습니다. 제품 방향 승인이며 실차 성능 검증 전입니다.</p></header><section><table>'+''.join('<tr><th>'+html.escape(k)+'</th><td>'+html.escape(v)+'</td></tr>' for k,v in rows)+'</table></section><section><h2>이전안의 처리</h2><p>크로스오버·40kWh·250km·DC 급속 포함 자료는 이전 검토안입니다. Standard의 검토 후보로만 보존하며 자동 확정하지 않습니다. 기존 전력 예산·DC/DC 후보도 새 Lite 부하와 배터리 구성에 맞춰 재검토합니다.</p><h2>다음 단계</h2><p>100km 목표의 측정 조건과 에너지 소비 가정을 정리해 배터리 후보 용량을 비교합니다. 기존20kWh는 이전 계산의 승인 이력으로 보존합니다.2인승·100km/h·100km 양산 플랫폼을 비교하고 배터리 용량·전압·구동계 사양을 다시 검토합니다. <a href="/lite-2seat-platforms">최신 비교표</a></p></section></main></html>'
 outputs[d/'lite-product-definition.html']=page
 
@@ -70,6 +73,8 @@ from battery_tradeoff import render as battery_tradeoff_render
 outputs.update(battery_tradeoff_render(d))
 from platform_requirements import render as platform_requirements_render
 outputs.update(platform_requirements_render(d))
+from platform_fit import render as platform_fit_render
+outputs.update(platform_fit_render(d))
 from lite_safety import apply as apply_lite_safety
 apply_lite_safety(d,outputs)
 from abbreviations import process_outputs

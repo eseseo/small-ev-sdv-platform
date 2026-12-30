@@ -22,7 +22,8 @@
     "vehicleCategory": null,
     "typeApprovalDate": null,
     "regulatoryMinimumFinalized": false,
-    "note": "아시아 출퇴근 방향은 있으나 구체 국가·차량 분류·적용 시점 미확정. EU 자료는 조건부 비교이며 전 세계 공통 의무 목록이 아님."
+    "note": "사용자 확인 타깃: 유럽·신흥국(동남아/남미)·아시아 도심 세컨카. 첫 출시국·차량분류·적용 시점 미정. 필리핀은 세금/원가 비교 시나리오 중 하나이며 첫 시장으로 확정하지 않음.",
+    "targetStrategyRef": "lite-market-strategy.json"
   },
   "conditionalFunctions": [
     {
