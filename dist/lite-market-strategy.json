@@ -48,5 +48,12 @@
       "sources": []
     }
   ],
-  "supersedes": "이전 필리핀1순위 추천은 출시 결정이 아니었음. 사용자 지시로 전체 타깃과 국가별 비교 시나리오를 명확히 구분."
+  "supersedes": "이전 필리핀1순위 추천은 출시 결정이 아니었음. 사용자 지시로 전체 타깃과 국가별 비교 시나리오를 명확히 구분.",
+  "country_comparison_ref": "lite-country-market-review.json",
+  "representative_comparison_countries": [
+    "프랑스",
+    "인도네시아",
+    "칠레",
+    "한국"
+  ]
 }

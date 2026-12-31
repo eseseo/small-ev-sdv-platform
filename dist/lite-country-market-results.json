@@ -1,0 +1,106 @@
+{
+  "fr": [
+    {
+      "name": "관세 10% + SGMW 추가 35.3% · 부가세 20%",
+      "volume": 1000,
+      "reserve_eur": 2300.0,
+      "retail_net_eur": 8325.0,
+      "compliant_fob_ceiling_eur": 3246.59,
+      "donor_fob_ceiling_eur": 2746.59,
+      "extra_local_cost_100_eur_effect": 68.82,
+      "retail_at_reference_eur": 14790.84,
+      "actual_quote_eur": null,
+      "sale_approved": false
+    }
+  ],
+  "id": [
+    {
+      "name": "일반 관세 50% · 수입 소비세 15% 보수 시나리오",
+      "volume": 1000,
+      "reserve_eur": 2300.0,
+      "retail_net_eur": 8919.64,
+      "compliant_fob_ceiling_eur": 3337.47,
+      "donor_fob_ceiling_eur": 2837.47,
+      "extra_local_cost_100_eur_effect": 57.97,
+      "retail_at_reference_eur": 15134.0,
+      "actual_quote_eur": null,
+      "sale_approved": false
+    },
+    {
+      "name": "일반 관세 50% · BEV 프로그램 실효 소비세 0% 조건부",
+      "volume": 1000,
+      "reserve_eur": 2300.0,
+      "retail_net_eur": 8919.64,
+      "compliant_fob_ceiling_eur": 3913.1,
+      "donor_fob_ceiling_eur": 3413.1,
+      "extra_local_cost_100_eur_effect": 66.67,
+      "retail_at_reference_eur": 13496.0,
+      "actual_quote_eur": null,
+      "sale_approved": false
+    },
+    {
+      "name": "관세 0% · 소비세 0%가 모두 확인될 때만 가능한 민감도",
+      "volume": 1000,
+      "reserve_eur": 2300.0,
+      "retail_net_eur": 8919.64,
+      "compliant_fob_ceiling_eur": 6119.64,
+      "donor_fob_ceiling_eur": 5619.64,
+      "extra_local_cost_100_eur_effect": 100.0,
+      "retail_at_reference_eur": 9856.0,
+      "actual_quote_eur": null,
+      "sale_approved": false
+    }
+  ],
+  "cl": [
+    {
+      "name": "일반 관세 6% · 부가세 19% (특혜 미확정)",
+      "volume": 1000,
+      "reserve_eur": 2300.0,
+      "retail_net_eur": 8394.96,
+      "compliant_fob_ceiling_eur": 4649.96,
+      "donor_fob_ceiling_eur": 4149.96,
+      "extra_local_cost_100_eur_effect": 94.34,
+      "retail_at_reference_eur": 11692.94,
+      "actual_quote_eur": null,
+      "sale_approved": false
+    },
+    {
+      "name": "중국 원산지·해당 품목 특혜 0% 확인 시",
+      "volume": 1000,
+      "reserve_eur": 2300.0,
+      "retail_net_eur": 8394.96,
+      "compliant_fob_ceiling_eur": 4994.96,
+      "donor_fob_ceiling_eur": 4494.96,
+      "extra_local_cost_100_eur_effect": 100.0,
+      "retail_at_reference_eur": 11186.0,
+      "actual_quote_eur": null,
+      "sale_approved": false
+    }
+  ],
+  "kr": [
+    {
+      "name": "관세 8% · 개별소비세 감면/비과세 적격 확인 조건",
+      "volume": 1000,
+      "reserve_eur": 2300.0,
+      "retail_net_eur": 9081.82,
+      "compliant_fob_ceiling_eur": 5879.46,
+      "donor_fob_ceiling_eur": 5379.46,
+      "extra_local_cost_100_eur_effect": 92.59,
+      "retail_at_reference_eur": 10133.2,
+      "actual_quote_eur": null,
+      "sale_approved": false
+    },
+    {
+      "name": "감면 미적용 · 개별소비세 5%+교육세 30% 민감도",
+      "volume": 1000,
+      "reserve_eur": 2300.0,
+      "retail_net_eur": 9081.82,
+      "compliant_fob_ceiling_eur": 5496.21,
+      "donor_fob_ceiling_eur": 4996.21,
+      "extra_local_cost_100_eur_effect": 86.94,
+      "retail_at_reference_eur": 10627.41,
+      "actual_quote_eur": null,
+      "sale_approved": false
+    }
+  ]
+}

@@ -10,7 +10,7 @@ v['load_rows']=''.join('<tr><td>'+html.escape(x['group'])+'</td>'+''.join('<td>'
 from power_views import render
 v.update(render(d))
 market_strategy=json.loads((d/'lite-market-strategy.json').read_text())
-v['market_summary']='<aside style="padding:20px;background:#e8f4f8;border-left:6px solid #176079"><b>타깃: '+html.escape(' · '.join(x['name'] for x in market_strategy['regions']))+'</b><p>첫 출시국은 미선정입니다. 필리핀은 기존 세금·가격 비교 시나리오이며, 약€6,420 공급가 상한은 해당 가정의 계산입니다. 다른 지역은 별도 재산정합니다.</p><a href="/lite-air-platform-fit">공개자료 적합성과 업체 질문 보기</a></aside>'
+v['market_summary']='<aside style="padding:20px;background:#e8f4f8;border-left:6px solid #176079"><b>타깃: '+html.escape(' · '.join(x['name'] for x in market_strategy['regions']))+'</b><p>첫 출시국은 미선정입니다. 필리핀은 기존 세금·가격 비교 시나리오이며, 약€6,420 공급가 상한은 해당 가정의 계산입니다. 프랑스·인도네시아·칠레·한국의 별도 계산을 추가했습니다. <a href="/lite-country-market-review">국가별 안전·세금·공급가 상한</a></p><a href="/lite-air-platform-fit">공개자료 적합성과 업체 질문 보기</a></aside>'
 outputs={d/'lite-power-budget.json':json.dumps(q,ensure_ascii=False,indent=2), d/'lite-integrated-power-data.svg':v['integrated_svg'],d/'lite-power-lv.svg':v['low_voltage_svg']}
 for f in (p/'templates').glob('*.html'):
  s=re.sub(r'\{\{(\w+)\}\}',lambda match:v[match[1]],f.read_text())
@@ -75,6 +75,8 @@ from platform_requirements import render as platform_requirements_render
 outputs.update(platform_requirements_render(d))
 from platform_fit import render as platform_fit_render
 outputs.update(platform_fit_render(d))
+from country_market_review import render as country_market_review_render
+outputs.update(country_market_review_render(d))
 from lite_safety import apply as apply_lite_safety
 apply_lite_safety(d,outputs)
 from abbreviations import process_outputs
