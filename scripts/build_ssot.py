@@ -77,6 +77,8 @@ from platform_fit import render as platform_fit_render
 outputs.update(platform_fit_render(d))
 from country_market_review import render as country_market_review_render
 outputs.update(country_market_review_render(d))
+from safety_gap import render as safety_gap_render
+outputs.update(safety_gap_render(d))
 from lite_safety import apply as apply_lite_safety
 apply_lite_safety(d,outputs)
 from abbreviations import process_outputs

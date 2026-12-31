@@ -219,7 +219,7 @@
     "Q15",
     "Q16"
   ],
-  "next": "업체 질문의 답변·증빙을 넣을 빈칸과 국가별 변형/가격 비교 틀을 준비한다. 공개자료에 없는 지원을 추정하지 않고, 첫 출시국과 플랫폼 채택은 답변/인증/가격 검토 후 결정한다.",
+  "next": "한국·칠레 안전 사양 차이표의 5개 우선 조건(충돌·탑승자 보호, 2인승 조수석 에어백, 한국 긴급제동, 순정 팩 인증, 보안·정식 연결)의 증빙 유무로 후보 유지/재검토 표를 작성한다. 실제 제조사 자료는 미수신이며 외부 문의 미발송.",
   "sources": [
     {
       "id": "CN",
@@ -251,5 +251,6 @@
       "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2025/julho/gecex-delibera-sobre-cronograma-de-elevacao-tarifaria-para-carros-eletricos-e-hibridos-importados/",
       "note": "완성차와 현지 조립용 수입의 정책·세금 조건 구분이 필요함을 보여주는 사례. 남미 전체 또는 개별 차량의 확정 세율 근거로 일반화하지 않음."
     }
-  ]
+  ],
+  "safety_gap_ref": "lite-kr-cl-safety-gap.json"
 }
