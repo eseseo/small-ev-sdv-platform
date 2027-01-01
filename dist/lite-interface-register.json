@@ -2,7 +2,7 @@
   "id": "LITE-INTERFACE-REGISTER-001",
   "revision": "draft-2-minimum-safety",
   "status": "설계 초안 · 차량 명세/실차/공급 권한 미확인",
-  "basis": "Lite 2인승·100km/h·도심혼합100km·AC 완속 전용. Air EV는 참고차, 공급/개발권 미확정. 16kWh는 PM 계산 기준. ",
+  "basis": "Lite 2인승·100km/h·도심혼합100km·AC 완속 전용. Air EV는 참고차, 공급/개발권 미확정. 순정 팩 유지 검토 중.",
   "scope": "1차 조회/진단 설계. 제어는 인터페이스 요구만 정의하며 구현·작동 승인이 아니다.  Lite 편의 주행보조/자율주행 제외·법정 안전기능 조건부 적용.",
   "source_contract": "readonly-contract.json",
   "legacy_note": "기존 11신호 조회 프로토타입의 실험 결과는 합성 데이터 근거다. 앞문/배터리/충전 7신호만 현재 Lite 매핑 재사용 후보이며, 뒷문 4신호는 2인승 Lite 필수 목록에서 제외한다. 프로토타입 실행 계약 자체는 이번 문서 작업에서 바꾸지 않는다. ",

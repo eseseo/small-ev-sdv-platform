@@ -28,7 +28,9 @@
     "market_strategy": "lite-market-strategy.json",
     "air_platform_fit": "lite-air-platform-fit.json",
     "country_market_review": "lite-country-market-review.json",
-    "kr_cl_safety_gap": "lite-kr-cl-safety-gap.json"
+    "kr_cl_safety_gap": "lite-kr-cl-safety-gap.json",
+    "function_allocation": "lite-sdv-allocation.json",
+    "interface_register": "lite-interface-register.json"
   },
   "migration": "전력 예산·AC 승인값, 전원 모드, ECU 상태표와 통합 매핑 SVG 자동 생성. 초기 참고 아키텍처 도면은 역사 자료로 유지.",
   "lite_product": {
@@ -45,7 +47,7 @@
     "supersedes": "이전5인승·20kWh·50kW·1600kg 계산안",
     "ac_power": "기존 7.4kW 기준은 재검토 대상; 새 배터리·사용 패턴 기준으로 재선정",
     "range_basis_approval": "사용자: Lite는 일단 a안으로 가자",
-    "battery_capacity_basis": "Air EV26.7kWh 대비16kWh를 PM 계산기준으로 검토;15kWh 비용대안.최종용량 미승인, 출력·실차거리 미검증",
+    "battery_capacity_basis": "Air EV 순정 26.7kWh 팩 유지 검토 중. 플랫폼 채택·팩 선정 미확정. 16kWh와 15kWh는 이전 비교안.",
     "reference_platform": "Wuling Air EV 중국형2인승 · 사용자 승인 참고차, 공급사선정 아님",
     "safety_policy_ref": "lite-safety-policy.json",
     "platform_requirements_working_basis": "사용자 지시: 순정 팩 기준으로 공급가·안전·충전기·SDV 연결 요구조건 작성. Air EV26.7kWh 참고이며 최종 부품 선정/구매 승인 아님.16kWh는 비용 비교 대안으로 보존.",
@@ -98,8 +100,8 @@
   "air_battery_review": {
     "proposed_nominal_kwh": 16,
     "cost_alternative_kwh": 15,
-    "status": "PM calculation basis, not approved component specification",
+    "status": "Historical comparison only",
     "price_target_verified": false,
-    "next": "Lite SDV minimum functional allocation and internal development responsibility diagram"
+    "next": "공급사 조회 권한과 신호 명세 확인 후 어댑터 검증"
   }
 }
