@@ -52,4 +52,13 @@ def render(d):
    for j,line in enumerate(wrap):svg.append(f'<text x="{x+20}" y="{y+37+j*33}">{E(line)}</text>')
   svg.append(f'<path d="M570 {y+62}H675" stroke="#087d8d" stroke-width="6" marker-end="url(#map-power-tip)"/><path d="M1210 {y+62}H1315" stroke="#60758b" stroke-width="6" marker-end="url(#map-data-tip)"/>')
  svg.append(f'<text x="35" y="{H-24}">주황 배경: 법규/차량 구성에 따라 적용 · 상시 공급과 상시 실행은 별도 · 각 장치의 고장/차단 영향 검증 필요</text></svg>')
- return {'state_view':state,'matrix_view':matrix,'integrated_svg':''.join(svg),'low_voltage_svg':low_voltage_svg()}
+ columns = [('powerBranchProposal','전원 용도와 보호'), ('group','장치 / 기능'), ('communicationProposal','통신 대상과 방식')]
+ flow = ['<div class="power-flow"><div class="power-head">' + ''.join(f'<b>{label}</b>' for _,label in columns) + '</div>']
+ for row in mapping['rows']:
+  kind = ' conditional' if 'applicability' in row else ''
+  flow.append(f'<div class="power-row{kind}">')
+  for key,label in columns:
+   flow.append(f'<div><small>{label}</small>{E(row[key])}</div>')
+  flow.append('</div>')
+ flow.append('</div>')
+ return {'integrated_flow':''.join(flow),'state_view':state,'matrix_view':matrix,'integrated_svg':''.join(svg),'low_voltage_svg':low_voltage_svg()}
